@@ -1,0 +1,2683 @@
+{
+  "chapter": 6,
+  "title": "Bogstavkombinationer og kendeordet",
+  "sheet": {
+    "title": "Bogstavkombinationer og kendeordet, gjort enkelt.",
+    "subtitle": "Lam-alif, kendeordet, sol- og månebogstaver og forbindelses-alif",
+    "coreIdea": "Kendeordet er **ال**. Tjek det næste bogstav: et **månebogstav** beholder laam (**ʔal qa ma ru**), et **solbogstav** sluger laam og fordobles (**ʔash sham su**).",
+    "coreIdeaNote": "Efter et andet ord er alif i ال stum: **wal qa ma ru**.",
+    "sections": [
+      {
+        "heading": "Lam-alif: én form",
+        "note": "ل + ا, læses laa",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALENE",
+                "ar": "لَا",
+                "translit": "laa",
+                "caption": "nej"
+              },
+              {
+                "title": "I MIDTEN",
+                "ar": "سَلَامٌ",
+                "translit": "sa laa mun",
+                "caption": "fred"
+              },
+              {
+                "title": "I SLUTNINGEN",
+                "ar": "أَهْلًا",
+                "translit": "ʔah lan",
+                "caption": "velkommen"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Kendeordet ال",
+        "note": "hænger på navneordet, uden mellemrum",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MÅNEORD",
+                "arFrom": "قَمَرٌ",
+                "ar": "اَلْقَمَرُ",
+                "translit": "ʔal qa ma ru",
+                "caption": "månen"
+              },
+              {
+                "title": "SOLORD",
+                "arFrom": "شَمْسٌ",
+                "ar": "اَلشَّمْسُ",
+                "translit": "ʔash sham su",
+                "caption": "solen"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sol eller måne?",
+        "note": "14 + 14 bogstaver",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Hold",
+              "Bogstaver",
+              "Lyd",
+              "Tegn i tekst med vokaltegn"
+            ],
+            "rows": [
+              [
+                "Måne",
+                "ء ب ج ح خ ع غ ف ق ك م ه و ي",
+                "laam høres: ʔal",
+                "sukuun på laam"
+              ],
+              [
+                "Sol",
+                "ت ث د ذ ر ز س ش ص ض ط ظ ل ن",
+                "laam stum, bogstavet fordobles",
+                "shaddah på næste bogstav"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      },
+      {
+        "heading": "Forbindelses-alif",
+        "note": "stum efter et andet ord",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Start",
+                "text": "اَلْقَمَرُ -> **ʔal qa ma ru**"
+              },
+              {
+                "title": "Efter et ord",
+                "text": "وَالْقَمَرُ -> **wal qa ma ru**. Udelad alif."
+              },
+              {
+                "title": "Solbogstav",
+                "text": "وَالشَّمْسُ -> **wash sham su**. Udelad alif, fordobl bogstavet."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tre alif, der skal skelnes",
+        "note": "tjek for hamzah-tegn",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Funktion",
+              "Kendetegn",
+              "Eksempel"
+            ],
+            "rows": [
+              [
+                "Lang aa",
+                "inde i et ord, efter fatḥah",
+                "بَابٌ · baa bun"
+              ],
+              [
+                "Hamzah-sæde",
+                "bærer أ eller إ, udtales altid",
+                "وَأَسَدٌ · wa ʔa sa dun"
+              ],
+              [
+                "Forbindelses-alif",
+                "begynder ordet, intet hamzah-tegn",
+                "وَابْنٌ · wab nun"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Øvelser.",
+    "exerciseIntro": "Syv korte øvelser. Brug ordene fra lektionen eller en hvilken som helst tekst med fulde vokaltegn.",
+    "exerciseTips": [
+      {
+        "title": "Læs fra højre mod venstre",
+        "text": "Tag ét ord ad gangen, og afgør måne eller sol, før du siger det."
+      },
+      {
+        "title": "Kig efter shaddah",
+        "text": "En shaddah på det første bogstav efter ال er dit solbogstav-signal."
+      },
+      {
+        "title": "Sæt وَ foran",
+        "text": "Når du sætter وَ foran et ord, kan du straks se, om en alif er stum."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Lam-alif eller alif-laam?",
+        "method": "Læs fra højre mod venstre. Kommer laam først og læner sig hen over alif, er det لا (laa). Kommer en opretstående alif først, og laam står ved siden af, er det kendeordet ال.",
+        "example": {
+          "ar": "لَا",
+          "translit": "laa",
+          "note": "Lam-alif · laam først"
+        },
+        "contrast": {
+          "ar": "اَلْبَيْتُ",
+          "translit": "ʔal bay tu",
+          "note": "Kendeord · alif først"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Sortér ord med ال i sol og måne",
+        "method": "Tag det første bogstav efter ال og slå det op i listerne. Solbogstav: spring laam over og fordobl bogstavet. Månebogstav: sig ʔal. Med vokaltegn betyder en shaddah sol, og en sukuun på laam betyder måne.",
+        "example": {
+          "ar": "اَلنَّجْمُ",
+          "translit": "ʔan naj mu",
+          "note": "SOL · ن er et solbogstav, fordoblet"
+        },
+        "contrast": {
+          "ar": "اَلْجَمَلُ",
+          "translit": "ʔal ja ma lu",
+          "note": "MÅNE · ج er et månebogstav"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Læs ord med ال højt",
+        "method": "Til et måneord siger du ʔal. Til et solord siger du ʔa, så solbogstavet to gange og resten af ordet. Tryk på Lyt for at tjekke hvert ord.",
+        "example": {
+          "ar": "اَلصَّبَاحُ",
+          "translit": "ʔaṣ ṣa baa ḥu",
+          "note": "morgenen · ṣ fordoblet"
+        },
+        "contrast": {
+          "ar": "اَلْعَيْنُ",
+          "translit": "ʔal ʿay nu",
+          "note": "øjet · laam høres"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Sæt وَ, بِ eller فِي foran",
+        "method": "Sæt det lille ord foran et ord med ال. Udelad alif i ال, og sæt lyden foran direkte sammen med laam. I et solord er laam stadig stum, og bogstavet fordobles.",
+        "example": {
+          "ar": "وَالْبَيْتُ",
+          "translit": "wal bay tu",
+          "note": "og huset · alif stum"
+        },
+        "contrast": {
+          "ar": "وَالرَّجُلُ",
+          "translit": "war ra ju lu",
+          "note": "og manden · solbogstav, fordoblet"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Navngiv hver alif",
+        "method": "Bestem hver alif i et ord med vokaltegn: lang aa, hamzah-sæde eller forbindelses-alif. Spørg: Står den inde i ordet efter fatḥah? Har den et hamzah-tegn? Hverken hamzah-tegn eller fatḥah foran? Så er den en forbindelses-alif.",
+        "example": {
+          "ar": "اَلْأَسَدُ",
+          "translit": "ʔal ʔa sa du",
+          "note": "første alif er forbindelses-alif · anden bærer hamzah"
+        },
+        "contrast": {
+          "ar": "بَابٌ",
+          "translit": "baa bun",
+          "note": "alif er en lang aa"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Overlever første lyd med وَ foran?",
+        "method": "Sæt وَ foran ord, der begynder med alif, og sig dem. Med et hamzah-tegn hører du stadig ʔ. Uden hamzah-tegn forsvinder alif, og den næste konsonant hænger sig på waaw.",
+        "example": {
+          "ar": "وَأُمٌّ",
+          "translit": "wa ʔum mun",
+          "note": "hamzah bliver"
+        },
+        "contrast": {
+          "ar": "وَاسْمٌ",
+          "translit": "was mun",
+          "note": "forbindelses-alif, stum"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Læs korte vendinger",
+        "method": "Gå ord for ord fra højre mod venstre. Markér hver ال som måne eller sol, udelad alif, når et andet ord står foran, og find lam-alif-formerne. Læs så hele vendingen flydende.",
+        "example": {
+          "ar": "اَللَّيْلُ وَالنَّهَارُ",
+          "translit": "ʔal lay lu wan na haa ru",
+          "note": "natten og dagen"
+        }
+      }
+    ]
+  },
+  "lesson": {
+    "intro": "Efter dette kapitel kan du læse lam-alif-formen, genkende kendeordet ال og læse det rigtigt med sol- og månebogstaver, og du ved, hvornår en alif udtales, og hvornår den er stum.",
+    "sections": [
+      {
+        "id": "lam-alif",
+        "heading": "Laam + alif: én form til to bogstaver",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabisk har ét sted, hvor to nabobogstaver smelter sammen til én form. Når en **laam** (ل) står lige før en **alif** (ا), krydser de to streger hinanden som et smalt X og skrives som **لا**. Den form hedder **lam-alif**."
+          },
+          {
+            "type": "text",
+            "text": "Lyden ændrer sig ikke. Du læser stadig laam først og derefter alif, som her er en lang **aa**: **laa**. Arabisk skrives fra højre mod venstre, så laam er stregen til højre. Husk, at en alif aldrig forbindes med bogstavet efter sig, så lam-alif afslutter altid en forbindelse: det, der kommer bagefter, begynder på en ny form."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ALENE",
+                "kicker": "betyder: nej",
+                "ar": "لَا",
+                "translit": "laa",
+                "caption": "ل + ا = **laa**"
+              },
+              {
+                "title": "I MIDTEN",
+                "kicker": "betyder: fred",
+                "ar": "سَلَامٌ",
+                "translit": "sa laa mun",
+                "caption": "Siin forbindes med laam; miim begynder en ny form"
+              },
+              {
+                "title": "EFTER ET BOGSTAV, DER FORBINDES",
+                "kicker": "betyder: uden",
+                "ar": "بِلَا",
+                "translit": "bi laa",
+                "caption": "Baaʔ forbindes med lam-alif"
+              },
+              {
+                "title": "EFTER WAAW",
+                "kicker": "betyder: og ikke",
+                "ar": "وَلَا",
+                "translit": "wa laa",
+                "note": "Waaw forbindes aldrig med næste bogstav, så lam-alif står for sig selv."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "MED TANWEEN TIL SIDST",
+                "kicker": "betyder: velkommen",
+                "ar": "أَهْلًا",
+                "translit": "ʔah lan",
+                "note": "Tanween står på laam. Alif efter den er kun en bærer og giver ingen lang aa."
+              },
+              {
+                "title": "ET TIL I MIDTEN",
+                "kicker": "betyder: tre",
+                "ar": "ثَلَاثَةٌ",
+                "translit": "tha laa tha tun",
+                "note": "Én lam-alif. Thaaʔ efter den begynder en ny form."
+              },
+              {
+                "title": "SLUTTER PÅ ة",
+                "kicker": "betyder: bøn",
+                "ar": "صَلَاةٌ",
+                "translit": "ṣa laa tun"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Den samme krydsede form optræder også, når alif bærer en **hamzah**. Så er det en laam efterfulgt af en hamzah-alif (لأ eller لإ), og du læser laam med dens vokal og derefter hamzah: **laʔ**. Hamzah bliver udtalt og bærer sin egen vokal."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LAAM + HAMZAH",
+                "kicker": "betyder: fordi",
+                "ar": "لِأَنَّ",
+                "translit": "li ʔan na",
+                "note": "Laam har en kasrah, og så begynder hamzah næste stavelse."
+              },
+              {
+                "title": "I MIDTEN",
+                "kicker": "betyder: han fyldte",
+                "ar": "مَلَأَ",
+                "translit": "ma la ʔa",
+                "note": "Laam, så en hamzah på alif: ingen lang aa her."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Forveksl ikke **لا** (laam først) med **ال** (alif først), som du møder i de næste afsnit som kendeordet. I لا står laam til højre og læner sig hen over alif. I ال står alif oprejst til højre, og laam er ved siden af."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse لَا som **ʔal**. Tjek altid, hvilket bogstav der kommer først. Laam først betyder **laa**, alif først er begyndelsen på **ʔal**."
+          }
+        ]
+      },
+      {
+        "id": "laam-neighbours",
+        "heading": "Laam ved siden af jiim, ḥaa og khaa",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nogle bogstavpar tegnes helt tæt sammen. I håndskrift og i mange skrifttyper læner en laam efterfulgt af **jiim** (ج), **ḥaa** (ح) eller **khaa** (خ) sig ind og møder hovedet på det næste bogstav på skrå, så parret ligner én lidt ny form. Det er stadig to bogstaver i den normale rækkefølge, og de beholder deres egne lyde."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LAAM + JIIM",
+                "kicker": "betyder: is, sne",
+                "ar": "ثَلْجٌ",
+                "translit": "thal jun"
+              },
+              {
+                "title": "LAAM + ḤAA",
+                "kicker": "betyder: kød",
+                "ar": "لَحْمٌ",
+                "translit": "laḥ mun"
+              },
+              {
+                "title": "LAAM + ḤAA, ET EKSEMPEL TIL",
+                "kicker": "betyder: salt",
+                "ar": "مِلْحٌ",
+                "translit": "mil ḥun"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "Når en sammenskrevet form ser ukendt ud, så del den op i bogstaver fra højre mod venstre. Jiim har en prik under hovedet, ḥaa har ingen prik, og khaa har en prik over, så du kan kende de tre fra hinanden, også når laam læner sig op ad dem."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At tro, at en ændret form betyder en ændret lyd. At forbinde bogstaver ændrer kun, hvordan de tegnes, aldrig hvordan de læses."
+          }
+        ]
+      },
+      {
+        "id": "the-article",
+        "heading": "Kendeordet ال",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabisk har intet selvstændigt ord for 'the'. I stedet skrives de to bogstaver **alif + laam** (ال) i begyndelsen af et navneord og hænger sammen med det uden mellemrum. Det kaldes **kendeordet**. Fordi en alif aldrig forbindes fremad, er det laam, der forbindes med navneordets første bogstav."
+          },
+          {
+            "type": "text",
+            "text": "Når du begynder at tale med et sådant ord, læses ال **ʔal**: et let hak i halsen (pausen i engelsk 'uh-oh'), så et kort a og så l. I dette kursus skriver vi det اَلْ, med en fatḥah på alif og en sukuun på laam, så du kan se, hvordan det lyder i starten. I trykt tekst står denne alif ofte uden tegn."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "EN MÅNE -> MÅNEN",
+                "arFrom": "قَمَرٌ",
+                "ar": "اَلْقَمَرُ",
+                "translit": "ʔal qa ma ru",
+                "caption": "qa ma run (en måne) -> **ʔal qa ma ru (månen)**"
+              },
+              {
+                "title": "ET HUS -> HUSET",
+                "arFrom": "بَيْتٌ",
+                "ar": "اَلْبَيْتُ",
+                "translit": "ʔal bay tu",
+                "caption": "bay tun (et hus) -> **ʔal bay tu (huset)**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Se på endelsen:",
+            "text": "قَمَرٌ ender på tanween, men اَلْقَمَرُ ender på en enkelt ḍammah. Et ord med ال beholder ikke sin tanween. Dette kursus beder dig kun om at læse de endelser, du ser, ikke om at vælge dem."
+          },
+          {
+            "type": "text",
+            "text": "Nu til det vanskelige. I اَلْقَمَرُ udtales laam, men i اَلشَّمْسُ (solen) udtales den ikke. Hvilket af de to der sker, afhænger kun af navneordets første bogstav. De næste to afsnit giver dig de to lister."
+          }
+        ]
+      },
+      {
+        "id": "moon-letters",
+        "heading": "Månebogstaver: laam høres",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "De 28 bogstaver deles i to hold på 14, opkaldt efter to nøgleord: **اَلْقَمَرُ** (månen) og **اَلشَّمْسُ** (solen). Begynder navneordet med et **månebogstav**, udtales laam i ال tydeligt, som l i 'lys', og den har en sukuun. Du siger ʔal og derefter navneordet, præcis som det er."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Bogstav",
+              "Navn",
+              "Med ال",
+              "Læses",
+              "Betydning"
+            ],
+            "rows": [
+              [
+                "أ",
+                "hamzah (på alif)",
+                "اَلْأَسَدُ",
+                "ʔal ʔa sa du",
+                "løven"
+              ],
+              [
+                "ب",
+                "baaʔ",
+                "اَلْبَابُ",
+                "ʔal baa bu",
+                "døren"
+              ],
+              [
+                "ج",
+                "jiim",
+                "اَلْجَمَلُ",
+                "ʔal ja ma lu",
+                "kamelen"
+              ],
+              [
+                "ح",
+                "ḥaaʔ",
+                "اَلْحَلِيبُ",
+                "ʔal ḥa lii bu",
+                "mælken"
+              ],
+              [
+                "خ",
+                "khaaʔ",
+                "اَلْخُبْزُ",
+                "ʔal khub zu",
+                "brødet"
+              ],
+              [
+                "ع",
+                "ʿayn",
+                "اَلْعَيْنُ",
+                "ʔal ʿay nu",
+                "øjet"
+              ],
+              [
+                "غ",
+                "ghayn",
+                "اَلْغَابَةُ",
+                "ʔal ghaa ba tu",
+                "skoven"
+              ],
+              [
+                "ف",
+                "faaʔ",
+                "اَلْفِيلُ",
+                "ʔal fii lu",
+                "elefanten"
+              ],
+              [
+                "ق",
+                "qaaf",
+                "اَلْقَلَمُ",
+                "ʔal qa la mu",
+                "pennen"
+              ],
+              [
+                "ك",
+                "kaaf",
+                "اَلْكَلْبُ",
+                "ʔal kal bu",
+                "hunden"
+              ],
+              [
+                "م",
+                "miim",
+                "اَلْمَاءُ",
+                "ʔal maa ʔu",
+                "vandet"
+              ],
+              [
+                "ه",
+                "haaʔ",
+                "اَلْهَاتِفُ",
+                "ʔal haa ti fu",
+                "telefonen"
+              ],
+              [
+                "و",
+                "waaw",
+                "اَلْوَلَدُ",
+                "ʔal wa la du",
+                "drengen"
+              ],
+              [
+                "ي",
+                "yaaʔ",
+                "اَلْيَدُ",
+                "ʔal ya du",
+                "hånden"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Husk:",
+            "text": "De 14 månebogstaver er: ء ب ج ح خ ع غ ف ق ك م ه و ي. Bogstavet hamzah (ء) tæller som månebogstav, uanset om dets sæde er en alif (أ) eller ej. Der sker ikke noget særligt: sig ʔal og derefter ordet."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At springe laam over i et måneord. Sig **ʔal qa ma ru** med et tydeligt l, aldrig 'ʔa qa ma ru'."
+          }
+        ]
+      },
+      {
+        "id": "sun-letters",
+        "heading": "Solbogstaver: laam forsvinder",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Begynder navneordet med et **solbogstav**, skrives laam i ال stadig, men den **udtales ikke**. I stedet fordobles solbogstavet, hvilket en **shaddah** viser. Så solen hedder ikke 'ʔal shamsu', men **ʔash sham su**: sh holdes dobbelt så længe. Sig det flydende, ligesom l i 'sol-lys' eller n i engelsk 'ten names' varer lidt længere."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Bogstav",
+              "Navn",
+              "Med ال",
+              "Læses",
+              "Betydning"
+            ],
+            "rows": [
+              [
+                "ت",
+                "taaʔ",
+                "اَلتُّفَّاحُ",
+                "ʔat tuf faa ḥu",
+                "æblet"
+              ],
+              [
+                "ث",
+                "thaaʔ",
+                "اَلثَّلْجُ",
+                "ʔath thal ju",
+                "isen"
+              ],
+              [
+                "د",
+                "daal",
+                "اَلدَّرْسُ",
+                "ʔad dar su",
+                "lektionen"
+              ],
+              [
+                "ذ",
+                "dhaal",
+                "اَلذَّهَبُ",
+                "ʔadh dha ha bu",
+                "guldet"
+              ],
+              [
+                "ر",
+                "raaʔ",
+                "اَلرَّجُلُ",
+                "ʔar ra ju lu",
+                "manden"
+              ],
+              [
+                "ز",
+                "zaay",
+                "اَلزَّهْرَةُ",
+                "ʔaz zah ra tu",
+                "blomsten"
+              ],
+              [
+                "س",
+                "siin",
+                "اَلسَّمَاءُ",
+                "ʔas sa maa ʔu",
+                "himlen"
+              ],
+              [
+                "ش",
+                "shiin",
+                "اَلشَّمْسُ",
+                "ʔash sham su",
+                "solen"
+              ],
+              [
+                "ص",
+                "ṣaad",
+                "اَلصَّبَاحُ",
+                "ʔaṣ ṣa baa ḥu",
+                "morgenen"
+              ],
+              [
+                "ض",
+                "ḍaad",
+                "اَلضَّوْءُ",
+                "ʔaḍ ḍaw ʔu",
+                "lyset"
+              ],
+              [
+                "ط",
+                "ṭaaʔ",
+                "اَلطَّالِبُ",
+                "ʔaṭ ṭaa li bu",
+                "eleven"
+              ],
+              [
+                "ظ",
+                "ẓaaʔ",
+                "اَلظُّهْرُ",
+                "ʔaẓ ẓuh ru",
+                "middagen"
+              ],
+              [
+                "ل",
+                "laam",
+                "اَللَّيْلُ",
+                "ʔal lay lu",
+                "natten"
+              ],
+              [
+                "ن",
+                "nuun",
+                "اَلنَّهْرُ",
+                "ʔan nah ru",
+                "floden"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "Alle solbogstaver dannes med tungespidsen eller tungens forreste del, tæt på det sted, hvor laam dannes, så laam smelter sammen med dem. Bemærk, at **laam selv er et solbogstav**: اَللَّيْلُ er ʔal lay lu med et fordoblet l."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se",
+                "text": "Find det første bogstav efter ال."
+              },
+              {
+                "title": "Sortér",
+                "text": "Står det på solbogstav-listen? Så spring laam over og fordobl bogstavet."
+              },
+              {
+                "title": "Læs",
+                "text": "Er det i stedet et månebogstav, så sig ʔal og læs videre."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Genvejen:",
+            "text": "I tekst med alle vokaltegn viser en **shaddah på det første bogstav efter ال**, at det er et solbogstav, og laam har ingen sukuun. En **sukuun på laam** viser, at det er et månebogstav. I tekst uden tegn skal du kende de to lister."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige laam alligevel (ʔal sham su), eller at udelade laam, når du skriver. Laam skrives altid, også når den er stum."
+          }
+        ]
+      },
+      {
+        "id": "connecting-alif",
+        "heading": "Forbindelses-alif",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Alif i ال er en særlig alif, der kaldes **forbindelses-alif** (alif waṣl). Den følger én regel: Den udtales kun, når den **begynder det, du siger**. Står et andet ord lige foran, er alif stum, og laam hænger sig på lyden foran."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "OG + MÅNEN",
+                "ar": "وَالْقَمَرُ",
+                "translit": "wal qa ma ru",
+                "caption": "wa + ʔal qa ma ru -> **wal qa ma ru**",
+                "note": "Alif er stum. Waaw med fatḥah løber over i laam."
+              },
+              {
+                "title": "MED + PENNEN",
+                "ar": "بِالْقَلَمِ",
+                "translit": "bil qa la mi",
+                "caption": "bi + ʔal qa la mu -> **bil qa la mi**"
+              },
+              {
+                "title": "I + HUSET",
+                "ar": "فِي الْبَيْتِ",
+                "translit": "fil bay ti",
+                "caption": "fii + ʔal bay tu -> **fil bay ti**",
+                "note": "Alif i ال er stum. Den lange ii i فِي forkortes foran den, så fii + l bliver til fil."
+              },
+              {
+                "title": "OG + SOLEN",
+                "ar": "وَالشَّمْسُ",
+                "translit": "wash sham su",
+                "caption": "wa + ʔash sham su -> **wash sham su**",
+                "note": "Solbogstav: laam er stum, og sh er fordoblet."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Nogle få almindelige ord begynder også med en forbindelses-alif. Den har intet hamzah-tegn og er stum efter et andet ord:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "NAVN",
+                "ar": "اِسْمٌ",
+                "translit": "ʔis mun",
+                "rows": [
+                  {
+                    "label": "med 'og' foran",
+                    "ar": "وَاسْمٌ",
+                    "translit": "was mun"
+                  }
+                ]
+              },
+              {
+                "title": "SØN",
+                "ar": "اِبْنٌ",
+                "translit": "ʔib nun",
+                "rows": [
+                  {
+                    "label": "med 'og' foran",
+                    "ar": "وَابْنٌ",
+                    "translit": "wab nun"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At sige alif efter وَ, بِ eller فِي, som i 'wa ʔal qa ma ru'. Efter et andet ord forsvinder alif i ال: **wal qa ma ru**."
+          }
+        ]
+      },
+      {
+        "id": "hamzah-or-connecting",
+        "heading": "Hamzah-alif eller forbindelses-alif?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En alif med et **hamzah-tegn** (أ over, إ under) er noget helt andet. Den hedder hamzat qaṭʿ, den 'afskærende' hamzah, og den **udtales altid**, også efter et andet ord. Test det ved at sætte وَ foran ordet og lytte."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LØVE",
+                "ar": "أَسَدٌ",
+                "translit": "ʔa sa dun",
+                "rows": [
+                  {
+                    "label": "med 'og' foran",
+                    "ar": "وَأَسَدٌ",
+                    "translit": "wa ʔa sa dun"
+                  }
+                ]
+              },
+              {
+                "title": "NÅL",
+                "ar": "إِبْرَةٌ",
+                "translit": "ʔib ra tun",
+                "rows": [
+                  {
+                    "label": "med 'og' foran",
+                    "ar": "وَإِبْرَةٌ",
+                    "translit": "wa ʔib ra tun"
+                  }
+                ]
+              },
+              {
+                "title": "MODSÆTNING: SØN",
+                "ar": "اِبْنٌ",
+                "translit": "ʔib nun",
+                "note": "Intet hamzah-tegn, så alif er stum efter وَ.",
+                "rows": [
+                  {
+                    "label": "med 'og' foran",
+                    "ar": "وَابْنٌ",
+                    "translit": "wab nun"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et ord, der begynder med hamzah, kan også få ال. I **وَالْأَسَدُ** (og løven) forsvinder alif i ال, men hamzah i أَسَدٌ bliver: **wal ʔa sa du**."
+          },
+          {
+            "type": "text",
+            "text": "Her er tre slags alif, som du skal kunne kende forskel på i dette kapitel:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Funktion",
+              "Kendetegn",
+              "Eksempel",
+              "Læses"
+            ],
+            "rows": [
+              [
+                "Lang aa",
+                "Inde i et ord, efter en fatḥah, intet hamzah-tegn",
+                "بَابٌ",
+                "baa bun (dør)"
+              ],
+              [
+                "Hamzah-sæde",
+                "Bærer أ eller إ. Udtales altid",
+                "أُمٌّ",
+                "ʔum mun (mor)"
+              ],
+              [
+                "Forbindelses-alif",
+                "Begynder ordet, intet hamzah-tegn. Stum efter et andet ord",
+                "اَلْقَمَرُ، اِسْمٌ",
+                "ʔal qa ma ru, ʔis mun"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Placering",
+                "text": "Står alif inde i ordet efter en fatḥah? Så er den en lang aa."
+              },
+              {
+                "title": "Tegn",
+                "text": "Begynder den ordet og har et hamzah-tegn? Så udtales den hver gang."
+              },
+              {
+                "title": "Intet tegn",
+                "text": "Begynder ordet uden hamzah-tegn: forbindelses-alif. Udtales kun i begyndelsen af det, du siger."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At udelade en hamzah. وَأَسَدٌ er **wa ʔa sa dun**, aldrig 'wa sa dun'. Kun den almindelige alif uden hamzah-tegn kan forsvinde."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Saml det hele",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs disse fra højre mod venstre, ét ord ad gangen. Afgør først måne eller sol for hvert ord med ال. Udelad alif i ال i hvert ord, der kommer efter et andet ord."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MÅNE OG SOL",
+                "ar": "اَلْقَمَرُ وَالشَّمْسُ",
+                "translit": "ʔal qa ma ru wash sham su",
+                "caption": "månen og solen"
+              },
+              {
+                "title": "NAT OG DAG",
+                "ar": "اَللَّيْلُ وَالنَّهَارُ",
+                "translit": "ʔal lay lu wan na haa ru",
+                "caption": "natten og dagen"
+              },
+              {
+                "title": "EN KORT SÆTNING",
+                "ar": "اَلْوَلَدُ فِي الْبَيْتِ",
+                "translit": "ʔal wa la du fil bay ti",
+                "caption": "drengen er i huset"
+              },
+              {
+                "title": "EN HILSEN",
+                "ar": "أَهْلًا وَسَهْلًا",
+                "translit": "ʔah lan wa sah lan",
+                "caption": "velkommen"
+              },
+              {
+                "title": "ET HØFLIGT NEJ",
+                "ar": "لَا شُكْرًا",
+                "translit": "laa shuk ran",
+                "caption": "nej tak"
+              },
+              {
+                "title": "FARVEL",
+                "ar": "مَعَ السَّلَامَةِ",
+                "translit": "ma ʿas sa laa ma ti",
+                "caption": "farvel (ordret: med sikkerhed)",
+                "note": "Stum alif, solbogstav og en lam-alif i én vending."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tjek dig selv på den sidste: مَعَ ender på en fatḥah, alif i ال er stum, laam er stum, fordi س er et solbogstav, siin er fordoblet, og lam-alif giver en lang aa. Alle disse læsninger sker ved at læse videre (waṣl). Stopper du helt til sidst i en vending, så brug kapitel 5: مَعَ السَّلَامَةِ læses ma ʿas sa laa mah, hvor ة bliver til h."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Laam efterfulgt af alif skrives som én form, لا, og læses **laa**. Lam-alif afslutter en forbindelse.",
+      "Laam + jiim, ḥaa eller khaa kan tegnes som en ny form, men bogstaverne beholder deres normale lyde.",
+      "ال er kendeordet. Det hænger sammen med navneordet og læses **ʔal** i begyndelsen af det, du siger.",
+      "Månebogstaver (14): laam høres, som i **ʔal qa ma ru**. Solbogstaver (14): laam er stum, og solbogstavet fordobles, som i **ʔash sham su**.",
+      "Genvej: en shaddah på det første bogstav efter ال betyder solbogstav; en sukuun på laam betyder månebogstav.",
+      "Alif i ال er en forbindelses-alif: stum efter et andet ord (**wal qa ma ru**), udtalt i begyndelsen af det, du siger.",
+      "En alif med hamzah-tegn (أ, إ) udtales altid: **wa ʔa sa dun**. Kend forskel på tre alif: lang aa, hamzah-sæde, forbindelses-alif."
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch06-c001",
+      "front": {
+        "ar": "لَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "laa -- nej. Laam først, så alif (lang aa), skrevet som én krydset form."
+      },
+      "translit": "laa",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c002",
+      "front": {
+        "ar": "سَلَامٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sa laa mun -- fred. Lam-alif midt i et ord."
+      },
+      "translit": "sa laa mun",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c003",
+      "front": {
+        "ar": "ثَلَاثَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "tha laa tha tun -- tre."
+      },
+      "translit": "tha laa tha tun",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c004",
+      "front": {
+        "ar": "صَلَاةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṣa laa tun -- bøn."
+      },
+      "translit": "ṣa laa tun",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c005",
+      "front": {
+        "ar": "بِلَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bi laa -- uden. Baaʔ forbindes med lam-alif."
+      },
+      "translit": "bi laa",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c006",
+      "front": {
+        "ar": "وَلَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa laa -- og ikke. Waaw forbindes ikke, så lam-alif står alene."
+      },
+      "translit": "wa laa",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c007",
+      "front": {
+        "ar": "أَهْلًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔah lan -- velkommen. Alif efter tanween er kun en bærer: ingen lang aa."
+      },
+      "translit": "ʔah lan",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c008",
+      "front": {
+        "ar": "",
+        "en": "Hvordan kender du forskel på لا (lam-alif) og ال (kendeordet)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "I لا kommer laam først (til højre) og læner sig hen over alif: laa. I ال kommer alif først, og laam står ved siden af: ʔal."
+      },
+      "tags": [
+        "lam-alif",
+        "rule"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c009",
+      "front": {
+        "ar": "",
+        "en": "Ændrer den krydsede lam-alif-form lyden?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej. Det er bare laam + alif tegnet sammen og læst laa. Alif forbindes aldrig med næste bogstav, så en ny form begynder efter den."
+      },
+      "tags": [
+        "lam-alif",
+        "rule"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c010",
+      "front": {
+        "ar": "ثَلْجٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "thal jun -- is, sne. Laam læner sig ind mod hovedet på jiim."
+      },
+      "translit": "thal jun",
+      "tags": [
+        "laam-neighbours"
+      ],
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-c011",
+      "front": {
+        "ar": "لَحْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "laḥ mun -- kød. Laam + ḥaa."
+      },
+      "translit": "laḥ mun",
+      "tags": [
+        "laam-neighbours"
+      ],
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-c012",
+      "front": {
+        "ar": "",
+        "en": "Hvad betyder ال i begyndelsen af et navneord, og hvordan skrives det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kendeordet. Alif + laam hænger sammen med navneordet uden mellemrum og læses ʔal i begyndelsen af det, du siger."
+      },
+      "tags": [
+        "article",
+        "rule"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c013",
+      "front": {
+        "ar": "اَلْقَمَرُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal qa ma ru -- månen. Månebogstavet qaaf: laam høres."
+      },
+      "translit": "ʔal qa ma ru",
+      "tags": [
+        "article",
+        "moon"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c014",
+      "front": {
+        "ar": "اَلْبَيْتُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal bay tu -- huset. Månebogstavet baaʔ."
+      },
+      "translit": "ʔal bay tu",
+      "tags": [
+        "article",
+        "moon"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c015",
+      "front": {
+        "ar": "اَلشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔash sham su -- solen. Solbogstavet shiin: laam er stum, sh er fordoblet."
+      },
+      "translit": "ʔash sham su",
+      "tags": [
+        "article",
+        "sun"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c016",
+      "front": {
+        "ar": "اَلنَّجْمُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔan naj mu -- stjernen. Solbogstavet nuun, fordoblet."
+      },
+      "translit": "ʔan naj mu",
+      "tags": [
+        "article",
+        "sun"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c017",
+      "front": {
+        "ar": "اَلْجَمَلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ja ma lu -- kamelen. Månebogstavet jiim."
+      },
+      "translit": "ʔal ja ma lu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c018",
+      "front": {
+        "ar": "اَلْحَلِيبُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ḥa lii bu -- mælken. Månebogstavet ḥaa."
+      },
+      "translit": "ʔal ḥa lii bu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c019",
+      "front": {
+        "ar": "اَلْعَيْنُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ʿay nu -- øjet. Månebogstavet ʿayn."
+      },
+      "translit": "ʔal ʿay nu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c020",
+      "front": {
+        "ar": "اَلْفِيلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal fii lu -- elefanten. Månebogstavet faaʔ."
+      },
+      "translit": "ʔal fii lu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c021",
+      "front": {
+        "ar": "اَلْمَاءُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal maa ʔu -- vandet. Månebogstavet miim."
+      },
+      "translit": "ʔal maa ʔu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c022",
+      "front": {
+        "ar": "اَلْأَسَدُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ʔa sa du -- løven. Hamzah er et månebogstav."
+      },
+      "translit": "ʔal ʔa sa du",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c023",
+      "front": {
+        "ar": "",
+        "en": "Hvilke 14 bogstaver er månebogstaver (laam i ال høres)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ء ب ج ح خ ع غ ف ق ك م ه و ي. Eksempel: ʔal qa ma ru. I tekst med vokaltegn har laam en sukuun."
+      },
+      "tags": [
+        "moon",
+        "list"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c024",
+      "front": {
+        "ar": "اَلدَّرْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔad dar su -- lektionen. Solbogstavet daal, fordoblet."
+      },
+      "translit": "ʔad dar su",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c025",
+      "front": {
+        "ar": "اَلرَّجُلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔar ra ju lu -- manden. Solbogstavet raaʔ, fordoblet."
+      },
+      "translit": "ʔar ra ju lu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c026",
+      "front": {
+        "ar": "اَلسَّمَاءُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔas sa maa ʔu -- himlen. Solbogstavet siin, fordoblet."
+      },
+      "translit": "ʔas sa maa ʔu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c027",
+      "front": {
+        "ar": "اَللَّيْلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal lay lu -- natten. Laam er selv et solbogstav, så l er fordoblet."
+      },
+      "translit": "ʔal lay lu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c028",
+      "front": {
+        "ar": "اَلنَّهْرُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔan nah ru -- floden. Solbogstavet nuun, fordoblet."
+      },
+      "translit": "ʔan nah ru",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c029",
+      "front": {
+        "ar": "اَلتُّفَّاحُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔat tuf faa ḥu -- æblet. Solbogstavet taaʔ, fordoblet."
+      },
+      "translit": "ʔat tuf faa ḥu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c030",
+      "front": {
+        "ar": "",
+        "en": "Hvilke 14 bogstaver er solbogstaver (laam i ال er stum)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Laam skrives, men siges ikke, og solbogstavet fordobles."
+      },
+      "tags": [
+        "sun",
+        "list"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c031",
+      "front": {
+        "ar": "",
+        "en": "Hvordan ser du hurtigt i tekst med vokaltegn, at et navneord begynder med et solbogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En shaddah på det første bogstav efter ال (og ingen sukuun på laam). En sukuun på laam betyder månebogstav."
+      },
+      "tags": [
+        "sun",
+        "rule"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c032",
+      "front": {
+        "ar": "",
+        "en": "Hvordan siger du solbogstavet i ʔash sham su?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Sh holdes dobbelt så længe, ligesom l i 'sol-lys' sagt flydende. Du siger ikke l i ال."
+      },
+      "tags": [
+        "sun",
+        "rule"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c033",
+      "front": {
+        "ar": "وَالْقَمَرُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wal qa ma ru -- og månen. Alif i ال er stum efter وَ."
+      },
+      "translit": "wal qa ma ru",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c034",
+      "front": {
+        "ar": "بِالْقَلَمِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bil qa la mi -- med pennen. Alif er stum efter بِ."
+      },
+      "translit": "bil qa la mi",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c035",
+      "front": {
+        "ar": "فِي الْبَيْتِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fil bay ti -- i huset. Alif i ال er stum, og den lange ii i فِي forkortes foran laam."
+      },
+      "translit": "fil bay ti",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c036",
+      "front": {
+        "ar": "وَالشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wash sham su -- og solen. Alif og laam er begge stumme; sh er fordoblet."
+      },
+      "translit": "wash sham su",
+      "tags": [
+        "connecting-alif",
+        "sun"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c037",
+      "front": {
+        "ar": "اِسْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔis mun -- navn. Begynder med en forbindelses-alif (intet hamzah-tegn)."
+      },
+      "translit": "ʔis mun",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c038",
+      "front": {
+        "ar": "وَاسْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "was mun -- og et navn. Forbindelses-alif forsvinder efter وَ."
+      },
+      "translit": "was mun",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c039",
+      "front": {
+        "ar": "",
+        "en": "Hvornår udtales forbindelses-alif i ال?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun når den begynder det, du siger (ʔal). Efter et andet ord er den stum."
+      },
+      "tags": [
+        "connecting-alif",
+        "rule"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c040",
+      "front": {
+        "ar": "وَأَسَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa ʔa sa dun -- og en løve. En hamzah-alif udtales altid."
+      },
+      "translit": "wa ʔa sa dun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c041",
+      "front": {
+        "ar": "وَإِبْرَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa ʔib ra tun -- og en nål. Hamzah bliver efter وَ."
+      },
+      "translit": "wa ʔib ra tun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c042",
+      "front": {
+        "ar": "وَابْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wab nun -- og en søn. Intet hamzah-tegn, så alif forsvinder."
+      },
+      "translit": "wab nun",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c043",
+      "front": {
+        "ar": "",
+        "en": "Hvilket tegn viser, at en alif altid udtales?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et hamzah-tegn: أ (over) eller إ (under). Den udtales også efter et andet ord."
+      },
+      "tags": [
+        "hamzah",
+        "rule"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c044",
+      "front": {
+        "ar": "بَابٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa bun -- dør. Alif er en lang aa (efter fatḥah, inde i ordet)."
+      },
+      "translit": "baa bun",
+      "tags": [
+        "alif-jobs"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c045",
+      "front": {
+        "ar": "أُمٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔum mun -- mor. Alif er sædet for hamzah: udtales."
+      },
+      "translit": "ʔum mun",
+      "tags": [
+        "alif-jobs"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c046",
+      "front": {
+        "ar": "",
+        "en": "Nævn de tre slags alif, du skal kunne skelne."
+      },
+      "back": {
+        "ar": "",
+        "en": "1) lang aa efter fatḥah; 2) hamzah-sæde (أ إ), udtales altid; 3) forbindelses-alif i begyndelsen af et ord, stum efter et andet ord."
+      },
+      "tags": [
+        "alif-jobs",
+        "rule"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c047",
+      "front": {
+        "ar": "اَلْقَمَرُ وَالشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal qa ma ru wash sham su -- månen og solen."
+      },
+      "translit": "ʔal qa ma ru wash sham su",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c048",
+      "front": {
+        "ar": "اَللَّيْلُ وَالنَّهَارُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal lay lu wan na haa ru -- natten og dagen."
+      },
+      "translit": "ʔal lay lu wan na haa ru",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c049",
+      "front": {
+        "ar": "مَعَ السَّلَامَةِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ma ʿas sa laa ma ti -- farvel. Stum alif, solbogstav, lam-alif."
+      },
+      "translit": "ma ʿas sa laa ma ti",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c050",
+      "front": {
+        "ar": "أَهْلًا وَسَهْلًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔah lan wa sah lan -- velkommen."
+      },
+      "translit": "ʔah lan wa sah lan",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c051",
+      "front": {
+        "ar": "لِأَنَّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "li ʔan na -- fordi. Laam efterfulgt af en hamzah-alif: hamzah udtales, og der er ingen lang aa."
+      },
+      "translit": "li ʔan na",
+      "tags": [
+        "lam-alif",
+        "hamzah"
+      ],
+      "source": "lesson:lam-alif"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch06-q001",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "لَا"
+      },
+      "options": [
+        {
+          "en": "laa"
+        },
+        {
+          "en": "ʔal"
+        },
+        {
+          "en": "lal"
+        },
+        {
+          "en": "ʔaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laam kommer først, og så giver alif en lang aa: laa (nej). ʔal ville kræve en alif først.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q002",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "سَلَامٌ"
+      },
+      "options": [
+        {
+          "en": "sa la mun"
+        },
+        {
+          "en": "sa laa mun"
+        },
+        {
+          "en": "saa la mun"
+        },
+        {
+          "en": "sa lal mun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Den krydsede form efter siin er laam + alif, så laam efterfølges af en lang aa: sa laa mun.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q003",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "ثَلَاثَةٌ"
+      },
+      "options": [
+        {
+          "en": "tha la tha tun"
+        },
+        {
+          "en": "thaa la tha tun"
+        },
+        {
+          "en": "tha laa tha tun"
+        },
+        {
+          "en": "tha laa thaa tun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Lam-alif står i anden stavelse, så den lange aa kommer efter laam: tha laa tha tun.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q004",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "أَهْلًا"
+      },
+      "options": [
+        {
+          "en": "ʔah lan"
+        },
+        {
+          "en": "ʔah laa"
+        },
+        {
+          "en": "ʔah lun"
+        },
+        {
+          "en": "ʔal lan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah på laam giver -an (lan). Alif efter den er kun en bærer, ikke en lang aa.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q005",
+      "prompt": {
+        "en": "Hvilken er 'bi laa' (uden)?"
+      },
+      "options": [
+        {
+          "ar": "بِالْ"
+        },
+        {
+          "ar": "بِلَا"
+        },
+        {
+          "ar": "بُلَا"
+        },
+        {
+          "ar": "بَلَا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laam først, så alif: بِلَا. Valgmuligheden med alif først er kendeordet (bil), og de andre har den forkerte vokal på baaʔ.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q006",
+      "prompt": {
+        "en": "Hvilket ord indeholder en lam-alif (laam efterfulgt af alif)?"
+      },
+      "options": [
+        {
+          "ar": "اَلْقَمَرُ"
+        },
+        {
+          "ar": "لَحْمٌ"
+        },
+        {
+          "ar": "سَلَامٌ"
+        },
+        {
+          "ar": "قَلَمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سَلَامٌ har laam efterfulgt af alif. اَلْقَمَرُ har alif og så laam (kendeordet), og de to andre har ingen alif efter laam.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q007",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "لَحْمٌ"
+      },
+      "options": [
+        {
+          "en": "laḥ mun"
+        },
+        {
+          "en": "lakh mun"
+        },
+        {
+          "en": "laj mun"
+        },
+        {
+          "en": "lah mun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bogstavet efter laam har ingen prik: ḥaa. Jiim har en prik under, khaa har en prik over, og haaʔ ser anderledes ud.",
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-q008",
+      "prompt": {
+        "en": "Hvad ændrer det, når laam forbindes med jiim, ḥaa eller khaa?"
+      },
+      "options": [
+        {
+          "en": "Hvordan bogstaverne tegnes"
+        },
+        {
+          "en": "Hvordan bogstaverne lyder"
+        },
+        {
+          "en": "Rækkefølgen af bogstaverne"
+        },
+        {
+          "en": "Hvilke bogstaver der er stumme"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun formen. Bogstaverne beholder deres normale lyde og deres normale rækkefølge.",
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-q009",
+      "prompt": {
+        "en": "Hvad betyder ال i begyndelsen af et navneord?"
+      },
+      "options": [
+        {
+          "en": "kendeordet"
+        },
+        {
+          "en": "og"
+        },
+        {
+          "en": "ikke"
+        },
+        {
+          "en": "i"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif + laam foran et navneord er kendeordet. 'Og' er وَ, 'ikke' er لَا, 'i' er فِي.",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q010",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "اَلْقَمَرُ"
+      },
+      "options": [
+        {
+          "en": "ʔal qa ma ru"
+        },
+        {
+          "en": "ʔaq qa ma ru"
+        },
+        {
+          "en": "ʔal ka ma ru"
+        },
+        {
+          "en": "ʔal qa ma ra"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qaaf er et månebogstav, så laam udtales: ʔal qa ma ru. Laam har en sukuun.",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q011",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "اَلشَّمْسُ"
+      },
+      "options": [
+        {
+          "en": "ʔal sham su"
+        },
+        {
+          "en": "ʔash sham su"
+        },
+        {
+          "en": "ʔas sham su"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Shiin er et solbogstav: laam er stum, og sh er fordoblet (shaddah viser det).",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q012",
+      "prompt": {
+        "en": "Hvilken er 'ʔan naj mu' (stjernen)?"
+      },
+      "options": [
+        {
+          "ar": "اَلْنَجْمُ"
+        },
+        {
+          "ar": "اَلنَّجْمُ"
+        },
+        {
+          "ar": "اَلنَجْمُ"
+        },
+        {
+          "ar": "اَلنَّحْمُ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Nuun er et solbogstav, så den bærer shaddah, og laam har ingen sukuun. Den sidste valgmulighed bytter jiim ud med ḥaa.",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q013",
+      "prompt": {
+        "en": "Hvilket af disse er et månebogstav?"
+      },
+      "options": [
+        {
+          "ar": "د",
+          "en": "daal"
+        },
+        {
+          "ar": "ش",
+          "en": "shiin"
+        },
+        {
+          "ar": "ف",
+          "en": "faaʔ"
+        },
+        {
+          "ar": "ن",
+          "en": "nuun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Faaʔ er et månebogstav (اَلْفِيلُ). Daal, shiin og nuun er alle solbogstaver.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q014",
+      "prompt": {
+        "en": "Hvilket ord begynder med et månebogstav efter ال?"
+      },
+      "options": [
+        {
+          "ar": "اَلصَّبَاحُ"
+        },
+        {
+          "ar": "اَلْعَيْنُ"
+        },
+        {
+          "ar": "اَلزَّهْرَةُ"
+        },
+        {
+          "ar": "اَلدَّرْسُ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ʿayn er et månebogstav, så laam høres: ʔal ʿay nu. Ṣaad, zaay og daal er solbogstaver.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q015",
+      "prompt": {
+        "en": "Hvor mange månebogstaver er der?"
+      },
+      "options": [
+        {
+          "en": "10"
+        },
+        {
+          "en": "12"
+        },
+        {
+          "en": "14"
+        },
+        {
+          "en": "18"
+        }
+      ],
+      "correct": 2,
+      "explanation": "De 28 bogstaver deles i 14 månebogstaver og 14 solbogstaver.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q016",
+      "prompt": {
+        "en": "Hvilket par er sorteret rigtigt?"
+      },
+      "options": [
+        {
+          "en": "كَلْبٌ (hund) er et måneord, نَهْرٌ (flod) er et solord"
+        },
+        {
+          "en": "كَلْبٌ er et solord, نَهْرٌ er et måneord"
+        },
+        {
+          "en": "Begge er måneord"
+        },
+        {
+          "en": "Begge er solord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kaaf er et månebogstav: ʔal kal bu. Nuun er et solbogstav: ʔan nah ru.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q017",
+      "prompt": {
+        "en": "Hvilket af disse er et solbogstav?"
+      },
+      "options": [
+        {
+          "ar": "ج",
+          "en": "jiim"
+        },
+        {
+          "ar": "ك",
+          "en": "kaaf"
+        },
+        {
+          "ar": "ر",
+          "en": "raaʔ"
+        },
+        {
+          "ar": "ع",
+          "en": "ʿayn"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Raaʔ er et solbogstav (اَلرَّجُلُ). Jiim, kaaf og ʿayn er månebogstaver.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q018",
+      "prompt": {
+        "en": "Tre af disse er solbogstaver. Hvilket er det, der ikke passer?"
+      },
+      "options": [
+        {
+          "ar": "ت",
+          "en": "taaʔ"
+        },
+        {
+          "ar": "ث",
+          "en": "thaaʔ"
+        },
+        {
+          "ar": "ج",
+          "en": "jiim"
+        },
+        {
+          "ar": "ذ",
+          "en": "dhaal"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Jiim er et månebogstav. Taaʔ, thaaʔ og dhaal er solbogstaver.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q019",
+      "prompt": {
+        "en": "Hvilket ord begynder med et solbogstav efter ال?"
+      },
+      "options": [
+        {
+          "ar": "اَلْفِيلُ"
+        },
+        {
+          "ar": "اَلْيَدُ"
+        },
+        {
+          "ar": "اَلنَّهْرُ"
+        },
+        {
+          "ar": "اَلْكَلْبُ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun er et solbogstav: ʔan nah ru. Faaʔ, yaaʔ og kaaf er månebogstaver.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q020",
+      "prompt": {
+        "en": "Hvilket ord begynder IKKE med et solbogstav?"
+      },
+      "options": [
+        {
+          "ar": "اَلتُّفَّاحُ"
+        },
+        {
+          "ar": "اَلدَّرْسُ"
+        },
+        {
+          "ar": "اَلْمَاءُ"
+        },
+        {
+          "ar": "اَلنَّهْرُ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Miim er et månebogstav: ʔal maa ʔu. De tre andre begynder med taaʔ, daal og nuun, som alle er solbogstaver.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q021",
+      "prompt": {
+        "en": "Hvad er det hurtigste tegn i tekst med vokaltegn på, at et navneord begynder med et solbogstav?"
+      },
+      "options": [
+        {
+          "en": "En shaddah på det første bogstav efter ال"
+        },
+        {
+          "en": "En sukuun på laam"
+        },
+        {
+          "en": "En fatḥah på alif"
+        },
+        {
+          "en": "Tanween til sidst"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En shaddah på det første bogstav efter ال betyder, at laam smelter ind i det. En sukuun på laam betyder månebogstav.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q022",
+      "prompt": {
+        "en": "Hvad sker der med laam i ال i اَلشَّمْسُ?"
+      },
+      "options": [
+        {
+          "en": "Skrevet, men ikke udtalt"
+        },
+        {
+          "en": "Udtalt og skrevet"
+        },
+        {
+          "en": "Hverken skrevet eller udtalt"
+        },
+        {
+          "en": "Udtalt, men ikke skrevet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laam skrives altid. Med et solbogstav er den stum, og solbogstavet fordobles i stedet.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q023",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "اَللَّيْلُ"
+      },
+      "options": [
+        {
+          "en": "ʔal ay lu"
+        },
+        {
+          "en": "ʔal lay lu"
+        },
+        {
+          "en": "ʔal lay yu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laam er et solbogstav, så l er fordoblet: ʔal lay lu. Et enkelt l ville mangle den dobbelte lyd.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q024",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وَالْقَمَرُ"
+      },
+      "options": [
+        {
+          "en": "wal qa ma ru"
+        },
+        {
+          "en": "wa ʔal qa ma ru"
+        },
+        {
+          "en": "waa qa ma ru"
+        },
+        {
+          "en": "wal ka ma ru"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Efter وَ er alif i ال stum, og laam hænger sig på waaw: wal qa ma ru.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q025",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وَالشَّمْسُ"
+      },
+      "options": [
+        {
+          "en": "wal sham su"
+        },
+        {
+          "en": "wash sham su"
+        },
+        {
+          "en": "wa ʔash sham su"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif er stum efter وَ, laam er stum, fordi shiin er et solbogstav, og sh er fordoblet.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q026",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "فِي الْبَيْتِ"
+      },
+      "options": [
+        {
+          "en": "fii ʔal bay ti"
+        },
+        {
+          "en": "fil bay ti"
+        },
+        {
+          "en": "fiib bay ti"
+        },
+        {
+          "en": "fii bay ti"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Baaʔ er et månebogstav, så laam høres. Alif er stum efter فِي, og den lange ii forkortes foran laam: fil bay ti.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q027",
+      "prompt": {
+        "en": "Hvornår udtales alif i ال?"
+      },
+      "options": [
+        {
+          "en": "Kun når ال begynder det, du siger"
+        },
+        {
+          "en": "Altid"
+        },
+        {
+          "en": "Aldrig"
+        },
+        {
+          "en": "Kun foran solbogstaver"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er en forbindelses-alif: udtalt i begyndelsen af det, du siger, og stum efter et andet ord.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q028",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وَابْنٌ"
+      },
+      "options": [
+        {
+          "en": "wa ʔib nun"
+        },
+        {
+          "en": "wab nun"
+        },
+        {
+          "en": "waa ib nun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "اِبْنٌ har intet hamzah-tegn, så dens alif er en forbindelses-alif og forsvinder efter وَ.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q029",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وَأُمٌّ"
+      },
+      "options": [
+        {
+          "en": "wa ʔum mun"
+        },
+        {
+          "en": "wum mun"
+        },
+        {
+          "en": "waa um mun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif har et hamzah-tegn, så den udtales altid: wa ʔum mun.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q030",
+      "prompt": {
+        "en": "Hvilket ords alif er stum efter وَ?"
+      },
+      "options": [
+        {
+          "ar": "أَخٌ"
+        },
+        {
+          "ar": "اِسْمٌ"
+        },
+        {
+          "ar": "أُمٌّ"
+        },
+        {
+          "ar": "إِبْرَةٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kun اِسْمٌ har intet hamzah-tegn (forbindelses-alif): was mun. De andre har et hamzah-tegn og bliver udtalt.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q031",
+      "prompt": {
+        "en": "Hvilken alif er en forbindelses-alif?"
+      },
+      "options": [
+        {
+          "ar": "بَابٌ"
+        },
+        {
+          "ar": "أَسَدٌ"
+        },
+        {
+          "ar": "اِسْمٌ"
+        },
+        {
+          "ar": "إِبْرَةٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Forbindelses-alif begynder ordet uden hamzah-tegn. Alif i بَابٌ er en lang aa, og de to andre bærer en hamzah.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q032",
+      "prompt": {
+        "en": "Hvilken opgave har alif i dette ord?",
+        "ar": "نَارٌ"
+      },
+      "options": [
+        {
+          "en": "Lang aa"
+        },
+        {
+          "en": "Hamzah-sæde"
+        },
+        {
+          "en": "Forbindelses-alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den står inde i ordet lige efter en fatḥah, så den forlænger vokalen: naa run.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q033",
+      "prompt": {
+        "en": "Hvilken opgave har alif i dette ord?",
+        "ar": "أُمٌّ"
+      },
+      "options": [
+        {
+          "en": "Forbindelses-alif"
+        },
+        {
+          "en": "Lang aa"
+        },
+        {
+          "en": "Hamzah-sæde"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den begynder ordet og har et hamzah-tegn, så den er sædet for hamzah og udtales altid: ʔum mun.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q034",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مَعَ السَّلَامَةِ"
+      },
+      "options": [
+        {
+          "en": "ma ʿas sa laa ma ti"
+        },
+        {
+          "en": "ma ʿal sa laa ma ti"
+        },
+        {
+          "en": "ma ʿa ʔas sa laa ma ti"
+        },
+        {
+          "en": "ma ʿas sa la ma ti"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif er stum efter مَعَ, siin er et solbogstav (fordoblet, laam stum), og lam-alif giver en lang aa.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-q035",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "أَهْلًا وَسَهْلًا"
+      },
+      "options": [
+        {
+          "en": "ʔah lan wa sah lan"
+        },
+        {
+          "en": "ʔah laa wa sah laa"
+        },
+        {
+          "en": "ʔal lan wa sah lan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween giver lan, ikke laa. Ordet begynder med en hamzah-alif, ikke kendeordet.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-q036",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مَلَأَ"
+      },
+      "options": [
+        {
+          "en": "ma laa"
+        },
+        {
+          "en": "ma la ʔa"
+        },
+        {
+          "en": "ma laa ʔa"
+        },
+        {
+          "en": "ma la"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif har et hamzah-tegn, så det er en hamzah, der altid udtales, ikke en lang aa: ma la ʔa.",
+      "source": "lesson:lam-alif"
+    }
+  ]
+}

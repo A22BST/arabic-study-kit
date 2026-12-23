@@ -1,0 +1,18 @@
+{
+  "id": "arabic-literacy-open-da",
+  "title": "Arabisk læsning for begyndere",
+  "author": "Arabic Study Kit",
+  "edition": "open",
+  "language": "da",
+  "credit": "Originale lektioner, flashkort og quizzer på dansk.",
+  "chapters": [
+    { "n": 1, "title": "Det arabiske alfabet" },
+    { "n": 2, "title": "Korte vokaler og andre tegn" },
+    { "n": 3, "title": "Lange vokaler" },
+    { "n": 4, "title": "Specielle bogstaver og hamzah" },
+    { "n": 5, "title": "Ordendelser: at læse videre og at stoppe" },
+    { "n": 6, "title": "Bogstavkombinationer og kendeordet" },
+    { "n": 7, "title": "Arabiske tal" },
+    { "n": 8, "title": "At læse Koranens tegn" }
+  ]
+}

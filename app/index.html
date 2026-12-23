@@ -5,23 +5,23 @@
   <meta name="theme-color" content="#12294a">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Arabic Study Kit">
-  <title>Arabic Study Kit</title>
+  <meta name="apple-mobile-web-app-title" content="Arabic Study Kit" data-i18n-content="appTitle">
+  <title data-i18n="appTitle">Arabic Study Kit</title>
   <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
-<header><div class="wrap heading"><div><p class="eyebrow">READ · RECALL · REMEMBER</p><h1>Arabic Study Kit</h1></div><button id="theme" aria-label="Toggle dark mode">Dark mode</button></div></header>
+<header><div class="wrap heading"><div><p class="eyebrow" data-i18n="eyebrow">READ · RECALL · REMEMBER</p><h1 data-i18n="appTitle">Arabic Study Kit</h1></div><button id="theme" aria-label="Toggle dark mode" data-i18n-aria="themeToggleAria">Dark mode</button></div></header>
 <main class="wrap">
-  <section class="settings" aria-label="Study selection">
-    <label id="course-label">Course<select id="course"></select></label>
-    <div class="scope"><label>Scope<select id="scope"><option value="single">Only chapter</option><option value="range">Chapter range</option></select></label><div class="chapter-selects"><label id="from-label" hidden><span id="from-text">From</span><select id="from" aria-labelledby="from-text"></select></label><label><span id="chapter-label">Chapter</span><select id="chapter" aria-labelledby="chapter-label"></select></label></div></div>
+  <section class="settings" aria-label="Study selection" data-i18n-aria="studySelection">
+    <label id="course-label"><span data-i18n="course">Course</span><select id="course"></select></label>
+    <div class="scope"><label><span data-i18n="scope">Scope</span><select id="scope"><option value="single" data-i18n="onlyChapter">Only chapter</option><option value="range" data-i18n="chapterRange">Chapter range</option></select></label><div class="chapter-selects"><label id="from-label" hidden><span id="from-text" data-i18n="from">From</span><select id="from" aria-labelledby="from-text"></select></label><label><span id="chapter-label" data-i18n="chapter">Chapter</span><select id="chapter" aria-labelledby="chapter-label"></select></label></div></div>
   </section>
   <p id="loading" role="status">Loading your course…</p><div id="errors" role="status"></div>
-  <nav aria-label="Study modes"><button data-mode="cards" aria-pressed="true">Flashcards</button><button data-mode="quiz" aria-pressed="false">Quiz</button><button data-mode="mistakes" aria-pressed="false">Mistakes <span id="mistake-count">0</span></button><button data-mode="sheet" aria-pressed="false">Sheet</button></nav>
-  <section id="study" aria-label="Study area"></section>
-  <section class="backup"><h2>Your progress</h2><p id="history"></p><p>iOS can clear local storage. Export your progress occasionally to keep a backup.</p><div class="actions"><button id="export">Export progress</button><label class="button" for="import">Import progress</label><input id="import" type="file" accept="application/json,.json" hidden></div><label>Import method<select id="import-method"><option value="merge">Merge with saved progress</option><option value="replace">Replace saved progress</option></select></label><p id="backup-status" role="status"></p></section>
+  <nav aria-label="Study modes" data-i18n-aria="studyModes"><button data-mode="cards" aria-pressed="true" data-i18n="flashcards">Flashcards</button><button data-mode="quiz" aria-pressed="false" data-i18n="quiz">Quiz</button><button data-mode="mistakes" aria-pressed="false"><span data-i18n="mistakes">Mistakes</span> <span id="mistake-count">0</span></button><button data-mode="sheet" aria-pressed="false" data-i18n="sheet">Sheet</button></nav>
+  <section id="study" aria-label="Study area" data-i18n-aria="studyArea"></section>
+  <section class="backup"><h2 data-i18n="yourProgress">Your progress</h2><p id="history"></p><p data-i18n="backupNote">iOS can clear local storage. Export your progress occasionally to keep a backup.</p><div class="actions"><button id="export" data-i18n="exportProgress">Export progress</button><label class="button" for="import" data-i18n="importProgress">Import progress</label><input id="import" type="file" accept="application/json,.json" hidden></div><label><span data-i18n="importMethod">Import method</span><select id="import-method"><option value="merge" data-i18n="importMerge">Merge with saved progress</option><option value="replace" data-i18n="importReplace">Replace saved progress</option></select></label><p id="backup-status" role="status"></p></section>
 </main>
 <footer class="wrap"><p id="course-title"></p><p id="credit">Content: Beginner's Guide to Arabic Literacy, Dr. Islam Fekry</p><p id="offline-status" role="status"></p></footer>
 </body></html>

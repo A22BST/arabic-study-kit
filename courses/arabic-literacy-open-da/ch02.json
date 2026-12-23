@@ -1,0 +1,2480 @@
+{
+  "chapter": 2,
+  "title": "Korte vokaler og andre tegn",
+  "lesson": {
+    "intro": "Når du har læst dette kapitel, kan du læse et ord med alle tegn højt, slag for slag: de tre korte vokaler, sukuun, tanween og shaddah. Du behøver kun bogstaverne fra kapitel 1.",
+    "sections": [
+      {
+        "id": "marks-and-sounds",
+        "heading": "Bogstaver og tegn",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "I kapitel 1 lærte du de 28 bogstaver. Næsten alle står for **konsonanter**: lyde som b, t, s og m, der dannes ved at lukke eller indsnævre munden. En **vokal** er den åbne lyd mellem konsonanter: a, u eller i. Arabisk skriver konsonanterne som hele bogstaver. De korte vokaler er ikke bogstaver. De er små **tegn** over eller under et bogstav, og samlet kaldes de **harakaat** (ét tegn hedder en harakah)."
+          },
+          {
+            "type": "text",
+            "text": "Et tegn har ingen lyd i sig selv. Det fortæller dig, hvordan du afslutter lyden af det bogstav, det sidder på. I dette kapitel lærer du seks tegn. Her er de på ét bogstav, ب (bogstavet baaʔ), så du kan se hele rækken, før vi tager dem ét ad gangen."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn på ب",
+              "Navn",
+              "Hvad det fortæller dig"
+            ],
+            "rows": [
+              [
+                "بَ",
+                "fatḥah",
+                "den korte vokal a"
+              ],
+              [
+                "بُ",
+                "ḍammah",
+                "den korte vokal u"
+              ],
+              [
+                "بِ",
+                "kasrah",
+                "den korte vokal i"
+              ],
+              [
+                "بْ",
+                "sukuun",
+                "ingen vokal efter konsonanten"
+              ],
+              [
+                "بٌ",
+                "tanween",
+                "en ekstra n-lyd i slutningen af et ord"
+              ],
+              [
+                "بّ",
+                "shaddah",
+                "konsonanten er fordoblet"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et kursus som dette viser alle tegn. Almindelige tekster for voksne, fx en avis, udelader de fleste af dem, og læserne udfylder dem, fordi de kender ordet. Når du lærer med alle tegnene først, opbygger du den viden."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Sådan skrives translitterationen her:",
+            "text": "Under hvert arabisk ord ser du dets lyd med latinske bogstaver, med mellemrum mellem hvert **slag** (et slag er en stavelse, fx qa la mun). Brug den som støtte, og tryk på Lyt for at høre den rigtige lyd. Afsnittet om stavelser forklarer slag fuldt ud."
+          }
+        ]
+      },
+      {
+        "id": "three-short-vowels",
+        "heading": "De tre korte vokaler",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Hver kort vokal er ét lille tegn med sit eget navn. **Fatḥah** er en kort skrå streg skrevet **over** bogstavet. Den giver lyden **a**, som a i \"kat\". **Ḍammah** er en lille krølle, lidt som et lille و, skrevet **over** bogstavet. Den giver **u**, en kort udgave af u i \"sur\". **Kasrah** er en kort skrå streg skrevet **under** bogstavet. Den giver **i**, en kort udgave af vokalen i \"ti\"."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH",
+                "kicker": "over bogstavet · a",
+                "ar": "بَ",
+                "translit": "ba",
+                "caption": "b + a = **ba**",
+                "note": "Som a i \"kat\"."
+              },
+              {
+                "title": "ḌAMMAH",
+                "kicker": "krølle over bogstavet · u",
+                "ar": "بُ",
+                "translit": "bu",
+                "caption": "b + u = **bu**",
+                "note": "Som u i \"sur\", men kort."
+              },
+              {
+                "title": "KASRAH",
+                "kicker": "under bogstavet · i",
+                "ar": "بِ",
+                "translit": "bi",
+                "caption": "b + i = **bi**",
+                "note": "Som vokalen i \"ti\", men kort."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Når du skal læse ét bogstav med sit tegn, så sig konsonanten og derefter vokalen, smeltet sammen til én hurtig lyd: s + a = sa. Kort betyder kort: cirka ét tap med fingeren. Ved siden af de fire tunge bogstaver ص ض ط ظ og ved siden af ق lyder a'et som regel dybere og rundere, lidt som a i \"far\", men stadig kort. Tryk på Lyt ved قَ og sammenlign med سَ."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ÉT BOGSTAV, TRE VOKALER (SEEN)",
+                "rows": [
+                  {
+                    "label": "fatḥah",
+                    "ar": "سَ",
+                    "translit": "sa"
+                  },
+                  {
+                    "label": "ḍammah",
+                    "ar": "سُ",
+                    "translit": "su"
+                  },
+                  {
+                    "label": "kasrah",
+                    "ar": "سِ",
+                    "translit": "si"
+                  }
+                ]
+              },
+              {
+                "title": "ÉT BOGSTAV, TRE VOKALER (MEEM)",
+                "rows": [
+                  {
+                    "label": "fatḥah",
+                    "ar": "مَ",
+                    "translit": "ma"
+                  },
+                  {
+                    "label": "ḍammah",
+                    "ar": "مُ",
+                    "translit": "mu"
+                  },
+                  {
+                    "label": "kasrah",
+                    "ar": "مِ",
+                    "translit": "mi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl: at læse vokalen først.",
+            "text": "Dit øje møder ofte tegnet, før det lander på bogstavet, så begyndere siger \"ab\" for بَ. Lyden kommer altid **efter** konsonanten: b, så a. Alle tegn i dette kapitel virker sådan: bogstavet kommer først i lyden, tegnet afslutter den."
+          }
+        ]
+      },
+      {
+        "id": "sukuun",
+        "heading": "Sukuun: ingen vokal",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nogle gange har en konsonant ingen vokal efter sig. Så bærer bogstavet en **sukuun**, en lille cirkel over det. Det betyder \"stilhed\": sig konsonanten og stop, uden vokal efter. Så مَنْ er m + a og derefter et almindeligt n: **man**. Bogstavet med sukuun hænger altid fast på lyden før det og afslutter det slag."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HVEM",
+                "ar": "مَنْ",
+                "translit": "man",
+                "caption": "m + a, derefter n uden vokal"
+              },
+              {
+                "title": "HVOR MANGE, HVOR MEGET",
+                "ar": "كَمْ",
+                "translit": "kam",
+                "caption": "k + a, derefter m uden vokal"
+              },
+              {
+                "title": "ET ORD DER STARTER ET JA/NEJ-SPØRGSMÅL",
+                "ar": "هَلْ",
+                "translit": "hal",
+                "caption": "h + a, derefter l uden vokal"
+              },
+              {
+                "title": "FRA",
+                "ar": "مِنْ",
+                "translit": "min",
+                "caption": "m + i, derefter n uden vokal"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Disse fire er rigtige hverdagsord. Læg mærke til, at de ender ligesom danske ord som \"kan\" og \"ham\": på en konsonant, uden noget efter. Læg også mærke til, at et ord aldrig starter med et bogstav med sukuun: ordets første bogstav har altid et vokaltegn."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl: at tilføje en vokal til et bogstav med sukuun.",
+            "text": "En cirkel betyder stop, ikke \"pres lige et lille a ind\". At læse مَنْ som \"ma na\" eller \"man-e\" er forkert. Hvis arabisk ville have en vokal dér, ville der stå en."
+          }
+        ]
+      },
+      {
+        "id": "tanween",
+        "heading": "Tanween: det afsluttende n",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Tanween** er et fordoblet vokaltegn skrevet på ordets **sidste bogstav**. Det tilføjer en kort **n**-lyd helt til sidst, efter vokalen. Der er tre. To ḍammah giver **-un**, to fatḥah giver **-an**, og to kasrah giver **-in**. N'et er en del af det sidste slag: qa la **mun**."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ḌAMMAH-TANWEEN",
+                "kicker": "to ḍammah · -un",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "pen"
+              },
+              {
+                "title": "FATḤAH-TANWEEN",
+                "kicker": "to fatḥah · -an",
+                "ar": "قَلَمًا",
+                "translit": "qa la man",
+                "caption": "pen (endelsen -an)"
+              },
+              {
+                "title": "KASRAH-TANWEEN",
+                "kicker": "to kasrah · -in",
+                "ar": "قَلَمٍ",
+                "translit": "qa la min",
+                "caption": "pen (endelsen -in)"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "N'et i tanween skrives **aldrig som bogstavet nuun**. Det findes kun i lyden, vist med det fordoblede tegn. Ved fatḥah-tanween ser du som regel en ekstra alif efter sidste bogstav, som i قَلَمًا. Det er meget almindeligt, og ordet ender stadig bare på -an. Hvorfor alif'en står der, forklares i kapitel 4."
+          },
+          {
+            "type": "text",
+            "text": "Tanween står i enden af mange navneord og betyder nogenlunde \"en ...\" (en pen). Hvilken af de tre endelser et ord får, afhænger af dets rolle i sætningen. Det valg lærer dette kursus ikke. Indtil videre er din eneste opgave at **læse** alle tre endelser rigtigt."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ÉT ORD, TRE ENDELSER",
+                "caption": "dreng",
+                "rows": [
+                  {
+                    "label": "-un",
+                    "ar": "وَلَدٌ",
+                    "translit": "wa la dun"
+                  },
+                  {
+                    "label": "-an",
+                    "ar": "وَلَدًا",
+                    "translit": "wa la dan"
+                  },
+                  {
+                    "label": "-in",
+                    "ar": "وَلَدٍ",
+                    "translit": "wa la din"
+                  }
+                ]
+              },
+              {
+                "title": "ÉT ORD, TRE ENDELSER",
+                "caption": "mund",
+                "rows": [
+                  {
+                    "label": "-un",
+                    "ar": "فَمٌ",
+                    "translit": "fa mun"
+                  },
+                  {
+                    "label": "-an",
+                    "ar": "فَمًا",
+                    "translit": "fa man"
+                  },
+                  {
+                    "label": "-in",
+                    "ar": "فَمٍ",
+                    "translit": "fa min"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl: at tabe n'et.",
+            "text": "Hvis du siger qa la mu i stedet for qa la mun, udelader du tanween. N'et er hele pointen med tegnet. Tilføj heller ikke en separat vokal efter det: ordet stopper på n'et."
+          }
+        ]
+      },
+      {
+        "id": "syllables",
+        "heading": "Stavelser: at læse slag for slag",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En **stavelse** er ét slag i et ord: et stykke, du siger i ét åndedrag. Dansk \"blyant\" har to; arabisk قَلَمٌ har tre. Du skal bruge to slags. En **åben stavelse** er en konsonant plus en vokal: ba, mu, li. En **lukket stavelse** er en konsonant plus en vokal plus endnu en konsonant med sukuun: man, kal, mak. Det sidste slag i et ord med tanween ender på n-lyden, som i mun."
+          },
+          {
+            "type": "text",
+            "text": "Reglen for at dele et ord i slag er kort. **Hvert bogstav med et vokaltegn starter et nyt slag. Et bogstav med sukuun hører med til slaget før.** Bogstaver læses fra højre mod venstre, så det første slag er det til højre."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se",
+                "text": "Start til højre. Læg mærke til tegnet på hvert bogstav."
+              },
+              {
+                "title": "Gruppér",
+                "text": "Hvert bogstav med vokal starter et slag. Et bogstav med sukuun hører med til slaget før."
+              },
+              {
+                "title": "Sig",
+                "text": "Sig hvert slag (konsonant, så vokal), og kør dem derefter sammen."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "PEN",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "3 åbne slag: qa · la · mun"
+              },
+              {
+                "title": "SOL",
+                "ar": "شَمْسٌ",
+                "translit": "sham sun",
+                "caption": "2 slag: sham · sun"
+              },
+              {
+                "title": "SKRIVEBORD, KONTOR",
+                "ar": "مَكْتَبٌ",
+                "translit": "mak ta bun",
+                "caption": "3 slag: mak · ta · bun"
+              },
+              {
+                "title": "MOSKE",
+                "ar": "مَسْجِدٌ",
+                "translit": "mas ji dun",
+                "caption": "3 slag: mas · ji · dun"
+              },
+              {
+                "title": "FLOD",
+                "ar": "نَهْرٌ",
+                "translit": "nah run",
+                "caption": "2 slag: nah · run"
+              },
+              {
+                "title": "BRØD",
+                "ar": "خُبْزٌ",
+                "translit": "khub zun",
+                "caption": "2 slag: khub · zun"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl: at stave bogstav for bogstav og at flytte bogstavet med sukuun.",
+            "text": "Stav ikke ordet ud (q-a-l-a-m). Gruppér først, og sig så ordet. Og skub aldrig et bogstav med sukuun over på næste slag: شَمْسٌ er sham sun, ikke sha msun. Bogstavet med sukuun bliver altid hos slaget før."
+          }
+        ]
+      },
+      {
+        "id": "shaddah",
+        "heading": "Shaddah: en fordoblet konsonant",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Shaddah** er et lille tegn formet som et lille w, skrevet over et bogstav. Det fortæller dig, at konsonanten er **fordoblet**: den tæller som to bogstaver. Arabisk behandler det som et bogstav med sukuun efterfulgt af samme bogstav med en vokal. Så قِطٌّ er **qiṭ** (ṭ lukker det første slag) plus **ṭun** (ṭ åbner det andet)."
+          },
+          {
+            "type": "text",
+            "text": "Sådan siger du det: brug **hold og slip**. Luk munden for konsonanten, og hold den et øjeblik (hold), og slip så ud i vokalen (slip). Dansk gør det i sammensatte ord: sig \"nat-tog\" langsomt, og mærk, at t'et holdes mellem de to led. Arabisk gør det inde i ét ord, og en fordoblet konsonant varer cirka dobbelt så længe som en enkelt. Dobbeltbogstaver i dansk stavning (som i \"hatte\") gør ikke konsonanten længere, så de duer ikke som eksempel."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "KAT",
+                "ar": "قِطٌّ",
+                "translit": "qiṭ ṭun",
+                "caption": "ṭ to gange: qiṭ + ṭun"
+              },
+              {
+                "title": "BJØRN",
+                "ar": "دُبٌّ",
+                "translit": "dub bun",
+                "caption": "b to gange: dub + bun"
+              },
+              {
+                "title": "FARBROR",
+                "ar": "عَمٌّ",
+                "translit": "ʿam mun",
+                "caption": "m to gange: ʿam + mun"
+              },
+              {
+                "title": "BEDSTEFAR",
+                "ar": "جَدٌّ",
+                "translit": "jad dun",
+                "caption": "d to gange: jad + dun"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Shaddah kan også stå midt i et ord, og så deler den ordet på det sted. I مُعَلِّمٌ er ل fordoblet, så du får ʿal | li."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LÆRER",
+                "ar": "مُعَلِّمٌ",
+                "translit": "mu ʿal li mun",
+                "caption": "4 slag: mu · ʿal · li · mun"
+              },
+              {
+                "title": "STIGE",
+                "ar": "سُلَّمٌ",
+                "translit": "sul la mun",
+                "caption": "3 slag: sul · la · mun"
+              },
+              {
+                "title": "UNDERVISER",
+                "ar": "مُدَرِّسٌ",
+                "translit": "mu dar ri sun",
+                "caption": "4 slag: mu · dar · ri · sun"
+              },
+              {
+                "title": "SYGEPLEJERSKE",
+                "ar": "مُمَرِّضٌ",
+                "translit": "mu mar ri ḍun",
+                "caption": "4 slag: mu · mar · ri · ḍun"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl: at springe fordoblingen over.",
+            "text": "At læse مُعَلِّمٌ som mu ʿa li mun mister et slag. I arabisk er fordoblingen en del af ordets form, så udelades den, får du et andet ord eller slet intet ord. Tæl det fordoblede bogstav to gange: ʿal, li."
+          }
+        ]
+      },
+      {
+        "id": "stacking-marks",
+        "heading": "Tegn sammen: rækkefølgen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et bogstav kan bære to tegn på én gang. Det mest almindelige par er en shaddah plus en vokal. Når du **skriver** dem, står shaddah øverst, en fatḥah eller ḍammah sættes lige over den, og en kasrah står under bogstavet (nogle skrifttyper stikker den lige under shaddah i stedet; læsningen er den samme). En shaddah står altid sammen med en vokal eller med tanween, aldrig med sukuun. Når du **læser** dem, ændrer rækkefølgen sig aldrig: **konsonanten, så dens fordobling, så vokalen.**"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SHADDAH + FATḤAH",
+                "ar": "لَّ",
+                "translit": "l la",
+                "caption": "l, l, a"
+              },
+              {
+                "title": "SHADDAH + ḌAMMAH",
+                "ar": "لُّ",
+                "translit": "l lu",
+                "caption": "l, l, u"
+              },
+              {
+                "title": "SHADDAH + KASRAH",
+                "ar": "لِّ",
+                "translit": "l li",
+                "caption": "l, l, i",
+                "note": "Kasrah står under bogstavet."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et sidste bogstav kan bære shaddah og tanween sammen: قِطٌّ. Læs det i samme rækkefølge. ṭ fordobles, og så kommer vokalen med sit n: ṭ, ṭ, un."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find",
+                "text": "Find shaddah på bogstavet."
+              },
+              {
+                "title": "Fordobl",
+                "text": "Sig bogstavet to gange. Den første kopi lukker slaget før."
+              },
+              {
+                "title": "Åbn",
+                "text": "Sig den anden kopi med vokalen (og n'et ved tanween)."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl: at sætte vokalen før fordoblingen.",
+            "text": "Fordi en kasrah står nedenunder og en shaddah ovenover, siger nogle læsere vokalen først: \"li l\". Rækkefølgen i lyden er fast: لِّ er l li, aldrig li l. En shaddah er ikke en vokal og ændrer ikke vokalen ved siden af."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Saml det hele",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nu skal du bruge det hele. For hvert ord herunder: dæk translitterationen til, og gå gennem de tre trin: find hvert tegn, gruppér bogstaverne i slag, og sig slagene flydende. Husk sukuun, tanween og shaddah undervejs. Afdæk så svaret, og tryk på Lyt for at tjekke."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "KØKKEN",
+                "ar": "مَطْبَخٌ",
+                "translit": "maṭ ba khun",
+                "caption": "3 slag, sukuun på ط"
+              },
+              {
+                "title": "MAND",
+                "ar": "رَجُلٌ",
+                "translit": "ra ju lun",
+                "caption": "3 åbne slag, tanween -un"
+              },
+              {
+                "title": "GULD",
+                "ar": "ذَهَبٌ",
+                "translit": "dha ha bun",
+                "caption": "3 åbne slag, tanween -un"
+              },
+              {
+                "title": "BARN",
+                "ar": "طِفْلٌ",
+                "translit": "ṭif lun",
+                "caption": "2 slag, sukuun på ف"
+              },
+              {
+                "title": "KÆRLIGHED",
+                "ar": "حُبٌّ",
+                "translit": "ḥub bun",
+                "caption": "ḥub + bun, shaddah på ب"
+              },
+              {
+                "title": "UNDERVISER",
+                "ar": "مُدَرِّسٌ",
+                "translit": "mu dar ri sun",
+                "caption": "shaddah midt i ordet"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Prøv samme metode på et nyt ord: عَسَلٌ. Tegn: ع har en fatḥah, س har en fatḥah, ل har ḍammah-tanween. Slag: ʿa | sa | lun. Hele ordet: **ʿa sa lun**, honning. Kan du gøre det langsomt og rigtigt, kommer farten med øvelse."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "Læs hvert ord højt, før du trykker på Lyt. At sige det selv og så høre forskellen er den hurtigste måde at rette et forkert slag på."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Et tegn sidder på et bogstav, men lyden kommer efter konsonanten: بَ er b + a = ba, aldrig ab.",
+      "Fatḥah (over) = a, ḍammah (krølle over) = u, kasrah (under) = i.",
+      "Sukuun (en lille cirkel) betyder ingen vokal: konsonanten lukker slaget, som i مَنْ man.",
+      "Tanween (et fordoblet tegn på sidste bogstav) tilføjer en n-lyd efter vokalen: un, an eller in.",
+      "Shaddah betyder, at konsonanten tælles to gange: første kopi lukker et slag, anden åbner det næste, som i مُعَلِّمٌ mu ʿal li mun.",
+      "Sådan læser du et ord: find hvert tegn, gruppér bogstaverne i slag, sig så slagene flydende og tjek med Lyt."
+    ]
+  },
+  "sheet": {
+    "title": "Korte vokaler og andre tegn, gjort enkelt.",
+    "subtitle": "En visuel guide til vokaltegn, sukuun, tanween og shaddah",
+    "coreIdea": "Et tegn sidder på et bogstav, men du siger **først konsonanten, så tegnets lyd**: بَ = b + a = **ba**. Del ord i **slag**: et bogstav med vokal starter ét, et sukuun-bogstav hører med til det før.",
+    "coreIdeaNote": "Læs aldrig vokalen før dens bogstav.",
+    "sections": [
+      {
+        "heading": "Tre korte vokaler",
+        "note": "Sig konsonanten, så vokalen",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH",
+                "kicker": "over · a",
+                "ar": "بَ",
+                "translit": "ba",
+                "caption": "som \"kat\""
+              },
+              {
+                "title": "ḌAMMAH",
+                "kicker": "krølle over · u",
+                "ar": "بُ",
+                "translit": "bu",
+                "caption": "som \"sur\", kort"
+              },
+              {
+                "title": "KASRAH",
+                "kicker": "under · i",
+                "ar": "بِ",
+                "translit": "bi",
+                "caption": "som \"ti\", kort"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sukuun og slag",
+        "note": "En cirkel betyder ingen vokal",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SUKUUN",
+                "kicker": "lukker slaget",
+                "ar": "مَنْ",
+                "translit": "man",
+                "caption": "m + a, så n"
+              },
+              {
+                "title": "ÅBNE SLAG",
+                "kicker": "konsonant + vokal",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "3 slag"
+              },
+              {
+                "title": "LUKKET SLAG",
+                "kicker": "sukuun hører med til slaget før",
+                "ar": "شَمْسٌ",
+                "translit": "sham sun",
+                "caption": "2 slag"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tanween",
+        "note": "En n-lyd til sidst, aldrig et bogstav",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TO ḌAMMAH",
+                "kicker": "-un",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun"
+              },
+              {
+                "title": "TO FATḤAH",
+                "kicker": "-an",
+                "ar": "قَلَمًا",
+                "translit": "qa la man",
+                "note": "Ofte med en ekstra alif (kapitel 4)."
+              },
+              {
+                "title": "TO KASRAH",
+                "kicker": "-in",
+                "ar": "قَلَمٍ",
+                "translit": "qa la min"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Shaddah",
+        "note": "Tæller som to bogstaver",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "I SLUTNINGEN",
+                "kicker": "hold og slip",
+                "ar": "قِطٌّ",
+                "translit": "qiṭ ṭun",
+                "caption": "ṭ lukker, ṭ åbner"
+              },
+              {
+                "title": "MIDT I ORDET",
+                "kicker": "deler ordet",
+                "ar": "مُعَلِّمٌ",
+                "translit": "mu ʿal li mun",
+                "caption": "ʿal | li"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Læserækkefølge",
+        "note": "Altid den samme",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se",
+                "text": "Læg mærke til tegnet på hvert bogstav, fra højre."
+              },
+              {
+                "title": "Gruppér",
+                "text": "Vokal starter et slag; sukuun hører med til det før."
+              },
+              {
+                "title": "Sig",
+                "text": "Bogstav, fordobling, vokal, så sidste n. Sig det flydende."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Undgå denne fejl:",
+            "text": "At læse بَ som \"ab\" eller لِّ som \"li l\". Konsonanten kommer altid først, så fordoblingen, så vokalen."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Øvelser.",
+    "exerciseIntro": "Seks korte øvelser ud fra lektionen, uden ekstra materiale.",
+    "exerciseTips": [
+      {
+        "title": "Sig det højt",
+        "text": "Sig hvert svar, før du tjekker med Lyt."
+      },
+      {
+        "title": "Start langsomt",
+        "text": "Slag for slag er hurtigere i længden end at gætte."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Navngiv hvert tegn og dets lyd",
+        "method": "Tag et bogstav med et tegn. Sig **navnet** (fatḥah, ḍammah, kasrah), så **konsonant + vokal** sammen. Tjek med Lyt.",
+        "example": {
+          "ar": "بِ",
+          "translit": "bi",
+          "note": "kasrah, under bogstavet · i"
+        },
+        "contrast": {
+          "ar": "بَ",
+          "translit": "ba",
+          "note": "fatḥah, over bogstavet · a"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Del et ord i slag",
+        "method": "Gå fra højre mod venstre. **Hvert bogstav med vokal starter et slag.** Et **sukuun**-bogstav hører med til slaget før. Skriv slagene med mellemrum, og sig dem.",
+        "example": {
+          "ar": "مَكْتَبٌ",
+          "translit": "mak ta bun",
+          "note": "3 slag · ك hører med til første slag"
+        },
+        "contrast": {
+          "ar": "مَكَتَبٌ",
+          "translit": "ma ka ta bun",
+          "note": "Ingen sukuun: 4 slag"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Find sukuun",
+        "method": "Led efter den lille cirkel. Marker den. Den slutter et slag, så bogstavet før plus bogstavet med cirklen er ét lukket slag. **Tilføj ingen vokal.**",
+        "example": {
+          "ar": "نَهْرٌ",
+          "translit": "nah run",
+          "note": "JA · ه har en sukuun"
+        },
+        "contrast": {
+          "ar": "جَمَلٌ",
+          "translit": "ja ma lun",
+          "note": "NEJ · hvert bogstav har en vokal"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Læs tanween-endelsen",
+        "method": "Se på det **sidste bogstav**. To ḍammah = **un**, to fatḥah = **an**, to kasrah = **in**. Sig altid **n**.",
+        "example": {
+          "ar": "قَلَمٍ",
+          "translit": "qa la min",
+          "note": "to kasrah · -in"
+        },
+        "contrast": {
+          "ar": "قَلَمًا",
+          "translit": "qa la man",
+          "note": "to fatḥah · -an"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Find og sig shaddah",
+        "method": "Find det fordoblede bogstav. Sig det **to gange**: først lukker det slaget før, så åbner det næste med sin vokal. **Hold, og slip så.**",
+        "example": {
+          "ar": "دُبٌّ",
+          "translit": "dub bun",
+          "note": "ب to gange · 2 slag"
+        },
+        "contrast": {
+          "ar": "دُبٌ",
+          "translit": "du bun",
+          "note": "Ingen shaddah: forkert læsning"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Skriv det ud fra lyden",
+        "method": "Dæk det arabiske til, og sig en translitteration. Skriv ordet på arabisk med **alle tegn**, og tjek det. Start med konsonanterne, tilføj tegnene til sidst.",
+        "example": {
+          "ar": "سُلَّمٌ",
+          "translit": "sul la mun",
+          "note": "stige · ل med shaddah + fatḥah"
+        }
+      }
+    ],
+    "exerciseFooter": "Hvis et ord føles svært, så stop og del det i slag. Næsten alle problemer i dette kapitel handler om gruppering, ikke om lyd."
+  },
+  "cards": [
+    {
+      "id": "ch02-c001",
+      "front": {
+        "ar": "بَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ba -- fatḥah: en lille skrå streg over bogstavet giver et kort a"
+      },
+      "translit": "ba",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c002",
+      "front": {
+        "ar": "بُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bu -- ḍammah: en lille krølle over bogstavet giver et kort u"
+      },
+      "translit": "bu",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c003",
+      "front": {
+        "ar": "بِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bi -- kasrah: en lille skrå streg under bogstavet giver et kort i"
+      },
+      "translit": "bi",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c004",
+      "front": {
+        "ar": "",
+        "en": "Fatḥah: hvor skrives den, og hvilken lyd giver den?"
+      },
+      "back": {
+        "ar": "بَ",
+        "en": "En kort skrå streg over bogstavet. Den giver et kort a, som i \"kat\"."
+      },
+      "translit": "ba",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c005",
+      "front": {
+        "ar": "",
+        "en": "Ḍammah: hvor skrives den, og hvilken lyd giver den?"
+      },
+      "back": {
+        "ar": "بُ",
+        "en": "En lille krølle over bogstavet. Den giver et kort u (som i \"sur\", bare kortere)."
+      },
+      "translit": "bu",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c006",
+      "front": {
+        "ar": "",
+        "en": "Kasrah: hvor skrives den, og hvilken lyd giver den?"
+      },
+      "back": {
+        "ar": "بِ",
+        "en": "En kort skrå streg under bogstavet. Den giver et kort i (som vokalen i \"ti\", bare kortere)."
+      },
+      "translit": "bi",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c007",
+      "front": {
+        "ar": "سَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sa -- fatḥah: konsonanten s, så et kort a"
+      },
+      "translit": "sa",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c008",
+      "front": {
+        "ar": "دُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "du -- ḍammah: konsonanten d, så et kort u"
+      },
+      "translit": "du",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c009",
+      "front": {
+        "ar": "رِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ri -- kasrah: konsonanten r, så et kort i"
+      },
+      "translit": "ri",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c010",
+      "front": {
+        "ar": "قَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa -- fatḥah på ق: et kort a, som regel lidt dybere end i sa"
+      },
+      "translit": "qa",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c011",
+      "front": {
+        "ar": "مُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu -- ḍammah: konsonanten m, så et kort u"
+      },
+      "translit": "mu",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c012",
+      "front": {
+        "ar": "",
+        "en": "I بَ, hvad kommer først i lyden: konsonanten eller vokalen?"
+      },
+      "back": {
+        "ar": "بَ",
+        "en": "Konsonanten. b, så a: ba, aldrig ab. Tegnet afslutter det bogstav, det sidder på."
+      },
+      "translit": "ba",
+      "tags": [
+        "short-vowel",
+        "common-mistake"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c013",
+      "front": {
+        "ar": "",
+        "en": "Sukuun: hvordan ser det ud, og hvad gør det?"
+      },
+      "back": {
+        "ar": "مَنْ",
+        "en": "En lille cirkel over bogstavet. Konsonanten har ingen vokal efter sig: den lukker slaget, som i man."
+      },
+      "translit": "man",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c014",
+      "front": {
+        "ar": "مَنْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "man -- hvem"
+      },
+      "translit": "man",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c015",
+      "front": {
+        "ar": "كَمْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "kam -- hvor mange, hvor meget"
+      },
+      "translit": "kam",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c016",
+      "front": {
+        "ar": "هَلْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hal -- et ord der starter et ja/nej-spørgsmål"
+      },
+      "translit": "hal",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c017",
+      "front": {
+        "ar": "مِنْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "min -- fra"
+      },
+      "translit": "min",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c018",
+      "front": {
+        "ar": "",
+        "en": "Hvad er en lukket stavelse (slag)?"
+      },
+      "back": {
+        "ar": "كَلْ",
+        "en": "En konsonant, en vokal og så endnu en konsonant med sukuun: man, kal, mak, sham."
+      },
+      "translit": "kal",
+      "tags": [
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c019",
+      "front": {
+        "ar": "",
+        "en": "Hvor havner et bogstav med sukuun, når du deler et ord i slag?"
+      },
+      "back": {
+        "ar": "شَمْسٌ",
+        "en": "Det bliver hos slaget før: sham sun, ikke sha msun."
+      },
+      "translit": "sham sun",
+      "tags": [
+        "syllable",
+        "common-mistake"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c020",
+      "front": {
+        "ar": "قَلَمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa la mun -- pen"
+      },
+      "translit": "qa la mun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c021",
+      "front": {
+        "ar": "وَلَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dun -- dreng"
+      },
+      "translit": "wa la dun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c022",
+      "front": {
+        "ar": "شَمْسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sham sun -- sol"
+      },
+      "translit": "sham sun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c023",
+      "front": {
+        "ar": "قَمَرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa ma run -- måne"
+      },
+      "translit": "qa ma run",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c024",
+      "front": {
+        "ar": "جَمَلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja ma lun -- kamel"
+      },
+      "translit": "ja ma lun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c025",
+      "front": {
+        "ar": "نَهْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "nah run -- flod"
+      },
+      "translit": "nah run",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c026",
+      "front": {
+        "ar": "كَلْبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "kal bun -- hund"
+      },
+      "translit": "kal bun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c027",
+      "front": {
+        "ar": "مَكْتَبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mak ta bun -- skrivebord, kontor"
+      },
+      "translit": "mak ta bun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c028",
+      "front": {
+        "ar": "مَسْجِدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mas ji dun -- moske"
+      },
+      "translit": "mas ji dun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c029",
+      "front": {
+        "ar": "خُبْزٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "khub zun -- brød"
+      },
+      "translit": "khub zun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c030",
+      "front": {
+        "ar": "ذَهَبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dha ha bun -- guld"
+      },
+      "translit": "dha ha bun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c031",
+      "front": {
+        "ar": "بِنْتٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bin tun -- pige"
+      },
+      "translit": "bin tun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c032",
+      "front": {
+        "ar": "",
+        "en": "Tanween: hvad tilføjer det, og hvor?"
+      },
+      "back": {
+        "ar": "قَلَمٌ",
+        "en": "En kort n-lyd efter vokalen, på ordets sidste bogstav. Det skrives aldrig som et separat bogstav nuun."
+      },
+      "translit": "qa la mun",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c033",
+      "front": {
+        "ar": "",
+        "en": "To ḍammah på sidste bogstav: hvad er endelsen?"
+      },
+      "back": {
+        "ar": "قَلَمٌ",
+        "en": "Endelsen er -un: qa la mun. Sig altid n'et."
+      },
+      "translit": "qa la mun",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c034",
+      "front": {
+        "ar": "",
+        "en": "To fatḥah på sidste bogstav (ofte med en ekstra alif): hvad er endelsen?"
+      },
+      "back": {
+        "ar": "قَلَمًا",
+        "en": "Endelsen er -an: qa la man. Den ekstra alif forklares i kapitel 4."
+      },
+      "translit": "qa la man",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c035",
+      "front": {
+        "ar": "",
+        "en": "To kasrah under sidste bogstav: hvad er endelsen?"
+      },
+      "back": {
+        "ar": "قَلَمٍ",
+        "en": "Endelsen er -in: qa la min."
+      },
+      "translit": "qa la min",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c036",
+      "front": {
+        "ar": "وَلَدًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dan -- dreng, med endelsen -an"
+      },
+      "translit": "wa la dan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c037",
+      "front": {
+        "ar": "فَمٍ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fa min -- mund, med endelsen -in"
+      },
+      "translit": "fa min",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c038",
+      "front": {
+        "ar": "",
+        "en": "Shaddah: hvordan ser den ud, og hvad gør den?"
+      },
+      "back": {
+        "ar": "قِطٌّ",
+        "en": "Et lille tegn som et lille w over et bogstav. Konsonanten er fordoblet: første kopi lukker et slag, anden åbner det næste."
+      },
+      "translit": "qiṭ ṭun",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c039",
+      "front": {
+        "ar": "",
+        "en": "Hvad er læserækkefølgen for et bogstav med shaddah og en vokal?"
+      },
+      "back": {
+        "ar": "لِّ",
+        "en": "Konsonant, så fordobling, så vokal: لِّ er l li, aldrig li l."
+      },
+      "translit": "l li",
+      "tags": [
+        "shaddah",
+        "common-mistake"
+      ],
+      "source": "lesson:stacking-marks"
+    },
+    {
+      "id": "ch02-c040",
+      "front": {
+        "ar": "قِطٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qiṭ ṭun -- kat"
+      },
+      "translit": "qiṭ ṭun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c041",
+      "front": {
+        "ar": "دُبٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dub bun -- bjørn"
+      },
+      "translit": "dub bun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c042",
+      "front": {
+        "ar": "عَمٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿam mun -- farbror"
+      },
+      "translit": "ʿam mun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c043",
+      "front": {
+        "ar": "جَدٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "jad dun -- bedstefar"
+      },
+      "translit": "jad dun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c044",
+      "front": {
+        "ar": "سُلَّمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sul la mun -- stige"
+      },
+      "translit": "sul la mun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c045",
+      "front": {
+        "ar": "مُعَلِّمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu ʿal li mun -- lærer"
+      },
+      "translit": "mu ʿal li mun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c046",
+      "front": {
+        "ar": "مُدَرِّسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu dar ri sun -- underviser, lærer"
+      },
+      "translit": "mu dar ri sun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c047",
+      "front": {
+        "ar": "مُمَرِّضٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu mar ri ḍun -- sygeplejerske"
+      },
+      "translit": "mu mar ri ḍun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c048",
+      "front": {
+        "ar": "رَجُلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ra ju lun -- mand"
+      },
+      "translit": "ra ju lun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch02-c049",
+      "front": {
+        "ar": "طِفْلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭif lun -- barn"
+      },
+      "translit": "ṭif lun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:put-it-together"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch02-q001",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "سِ"
+      },
+      "options": [
+        {
+          "en": "sa"
+        },
+        {
+          "en": "su"
+        },
+        {
+          "en": "si"
+        },
+        {
+          "en": "is"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Kasrah under bogstavet giver i, og konsonanten kommer først: s + i = si. \"is\" sætter vokalen før bogstavet.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q002",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مُ"
+      },
+      "options": [
+        {
+          "en": "ma"
+        },
+        {
+          "en": "mi"
+        },
+        {
+          "en": "um"
+        },
+        {
+          "en": "mu"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ḍammah giver u efter konsonanten: m + u = mu. \"um\" vender rækkefølgen om.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q003",
+      "prompt": {
+        "en": "Hvilken læses \"ka\"?"
+      },
+      "options": [
+        {
+          "ar": "كُ"
+        },
+        {
+          "ar": "كِ"
+        },
+        {
+          "ar": "كَ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ka har fatḥah (en kort streg over). كُ er ku og كِ er ki.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q004",
+      "prompt": {
+        "en": "Hvilket bogstav har en kasrah?"
+      },
+      "options": [
+        {
+          "ar": "بَ"
+        },
+        {
+          "ar": "بُ"
+        },
+        {
+          "ar": "بِ"
+        },
+        {
+          "ar": "بْ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Kasrah er den korte skrå streg under bogstavet. De andre er fatḥah (over), ḍammah (krølle) og sukuun (cirkel).",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q005",
+      "prompt": {
+        "en": "Hvad er den rigtige lydrækkefølge i رِ?",
+        "ar": "رِ"
+      },
+      "options": [
+        {
+          "en": "r, så i (ri)"
+        },
+        {
+          "en": "i, så r (ir)"
+        },
+        {
+          "en": "kun i"
+        },
+        {
+          "en": "kun r"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Konsonanten kommer altid først, så vokalen: ri. At læse vokalen først (ir) er den almindeligste begynderfejl.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q006",
+      "prompt": {
+        "en": "Hvad fortæller en lille cirkel over et bogstav dig?"
+      },
+      "options": [
+        {
+          "en": "Vokalen er lang"
+        },
+        {
+          "en": "Konsonanten har ingen vokal efter sig"
+        },
+        {
+          "en": "Konsonanten er fordoblet"
+        },
+        {
+          "en": "Der tilføjes en n-lyd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Cirklen er sukuun: sig konsonanten og stop. En fordoblet konsonant er en shaddah, og en tilføjet n-lyd er tanween.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q007",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مَنْ"
+      },
+      "options": [
+        {
+          "en": "mana"
+        },
+        {
+          "en": "man"
+        },
+        {
+          "en": "min"
+        },
+        {
+          "en": "ma"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Sukuun på ن betyder ingen vokal efter: m + a, så n = man. \"mana\" tilføjer en vokal, der ikke er der.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q008",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "هَلْ"
+      },
+      "options": [
+        {
+          "en": "lah"
+        },
+        {
+          "en": "hul"
+        },
+        {
+          "en": "hal"
+        },
+        {
+          "en": "ha la"
+        }
+      ],
+      "correct": 2,
+      "explanation": "h + a, så l med sukuun = hal. \"lah\" læser ordet fra venstre mod højre: arabisk går fra højre mod venstre.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q009",
+      "prompt": {
+        "en": "Hvilken læses \"kam\"?"
+      },
+      "options": [
+        {
+          "ar": "كُمْ"
+        },
+        {
+          "ar": "كِمْ"
+        },
+        {
+          "ar": "كَمْ"
+        },
+        {
+          "ar": "كَمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "kam er كَمْ: fatḥah på ك og sukuun på م. كَمٌ ville være ka mun, med tanween.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q010",
+      "prompt": {
+        "en": "Hvor mange slag (stavelser) har قَلَمٌ?",
+        "ar": "قَلَمٌ"
+      },
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "3"
+        },
+        {
+          "en": "4"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hvert bogstav har et vokaltegn, så hvert starter et slag: qa | la | mun = 3.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q011",
+      "prompt": {
+        "en": "Hvordan deler man شَمْسٌ rigtigt i slag?",
+        "ar": "شَمْسٌ"
+      },
+      "options": [
+        {
+          "en": "sha msun"
+        },
+        {
+          "en": "sham sun"
+        },
+        {
+          "en": "sh am sun"
+        },
+        {
+          "en": "sha mu sun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "م har en sukuun, så det bliver hos slaget før: sham | sun.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q012",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مَكْتَبٌ"
+      },
+      "options": [
+        {
+          "en": "ma ka ta bun"
+        },
+        {
+          "en": "ma kat bun"
+        },
+        {
+          "en": "mak ta bun"
+        },
+        {
+          "en": "mak ta bin"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Sukuun på ك lukker det første slag (mak). Så ta, så bun med n'et fra tanween.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q013",
+      "prompt": {
+        "en": "Tre af disse ord har ingen sukuun. Hvilket har en sukuun?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "وَلَدٌ"
+        },
+        {
+          "ar": "نَهْرٌ"
+        },
+        {
+          "ar": "جَمَلٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "نَهْرٌ har en sukuun på ه (nah run). De tre andre giver hvert bogstav en vokal: qa la mun, wa la dun, ja ma lun.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q014",
+      "prompt": {
+        "en": "Hvilken læses \"kal bun\"?"
+      },
+      "options": [
+        {
+          "ar": "كَلَبٌ"
+        },
+        {
+          "ar": "كَلْبٌ"
+        },
+        {
+          "ar": "كُلْبٌ"
+        },
+        {
+          "ar": "كَلْبٍ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "kal bun skal have fatḥah på ك, sukuun på ل og ḍammah-tanween. كَلَبٌ har ingen sukuun (ka la bun); كُلْبٌ har den forkerte vokal; كَلْبٍ ender på -in.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q015",
+      "prompt": {
+        "en": "Hvilken læses \"ja ma lun\"?"
+      },
+      "options": [
+        {
+          "ar": "جَمْلٌ"
+        },
+        {
+          "ar": "جُمَلٌ"
+        },
+        {
+          "ar": "جَمَلٍ"
+        },
+        {
+          "ar": "جَمَلٌ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ja ma lun har tre åbne slag og ender på ḍammah-tanween. جَمْلٌ har en sukuun (jam lun), جُمَلٌ starter med u, og جَمَلٍ ender på -in.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q016",
+      "prompt": {
+        "en": "Hvordan ender dette ord?",
+        "ar": "قَلَمٌ"
+      },
+      "options": [
+        {
+          "en": "-un"
+        },
+        {
+          "en": "-an"
+        },
+        {
+          "en": "-in"
+        },
+        {
+          "en": "-u"
+        }
+      ],
+      "correct": 0,
+      "explanation": "To ḍammah giver -un: vokalen u plus en kort n-lyd. N'et udtales altid.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q017",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "قَلَمٍ"
+      },
+      "options": [
+        {
+          "en": "qa la mun"
+        },
+        {
+          "en": "qa la man"
+        },
+        {
+          "en": "qa la min"
+        },
+        {
+          "en": "qa la mi"
+        }
+      ],
+      "correct": 2,
+      "explanation": "To kasrah under sidste bogstav giver -in. \"mi\" taber n'et.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q018",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وَلَدًا"
+      },
+      "options": [
+        {
+          "en": "wa la dun"
+        },
+        {
+          "en": "wa la din"
+        },
+        {
+          "en": "wa la dan"
+        },
+        {
+          "en": "wa la da"
+        }
+      ],
+      "correct": 2,
+      "explanation": "To fatḥah giver -an. Alif'en efter sidste bogstav er meget almindelig ved denne endelse; ordet ender bare på -an (kapitel 4 forklarer alif).",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q019",
+      "prompt": {
+        "en": "Hvad tilføjer tanween i slutningen af et ord?"
+      },
+      "options": [
+        {
+          "en": "En kort n-lyd efter vokalen"
+        },
+        {
+          "en": "En lang vokal"
+        },
+        {
+          "en": "En fordoblet konsonant"
+        },
+        {
+          "en": "Et tavst stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween tilføjer en n-lyd efter vokalen: un, an eller in.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q020",
+      "prompt": {
+        "en": "Skrives tanweens n som et separat bogstav nuun?"
+      },
+      "options": [
+        {
+          "en": "Nej: det findes kun i lyden, vist med det fordoblede tegn"
+        },
+        {
+          "en": "Ja: et nuun skrives efter ordet"
+        },
+        {
+          "en": "Ja, men kun med to fatḥah"
+        },
+        {
+          "en": "Nej: og det udtales heller ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "N'et findes kun i lyden; det fordoblede tegn fortæller dig, at du skal sige det. Det er aldrig et separat bogstav.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q021",
+      "prompt": {
+        "en": "Hvilket af disse ord ender IKKE på tanween?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "وَلَدًا"
+        },
+        {
+          "ar": "فَمٍ"
+        },
+        {
+          "ar": "كَمْ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "كَمْ ender på sukuun (kam). De tre andre ender på to ḍammah, to fatḥah og to kasrah.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q022",
+      "prompt": {
+        "en": "Hvilken læses \"fa min\"?"
+      },
+      "options": [
+        {
+          "ar": "فَمٌ"
+        },
+        {
+          "ar": "فَمًا"
+        },
+        {
+          "ar": "فَمٍ"
+        },
+        {
+          "ar": "فِمٍ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "fa min skal have to kasrah under sidste bogstav. فَمٌ er fa mun, فَمًا er fa man, og فِمٍ har kasrah på første bogstav (fi min).",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q023",
+      "prompt": {
+        "en": "Hvad fortæller shaddah dig?"
+      },
+      "options": [
+        {
+          "en": "Konsonanten er fordoblet"
+        },
+        {
+          "en": "Vokalen er lang"
+        },
+        {
+          "en": "Der er ingen vokal"
+        },
+        {
+          "en": "Der tilføjes en n-lyd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Shaddah tæller konsonanten to gange: første kopi lukker et slag, og anden åbner det næste.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q024",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "قِطٌّ"
+      },
+      "options": [
+        {
+          "en": "qi ṭun"
+        },
+        {
+          "en": "qiṭ ṭun"
+        },
+        {
+          "en": "qiṭ ṭan"
+        },
+        {
+          "en": "qi ṭu ṭun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط er fordoblet: qiṭ lukker det første slag, og ṭun åbner det andet, med -un fra tanween.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q025",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "دُبٌّ"
+      },
+      "options": [
+        {
+          "en": "du bun"
+        },
+        {
+          "en": "dub dun"
+        },
+        {
+          "en": "dub bun"
+        },
+        {
+          "en": "du bbun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ب er fordoblet, så du får dub | bun. \"du bun\" springer fordoblingen over.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q026",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مُعَلِّمٌ"
+      },
+      "options": [
+        {
+          "en": "mu ʿa li mun"
+        },
+        {
+          "en": "mu ʿal li mun"
+        },
+        {
+          "en": "mu ʿal mun"
+        },
+        {
+          "en": "mu ʿa lil mun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ل er fordoblet: ʿal lukker et slag, li åbner det næste. Det giver fire slag: mu | ʿal | li | mun.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q027",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مُدَرِّسٌ"
+      },
+      "options": [
+        {
+          "en": "mu da ri sun"
+        },
+        {
+          "en": "mud dar sun"
+        },
+        {
+          "en": "mu dar ris un"
+        },
+        {
+          "en": "mu dar ri sun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ر er fordoblet: dar | ri. Fire slag i alt: mu | dar | ri | sun.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q028",
+      "prompt": {
+        "en": "Hvilken læses \"sul la mun\"?"
+      },
+      "options": [
+        {
+          "ar": "سُلَمٌ"
+        },
+        {
+          "ar": "سُلْمٌ"
+        },
+        {
+          "ar": "سُلَّمٌ"
+        },
+        {
+          "ar": "سَلَّمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "sul la mun skal have ḍammah på س, så ل med shaddah og fatḥah. سُلَمٌ har ingen fordobling, سُلْمٌ har en sukuun i stedet, og سَلَّمٌ starter med a.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q029",
+      "prompt": {
+        "en": "Hvilken læses \"jad dun\"?"
+      },
+      "options": [
+        {
+          "ar": "جَدٌ"
+        },
+        {
+          "ar": "جَدٌّ"
+        },
+        {
+          "ar": "جُدٌّ"
+        },
+        {
+          "ar": "جِدٌّ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "jad dun er جَدٌّ: fatḥah på ج, så د med shaddah og tanween. جَدٌ har ingen shaddah og ville være ja dun; de andre ændrer første vokal.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q030",
+      "prompt": {
+        "en": "Hvor skrives en kasrah på et bogstav, der også har shaddah?"
+      },
+      "options": [
+        {
+          "en": "Under bogstavet"
+        },
+        {
+          "en": "Over shaddah"
+        },
+        {
+          "en": "Inde i shaddah"
+        },
+        {
+          "en": "Før bogstavet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Shaddah står øverst, en fatḥah eller ḍammah over den, og en kasrah under bogstavet. I lyden er rækkefølgen stadig konsonant, fordobling, vokal.",
+      "source": "lesson:stacking-marks"
+    },
+    {
+      "id": "ch02-q031",
+      "prompt": {
+        "en": "En elev læser لِّ som \"li l\". Hvad er der galt?",
+        "ar": "لِّ"
+      },
+      "options": [
+        {
+          "en": "Intet, det er rigtigt"
+        },
+        {
+          "en": "Fordoblingen skal komme først: l li"
+        },
+        {
+          "en": "Vokalen skal være a"
+        },
+        {
+          "en": "Det skal læses uden fordobling"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Rækkefølgen er altid konsonant, fordobling, så vokal: l li. \"li l\" sætter vokalen før fordoblingen.",
+      "source": "lesson:stacking-marks"
+    },
+    {
+      "id": "ch02-q032",
+      "prompt": {
+        "en": "Hvilket ord indeholder en fordoblet konsonant?"
+      },
+      "options": [
+        {
+          "ar": "مَكْتَبٌ"
+        },
+        {
+          "ar": "شَمْسٌ"
+        },
+        {
+          "ar": "مُعَلِّمٌ"
+        },
+        {
+          "ar": "قَلَمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Kun مُعَلِّمٌ har en shaddah (på ل). De andre har en sukuun eller intet ekstra tegn.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q033",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بِنْتٌ"
+      },
+      "options": [
+        {
+          "en": "bi ni tun"
+        },
+        {
+          "en": "bin tun"
+        },
+        {
+          "en": "bin tin"
+        },
+        {
+          "en": "bi na tun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ب har en kasrah, ن har en sukuun, ت har ḍammah-tanween: bin | tun, pige.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch02-q034",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "طِفْلٌ"
+      },
+      "options": [
+        {
+          "en": "ṭi fa lun"
+        },
+        {
+          "en": "ṭif lin"
+        },
+        {
+          "en": "ṭif lun"
+        },
+        {
+          "en": "ṭi fil un"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ط har en kasrah, ف har en sukuun, og ل har ḍammah-tanween: ṭif | lun, barn.",
+      "source": "lesson:put-it-together"
+    }
+  ]
+}

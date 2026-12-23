@@ -1,0 +1,2344 @@
+{
+  "chapter": 5,
+  "title": "Ordafslutninger: at læse videre og at stoppe",
+  "lesson": {
+    "intro": "Efter dette kapitel kan du læse enden af ethvert ord på to måder: fuldt udtalt, når du taler videre, og klart afsluttet, når du holder pause. Du ved, hvad der sker med korte vokaler, tanween, ة og lange vokaler, uden at lære grammatik.",
+    "sections": [
+      {
+        "id": "two-ways-to-read",
+        "heading": "Ét ord, to afslutninger",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "De fleste arabiske ord, du møder, ender på et tegn: en kort vokal, en tanween eller en sukuun. (Andre ender på en lang vokal eller på ة, som du møder nedenfor.) Hvordan du udtaler det sidste tegn, afhænger af ét spørgsmål: **kommer der et ord mere i samme åndedrag, eller stopper du?**"
+          },
+          {
+            "type": "text",
+            "text": "**Waṣl** (udtales: wasl) betyder at læse videre. Ordet løber direkte ind i det næste, så afslutningen udtales fuldt ud. **Waqf** (udtales: waqf) betyder at stoppe. Du afslutter en vending eller en sætning, eller du holder pause for at trække vejret, og afslutningen skæres væk, så ordet ender på en konsonant."
+          },
+          {
+            "type": "text",
+            "text": "Stavningen ændrer sig ikke. Det samme ord med de samme tegn læses på én måde, når du læser videre, og på en anden, når du stopper. Læg bare mærke til forskellen nu; de næste afsnit forklarer hver ændring."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "hus",
+                "ar": "بَيْتٌ",
+                "translit": "bay tun",
+                "caption": "Videre: **bay tun** · Stoppet: **bayt**"
+              },
+              {
+                "title": "skole",
+                "ar": "مَدْرَسَةٌ",
+                "translit": "mad ra sa tun",
+                "caption": "Videre: **mad ra sa tun** · Stoppet: **mad ra sah**"
+              },
+              {
+                "title": "tak",
+                "ar": "شُكْرًا",
+                "translit": "shuk ran",
+                "caption": "Videre: **shuk ran** · Stoppet: **shuk raa**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det her handler om udtale, ikke grammatik. Du behøver aldrig spørge, hvorfor et ord ender på -un eller -in. Du læser det tegn, der står, og ved et stop bruger du nogle få enkle omdannelser."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Kun den allersidste del ændrer sig.",
+            "text": "Alt før det sidste bogstav læses helt ens i begge tilstande. I بَيْتٌ ændrer delen \"bay\" sig aldrig; kun den sidste stavelse gør."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At ændre midten af ordet, når du stopper. Et stop berører kun den sidste vokal eller tanween. Det forkorter aldrig vokalerne inde i ordet."
+          }
+        ]
+      },
+      {
+        "id": "linking-sounds-everything",
+        "heading": "Læse videre: udtal hver afslutning",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Når du læser videre, udtaler du den sidste vokal eller tanween fuldt ud. En kort slutvokal forbliver kort: a, u eller i. Tanween tilføjer en n-lyd efter sin vokal: -un, -in eller -an. Sådan læste du allerede i de tidligere kapitler."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Sidste bogstav har",
+              "Navn",
+              "Lyd (videre)",
+              "Eksempel"
+            ],
+            "rows": [
+              [
+                "ـَ",
+                "fatḥah",
+                "a",
+                "كَتَبَ -> ka ta ba"
+              ],
+              [
+                "ـُ",
+                "ḍammah",
+                "u",
+                "أَحْمَدُ -> ʔaḥ ma du"
+              ],
+              [
+                "ـِ",
+                "kasrah",
+                "i",
+                "أَحْمَدِ -> ʔaḥ ma di"
+              ],
+              [
+                "ـٌ",
+                "tanween ḍammah",
+                "un",
+                "قَلَمٌ -> qa la mun"
+              ],
+              [
+                "ـٍ",
+                "tanween kasrah",
+                "in",
+                "بَيْتٍ -> bay tin"
+              ],
+              [
+                "ـً",
+                "tanween fatḥah",
+                "an (alif'en efter er stum)",
+                "بَيْتًا -> bay tan"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I den sidste række udtales den ekstra alif efter taa ikke, når du læser videre. Tanween alene giver lyden -an. Alif'en har kun betydning, når du stopper (se afsnittet om -an)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At udelade den sidste vokal, mens der kommer flere ord. Når du læser videre, siger du ka ta ba, ikke ka tab. Den modsatte fejl er at forlænge en kort afslutning til en lang: -un er kort, aldrig \"uun\"."
+          }
+        ]
+      },
+      {
+        "id": "stopping-short-vowels",
+        "heading": "At stoppe: korte vokaler, -un og -in falder væk",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Når du stopper, falder en afsluttende **kort vokal** (fatḥah, ḍammah eller kasrah) væk. Det gør **tanween ḍammah** og **tanween kasrah** også, inklusive deres n-lyd. Ordet ender nu på sin sidste konsonant, som om bogstavet havde en sukuun."
+          },
+          {
+            "type": "text",
+            "text": "Her er ét navn med tre forskellige afslutninger. Når du læser videre, lyder afslutningerne forskelligt. Når du stopper, giver alle tre den samme lyd:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Aḥmad, ender på u",
+                "ar": "أَحْمَدُ",
+                "translit": "ʔaḥ ma du",
+                "caption": "Stoppet: **ʔaḥ mad**"
+              },
+              {
+                "title": "Aḥmad, ender på a",
+                "ar": "أَحْمَدَ",
+                "translit": "ʔaḥ ma da",
+                "caption": "Stoppet: **ʔaḥ mad**"
+              },
+              {
+                "title": "Aḥmad, ender på i",
+                "ar": "أَحْمَدِ",
+                "translit": "ʔaḥ ma di",
+                "caption": "Stoppet: **ʔaḥ mad**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et stop fjerner forskellen, så du kan læse disse ord rigtigt uden at vide, hvorfor afslutningen ændrer sig. Nu den samme idé med tanween:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "pen",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "Videre: **qa la mun** · Stoppet: **qa lam**",
+                "note": "Tanween ḍammah: -un falder væk."
+              },
+              {
+                "title": "hus",
+                "ar": "بَيْتٍ",
+                "translit": "bay tin",
+                "caption": "Videre: **bay tin** · Stoppet: **bayt**",
+                "note": "Tanween kasrah: -in falder væk."
+              },
+              {
+                "title": "vand",
+                "ar": "مَاءٌ",
+                "translit": "maa ʔun",
+                "caption": "Videre: **maa ʔun** · Stoppet: **maaʔ**",
+                "note": "Samme regel, når det sidste bogstav er hamzah."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sig den sidste konsonant klart og stop: \"bayt\" ender på et tydeligt t, som i slutningen af \"hat\", når du holder op med at tale. Mange har lyst til at tilføje en lille \"e\"-lyd bagefter. Lad være: ingen vokal efter den sidste konsonant."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At lade en vokal stå til sidst ved et stop (\"bay tu\", \"bay ta\") eller beholde tanweens n (\"bay tun\"). Ved et stop ender ordet rent på konsonanten: bayt."
+          }
+        ]
+      },
+      {
+        "id": "stopping-an-becomes-aa",
+        "heading": "At stoppe på -an: det bliver til et langt aa",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Tanween fatḥah er den ene tanween, der ikke bare forsvinder. Den skrives normalt på den sidste konsonant med en ekstra alif efter, som i بَيْتًا. Når du læser videre, er det -an, og alif'en er stum: bay tan. Når du stopper, bliver tanween til et **langt aa**, og nu udtales alif'en: bay taa."
+          },
+          {
+            "type": "text",
+            "text": "Husk det sådan: -an bliver til aa. Hold aa'en i cirka to slag, som enhver lang vokal fra kapitel 3."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "hus",
+                "ar": "بَيْتًا",
+                "translit": "bay tan",
+                "caption": "Videre: **bay tan** · Stoppet: **bay taa**"
+              },
+              {
+                "title": "pen",
+                "ar": "قَلَمًا",
+                "translit": "qa la man",
+                "caption": "Videre: **qa la man** · Stoppet: **qa la maa**"
+              },
+              {
+                "title": "dreng",
+                "ar": "وَلَدًا",
+                "translit": "wa la dan",
+                "caption": "Videre: **wa la dan** · Stoppet: **wa la daa**"
+              },
+              {
+                "title": "tak",
+                "ar": "شُكْرًا",
+                "translit": "shuk ran",
+                "caption": "Videre: **shuk ran** · Stoppet: **shuk raa**"
+              },
+              {
+                "title": "velkommen",
+                "ar": "أَهْلًا",
+                "translit": "ʔah lan",
+                "caption": "Videre: **ʔah lan** · Stoppet: **ʔah laa**"
+              },
+              {
+                "title": "hej",
+                "ar": "مَرْحَبًا",
+                "translit": "mar ḥa ban",
+                "caption": "Videre: **mar ḥa ban** · Stoppet: **mar ḥa baa**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sammenlign de tre tanween på det samme ord ved et stop:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Ord",
+              "Afslutning",
+              "Videre",
+              "Stoppet"
+            ],
+            "rows": [
+              [
+                "بَيْتٌ",
+                "tanween ḍammah",
+                "bay tun",
+                "bayt"
+              ],
+              [
+                "بَيْتٍ",
+                "tanween kasrah",
+                "bay tin",
+                "bayt"
+              ],
+              [
+                "بَيْتًا",
+                "tanween fatḥah",
+                "bay tan",
+                "bay taa"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At fjerne afslutningen som ved de andre tanween (bayt) eller at stoppe på \"bay tan\". Kun tanween fatḥah bliver til aa. Tanween ḍammah og kasrah forsvinder bare."
+          }
+        ]
+      },
+      {
+        "id": "taa-marbuutah-endings",
+        "heading": "ة til sidst: t ved videre, h ved stop",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Du mødte ة (taa marbuuṭah, \"den bundne taa\") i kapitel 4. Sidst i et ord følger det de samme to tilstande. Når du læser videre, er det et almindeligt **t**, og vokalen eller tanween på det udtales: mad ra sa tun. Når du stopper, bliver det til et **let h**, et blødt pust efter et kort a: mad ra sah."
+          },
+          {
+            "type": "text",
+            "text": "Hold h'et blidt, lettere end h i \"hat\": det er kun lidt mere end at puste ud efter a'et."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Skrevet",
+              "Videre",
+              "Stoppet",
+              "Betydning"
+            ],
+            "rows": [
+              [
+                "مَدْرَسَةٌ",
+                "mad ra sa tun",
+                "mad ra sah",
+                "skole"
+              ],
+              [
+                "شَجَرَةٌ",
+                "sha ja ra tun",
+                "sha ja rah",
+                "træ"
+              ],
+              [
+                "جَمِيلَةٌ",
+                "ja mii la tun",
+                "ja mii lah",
+                "smuk"
+              ],
+              [
+                "شَجَرَةِ",
+                "sha ja ra ti",
+                "sha ja rah",
+                "træ (ender på i)"
+              ],
+              [
+                "مَدْرَسَةً",
+                "mad ra sa tan",
+                "mad ra sah",
+                "skole (med tanween fatḥah)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "ة med tanween fatḥah:",
+            "text": "Når ة har ـً, som i مَدْرَسَةً, skrives der ingen ekstra alif, så der er intet langt aa. Stop med -ah som ved ethvert andet ة: mad ra sah."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Tjek de to prikker:",
+            "text": "Kun ة, som har to prikker over sig, skifter fra t til h. Et almindeligt ه (haaʔ, fra kapitel 1) har ingen prikker og er et h i begge tilstande: وَجْهٌ er waj hun, når du læser videre, og wajh, når du stopper. Her er h'et en fuld konsonant, og tanween falder væk som sædvanligt."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse ة som t ved et stop (\"mad ra sat\") eller beholde h'et, mens der stadig kommer et ord. Videre er det t (mad ra sa tun); stoppet er det h (mad ra sah)."
+          }
+        ]
+      },
+      {
+        "id": "what-stays-the-same",
+        "heading": "Afslutninger, der aldrig ændrer sig",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "To slags afslutninger lyder ens i begge tilstande."
+          },
+          {
+            "type": "text",
+            "text": "**Lange vokaler.** Et ord, der ender på en lang vokal (fatḥah + alif, ḍammah + waaw eller kasrah + yaaʔ), beholder den lang, når du stopper. Forkort den ikke."
+          },
+          {
+            "type": "text",
+            "text": "**Sukuun.** Et ord, hvis sidste bogstav har en sukuun, ender allerede på en konsonant. Det har allerede sin stoppede form, så et stop hverken tilføjer eller fjerner noget."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "i",
+                "ar": "فِي",
+                "translit": "fii",
+                "caption": "Videre: **fii** · Stoppet: **fii**",
+                "note": "Langt ii til sidst."
+              },
+              {
+                "title": "nej",
+                "ar": "لَا",
+                "translit": "laa",
+                "caption": "Videre: **laa** · Stoppet: **laa**",
+                "note": "Langt aa til sidst."
+              },
+              {
+                "title": "her",
+                "ar": "هُنَا",
+                "translit": "hu naa",
+                "caption": "Videre: **hu naa** · Stoppet: **hu naa**",
+                "note": "Langt aa til sidst."
+              },
+              {
+                "title": "hvad",
+                "ar": "مَا",
+                "translit": "maa",
+                "caption": "Videre: **maa** · Stoppet: **maa**",
+                "note": "Langt aa til sidst."
+              },
+              {
+                "title": "fra",
+                "ar": "مِنْ",
+                "translit": "min",
+                "caption": "Videre: **min** · Stoppet: **min**",
+                "note": "Ender på en sukuun."
+              },
+              {
+                "title": "spørgeord (ja/nej)",
+                "ar": "هَلْ",
+                "translit": "hal",
+                "caption": "Videre: **hal** · Stoppet: **hal**",
+                "note": "Ender på en sukuun."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At forkorte en lang vokal ved et stop (læse فِي som \"fi\") eller tilføje en vokal efter en afsluttende sukuun (\"mi ni\"). Lange vokaler beholder deres to slag, og en afsluttende sukuun forbliver stum."
+          }
+        ]
+      },
+      {
+        "id": "three-step-routine",
+        "heading": "Tretrinsrutinen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nu har du alle omdannelserne. Brug dem i denne rækkefølge, hver gang du når enden af et ord:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Videre eller stop?",
+                "text": "Et ord mere i samme åndedrag: læs videre. Slutningen af en vending eller sætning, eller en pause: stop."
+              },
+              {
+                "title": "Læs det sidste tegn",
+                "text": "Se kun på det sidste bogstav: kort vokal, hvilken tanween, ة, lang vokal eller sukuun."
+              },
+              {
+                "title": "Brug tabellen",
+                "text": "Videre: sig det fuldt ud. Stoppet: brug omdannelsen nedenfor."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Sidste bogstav har",
+              "Videre",
+              "Stoppet",
+              "Eksempel (videre -> stoppet)"
+            ],
+            "rows": [
+              [
+                "kort vokal ـَ ـُ ـِ",
+                "a / u / i",
+                "falder væk",
+                "كَتَبَ  ka ta ba -> ka tab"
+              ],
+              [
+                "tanween ḍammah ـٌ",
+                "un",
+                "falder væk",
+                "قَلَمٌ  qa la mun -> qa lam"
+              ],
+              [
+                "tanween kasrah ـٍ",
+                "in",
+                "falder væk",
+                "بَيْتٍ  bay tin -> bayt"
+              ],
+              [
+                "tanween fatḥah ـً + alif",
+                "an",
+                "langt aa",
+                "بَيْتًا  bay tan -> bay taa"
+              ],
+              [
+                "ة",
+                "t + dens vokal",
+                "let h",
+                "مَدْرَسَةٌ  mad ra sa tun -> mad ra sah"
+              ],
+              [
+                "lang vokal",
+                "lang",
+                "lang (samme)",
+                "فِي  fii -> fii"
+              ],
+              [
+                "sukuun",
+                "samme",
+                "samme",
+                "مِنْ  min -> min"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Eksempel. Du når enden af sætningen شَجَرَةٌ كَبِيرَةٌ. Trin 1: det sidste ord efterfølges af stilhed, så stop. Trin 2: det ender på ة. Trin 3: ة bliver til h, så det sidste ord lyder ka bii rah. Det første ord har stadig et ord efter sig, så det forbliver læst videre. Hele vendingen: sha ja ra tun ka bii rah."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Kun det sidste ord stoppes.",
+            "text": "I en vending læses hvert ord undtagen det sidste videre ind i det næste. Kun vendingens sidste ord får den stoppede afslutning."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Saml det hele: korte vendinger",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hver vending to gange. Først **videre**, som om sætningen fortsætter. Derefter **stoppet**, som om den slutter her. Ord inde i vendingen forbliver læst videre i begge tilfælde; kun det sidste ord ændrer sig. Dæk de to højre kolonner, læs højt, og afdæk så for at tjekke. Du kan også trykke på Lyt."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vending",
+              "Betydning",
+              "Videre (flere ord følger)",
+              "Stoppet (vendingen slutter)"
+            ],
+            "rows": [
+              [
+                "بَيْتٌ كَبِيرٌ",
+                "et stort hus",
+                "bay tun ka bii run",
+                "bay tun ka biir"
+              ],
+              [
+                "قَلَمٌ جَدِيدٌ",
+                "en ny pen",
+                "qa la mun ja dii dun",
+                "qa la mun ja diid"
+              ],
+              [
+                "مَدْرَسَةٌ جَمِيلَةٌ",
+                "en smuk skole",
+                "mad ra sa tun ja mii la tun",
+                "mad ra sa tun ja mii lah"
+              ],
+              [
+                "شَجَرَةٌ كَبِيرَةٌ",
+                "et stort træ",
+                "sha ja ra tun ka bii ra tun",
+                "sha ja ra tun ka bii rah"
+              ],
+              [
+                "وَلَدٌ صَغِيرٌ",
+                "en lille dreng",
+                "wa la dun ṣa ghii run",
+                "wa la dun ṣa ghiir"
+              ],
+              [
+                "فِي بَيْتٍ كَبِيرٍ",
+                "i et stort hus",
+                "fii bay tin ka bii rin",
+                "fii bay tin ka biir"
+              ],
+              [
+                "مَعَ وَلَدٍ صَغِيرٍ",
+                "med en lille dreng",
+                "ma ʿa wa la din ṣa ghii rin",
+                "ma ʿa wa la din ṣa ghiir"
+              ],
+              [
+                "أَهْلًا وَسَهْلًا",
+                "velkommen",
+                "ʔah lan wa sah lan",
+                "ʔah lan wa sah laa"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Se på مَعَ وَلَدٍ صَغِيرٍ. Det første ord beholder sit afsluttende a (مَعَ læses \"ma ʿa\"), fordi der kommer et ord mere. Kun det sidste ord, صَغِيرٍ, mister sin afslutning: ma ʿa wa la din ṣa ghiir."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "At læse et nyt ord:",
+            "text": "Se på det sidste tegn, før du læser ordet højt. Det fortæller, hvad ordet gør ved et stop, og det forhindrer dig i at tilføje lyde, der ikke er der."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Waṣl (at læse videre) udtaler hver afslutning fuldt ud; waqf (at stoppe) skærer afslutningen væk. Tegnene på siden er de samme i begge tilfælde.",
+      "Ved et stop falder en afsluttende kort vokal og tanween ḍammah eller kasrah væk, og ordet ender på sin sidste konsonant.",
+      "Tanween fatḥah med en alif bliver til et langt aa ved et stop: bay tan -> bay taa.",
+      "ة er t, når du læser videre, og et let h, når du stopper, også med ـً (ingen aa): mad ra sa tun -> mad ra sah.",
+      "Lange vokaler og sukuun forbliver præcis, som de er, i begge tilstande.",
+      "Rutine: videre eller stop? Læs det sidste tegn. Brug tabellen. Kun vendingens sidste ord stoppes."
+    ]
+  },
+  "sheet": {
+    "title": "Ordafslutninger, helt enkelt.",
+    "subtitle": "At læse videre (waṣl) og at stoppe (waqf): sådan ændrer ordets sidste lyd sig",
+    "coreIdea": "Når et ord følger, **udtal hver afslutning** (waṣl). I slutningen af en vending **stopper** du (waqf): udelad den sidste korte vokal og -un / -in, gør **-an** til **aa**, og gør **ة** til **-ah**. Lange vokaler og sukuun ændrer sig aldrig.",
+    "coreIdeaNote": "Kun den sidste lyd ændrer sig. Tegnene på siden er de samme.",
+    "sections": [
+      {
+        "heading": "Tretrinsrutinen",
+        "note": "Gør det i slutningen af hvert ord",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Videre eller stop?",
+                "text": "Et ord mere i samme åndedrag: læs videre. Vendingen slutter, eller du holder pause: stop."
+              },
+              {
+                "title": "Sidste tegn?",
+                "text": "Kort vokal, hvilken tanween, ة, lang vokal eller sukuun."
+              },
+              {
+                "title": "Brug tabellen",
+                "text": "Videre: sig det hele. Stoppet: omdan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Hvad sker der ved et stop",
+        "note": "Videre -> stoppet",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Sidste bogstav",
+              "Videre",
+              "Stoppet",
+              "Eksempel"
+            ],
+            "rows": [
+              [
+                "ـَ ـُ ـِ",
+                "a / u / i",
+                "falder væk",
+                "كَتَبَ  ka ta ba -> ka tab"
+              ],
+              [
+                "ـٌ  ـٍ",
+                "un / in",
+                "falder væk",
+                "قَلَمٌ  qa la mun -> qa lam"
+              ],
+              [
+                "ـً + alif",
+                "an",
+                "langt aa",
+                "بَيْتًا  bay tan -> bay taa"
+              ],
+              [
+                "ة",
+                "t",
+                "let h",
+                "مَدْرَسَةٌ  mad ra sa tun -> mad ra sah"
+              ],
+              [
+                "lang vokal",
+                "lang",
+                "lang",
+                "فِي  fii -> fii"
+              ],
+              [
+                "sukuun",
+                "samme",
+                "samme",
+                "مِنْ  min -> min"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prøv det på vendinger",
+        "note": "Kun det sidste ord stoppes",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "et stort hus",
+                "ar": "بَيْتٌ كَبِيرٌ",
+                "translit": "bay tun ka bii run",
+                "caption": "Videre: bay tun ka bii run · Stoppet: **bay tun ka biir**"
+              },
+              {
+                "title": "en smuk skole",
+                "ar": "مَدْرَسَةٌ جَمِيلَةٌ",
+                "translit": "mad ra sa tun ja mii la tun",
+                "caption": "Videre: mad ra sa tun ja mii la tun · Stoppet: **mad ra sa tun ja mii lah**"
+              },
+              {
+                "title": "velkommen",
+                "ar": "أَهْلًا وَسَهْلًا",
+                "translit": "ʔah lan wa sah lan",
+                "caption": "Videre: ʔah lan wa sah lan · Stoppet: **ʔah lan wa sah laa**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Undgå disse fejl:",
+            "text": "Ingen vokal efter den sidste konsonant ved et stop (bayt, ikke bay tu). -an bliver til aa (bay taa), men ة med ـً stopper på -ah (mad ra sah). Lange vokaler forbliver lange."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Øvelser.",
+    "exerciseIntro": "Seks korte øvelser. Brug en vilkårlig vending fra lektionen eller en hvilken som helst arabisk tekst, du allerede kan læse.",
+    "exerciseTips": [
+      {
+        "title": "Sidste tegn først",
+        "text": "Find det sidste tegn, før du beslutter noget."
+      },
+      {
+        "title": "Rene stop",
+        "text": "Slut på konsonanten. Tilføj ikke en \"e\"-lyd."
+      },
+      {
+        "title": "Lang forbliver lang",
+        "text": "To slag på en afsluttende lang vokal i begge tilstande."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Videre eller stop?",
+        "method": "Læs en linje arabisk. Spørg efter hvert ord: kommer der et ord mere i samme åndedrag? Læs videre på alle ord undtagen vendingens sidste ord, som du stopper.",
+        "example": {
+          "ar": "شَجَرَةٌ كَبِيرَةٌ",
+          "translit": "sha ja ra tun ka bii rah",
+          "note": "Kun det sidste ord stoppes."
+        },
+        "contrast": {
+          "ar": "شَجَرَةٌ كَبِيرَةٌ",
+          "translit": "sha ja ra tun ka bii ra tun",
+          "note": "Videre: flere ord følger."
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Navngiv det sidste tegn",
+        "method": "Dæk alt undtagen det sidste bogstav. Navngiv tegnet: kort vokal, hvilken tanween, ة, lang vokal eller sukuun. Tegnet afgør den stoppede lyd.",
+        "example": {
+          "ar": "بَيْتٍ",
+          "translit": "bayt",
+          "note": "Tanween kasrah: falder væk ved et stop."
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Gør -an til aa",
+        "method": "Find tanween fatḥah efterfulgt af en alif. Videre siger du -an. Stoppet siger du et langt aa og holder den i to slag.",
+        "example": {
+          "ar": "وَلَدًا",
+          "translit": "wa la daa",
+          "note": "Stoppet: -an bliver til aa."
+        },
+        "contrast": {
+          "ar": "مَدْرَسَةً",
+          "translit": "mad ra sah",
+          "note": "INGEN aa: ة stopper på -ah."
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "t eller h?",
+        "method": "Hvert afsluttende ة er t, når du læser videre, og et let h, når du stopper. Sig et kort a før h'et.",
+        "example": {
+          "ar": "شَجَرَةٌ",
+          "translit": "sha ja rah",
+          "note": "Stoppet: ة bliver til h."
+        },
+        "contrast": {
+          "ar": "شَجَرَةٌ",
+          "translit": "sha ja ra tun",
+          "note": "Videre: ة er t."
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Ændrer sig eller ej?",
+        "method": "Korte vokaler, -un og -in falder væk; -an bliver til aa; ة bliver til h. Lange vokaler og sukuun bliver. Sortér hvert ord, før du læser det.",
+        "example": {
+          "ar": "هُنَا",
+          "translit": "hu naa",
+          "note": "BLIVER: lang vokal."
+        },
+        "contrast": {
+          "ar": "قَلَمٌ",
+          "translit": "qa lam",
+          "note": "ÆNDRER SIG: -un falder væk."
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Læs to gange",
+        "method": "Læs hver vending højt: først videre, så stoppet. Tryk på Lyt og sammenlign kun det sidste ord.",
+        "example": {
+          "ar": "أَهْلًا وَسَهْلًا",
+          "translit": "ʔah lan wa sah laa",
+          "note": "Stoppet: den sidste -an bliver til aa."
+        },
+        "contrast": {
+          "ar": "أَهْلًا وَسَهْلًا",
+          "translit": "ʔah lan wa sah lan",
+          "note": "Videre: hver -an udtales."
+        }
+      }
+    ],
+    "exerciseFooter": "Usikker? Find det sidste tegn, og brug så tabellen. Ændr aldrig midten af ordet."
+  },
+  "cards": [
+    {
+      "id": "ch05-c001",
+      "front": {
+        "ar": "",
+        "en": "Hvad er waṣl?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At læse videre: der kommer et ord mere i samme åndedrag, så afslutningen (kort vokal eller tanween) udtales fuldt ud. Eksempel: bay tun ka bii run."
+      },
+      "translit": "waṣl",
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-c002",
+      "front": {
+        "ar": "",
+        "en": "Hvad er waqf?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At stoppe: du slutter en vending eller sætning eller holder pause, så afslutningen skæres væk, og ordet ender på en konsonant. Eksempel: bay tun ka biir."
+      },
+      "translit": "waqf",
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-c003",
+      "front": {
+        "ar": "",
+        "en": "Du stopper på et ord, der ender på en kort vokal (a, u eller i). Hvad siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Udelad vokalen, og slut på den sidste konsonant. ka ta ba -> ka tab."
+      },
+      "translit": "ka ta ba / ka tab",
+      "tags": [
+        "rule",
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c004",
+      "front": {
+        "ar": "",
+        "en": "Du stopper på et ord, der ender på tanween ḍammah (-un) eller tanween kasrah (-in). Hvad siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Udelad hele afslutningen, vokal og n. qa la mun -> qa lam; bay tin -> bayt."
+      },
+      "translit": "qa la mun / qa lam",
+      "tags": [
+        "rule",
+        "tanween"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c005",
+      "front": {
+        "ar": "",
+        "en": "Du stopper på et ord, der ender på tanween fatḥah (-an) efterfulgt af en alif. Hvad siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "-an bliver til et langt aa. bay tan -> bay taa."
+      },
+      "translit": "bay tan / bay taa",
+      "tags": [
+        "rule",
+        "tanween"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c006",
+      "front": {
+        "ar": "",
+        "en": "Hvordan læses et afsluttende ة, når du læser videre, og når du stopper?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: t, med sin vokal eller tanween (mad ra sa tun). Stoppet: et let h (mad ra sah)."
+      },
+      "translit": "mad ra sa tun / mad ra sah",
+      "tags": [
+        "rule",
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c007",
+      "front": {
+        "ar": "",
+        "en": "Et ord ender på ة med tanween fatḥah (ـً). Hvordan stopper du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med -ah, som ved ethvert ة. Der skrives ingen alif, så der er intet langt aa. mad ra sa tan -> mad ra sah."
+      },
+      "translit": "mad ra sa tan / mad ra sah",
+      "tags": [
+        "rule",
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c008",
+      "front": {
+        "ar": "",
+        "en": "Hvilke afslutninger er ens, uanset om du læser videre eller stopper?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Lange vokaler (fii, hu naa) og sukuun (min). Intet tilføjes eller fjernes."
+      },
+      "translit": "hu naa / hu naa",
+      "tags": [
+        "rule",
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c009",
+      "front": {
+        "ar": "",
+        "en": "Hvad er de tre trin, når du læser en ordafslutning?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. Videre eller stop? 2. Læs det sidste tegn. 3. Brug tabellen."
+      },
+      "translit": "",
+      "tags": [
+        "routine"
+      ],
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-c010",
+      "front": {
+        "ar": "",
+        "en": "Hvilke ord stoppes i en vending?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun det sidste ord. De tidligere ord forbliver læst videre: bay tun ka biir."
+      },
+      "translit": "bay tun ka biir",
+      "tags": [
+        "rule",
+        "phrase"
+      ],
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-c011",
+      "front": {
+        "ar": "بَيْتٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: bay tun. Stoppet: bayt. Betydning: hus. Tanween ḍammah (-un) falder væk ved et stop."
+      },
+      "translit": "bay tun / bayt",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c012",
+      "front": {
+        "ar": "قَلَمٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: qa la mun. Stoppet: qa lam. Betydning: pen. Tanween ḍammah (-un) falder væk ved et stop."
+      },
+      "translit": "qa la mun / qa lam",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c013",
+      "front": {
+        "ar": "بَابٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: baa bun. Stoppet: baab. Betydning: dør. Tanween ḍammah (-un) falder væk ved et stop."
+      },
+      "translit": "baa bun / baab",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c014",
+      "front": {
+        "ar": "وَلَدٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: wa la dun. Stoppet: wa lad. Betydning: dreng. Tanween ḍammah (-un) falder væk ved et stop."
+      },
+      "translit": "wa la dun / wa lad",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c015",
+      "front": {
+        "ar": "كَبِيرٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ka bii run. Stoppet: ka biir. Betydning: stor. Tanween ḍammah (-un) falder væk ved et stop."
+      },
+      "translit": "ka bii run / ka biir",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c016",
+      "front": {
+        "ar": "جَدِيدٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ja dii dun. Stoppet: ja diid. Betydning: ny. Tanween ḍammah (-un) falder væk ved et stop."
+      },
+      "translit": "ja dii dun / ja diid",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c017",
+      "front": {
+        "ar": "مَاءٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: maa ʔun. Stoppet: maaʔ. Betydning: vand. Tanween ḍammah (-un) falder væk ved et stop."
+      },
+      "translit": "maa ʔun / maaʔ",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c018",
+      "front": {
+        "ar": "بَيْتٍ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: bay tin. Stoppet: bayt. Betydning: hus. Tanween kasrah (-in) falder væk ved et stop."
+      },
+      "translit": "bay tin / bayt",
+      "tags": [
+        "tanween-kasra"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c019",
+      "front": {
+        "ar": "بَابٍ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: baa bin. Stoppet: baab. Betydning: dør. Tanween kasrah (-in) falder væk ved et stop."
+      },
+      "translit": "baa bin / baab",
+      "tags": [
+        "tanween-kasra"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c020",
+      "front": {
+        "ar": "وَلَدٍ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: wa la din. Stoppet: wa lad. Betydning: dreng. Tanween kasrah (-in) falder væk ved et stop."
+      },
+      "translit": "wa la din / wa lad",
+      "tags": [
+        "tanween-kasra"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c021",
+      "front": {
+        "ar": "بَيْتًا",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: bay tan. Stoppet: bay taa. Betydning: hus. Tanween fatḥah (-an) bliver til et langt aa ved et stop."
+      },
+      "translit": "bay tan / bay taa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c022",
+      "front": {
+        "ar": "قَلَمًا",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: qa la man. Stoppet: qa la maa. Betydning: pen. Tanween fatḥah (-an) bliver til et langt aa ved et stop."
+      },
+      "translit": "qa la man / qa la maa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c023",
+      "front": {
+        "ar": "شُكْرًا",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: shuk ran. Stoppet: shuk raa. Betydning: tak. Tanween fatḥah (-an) bliver til et langt aa ved et stop."
+      },
+      "translit": "shuk ran / shuk raa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c024",
+      "front": {
+        "ar": "أَهْلًا",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ʔah lan. Stoppet: ʔah laa. Betydning: velkommen. Tanween fatḥah (-an) bliver til et langt aa ved et stop."
+      },
+      "translit": "ʔah lan / ʔah laa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c025",
+      "front": {
+        "ar": "مَرْحَبًا",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: mar ḥa ban. Stoppet: mar ḥa baa. Betydning: hej. Tanween fatḥah (-an) bliver til et langt aa ved et stop."
+      },
+      "translit": "mar ḥa ban / mar ḥa baa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c026",
+      "front": {
+        "ar": "مَدْرَسَةٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: mad ra sa tun. Stoppet: mad ra sah. Betydning: skole. ة er t, når du læser videre, og et let h, når du stopper."
+      },
+      "translit": "mad ra sa tun / mad ra sah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c027",
+      "front": {
+        "ar": "شَجَرَةٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: sha ja ra tun. Stoppet: sha ja rah. Betydning: træ. ة er t, når du læser videre, og et let h, når du stopper."
+      },
+      "translit": "sha ja ra tun / sha ja rah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c028",
+      "front": {
+        "ar": "جَمِيلَةٌ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ja mii la tun. Stoppet: ja mii lah. Betydning: smuk. ة er t, når du læser videre, og et let h, når du stopper."
+      },
+      "translit": "ja mii la tun / ja mii lah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c029",
+      "front": {
+        "ar": "مَدْرَسَةً",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: mad ra sa tan. Stoppet: mad ra sah. Betydning: skole. ة med ـً har ingen alif, så det stopper på -ah (ingen aa)."
+      },
+      "translit": "mad ra sa tan / mad ra sah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c030",
+      "front": {
+        "ar": "كَتَبَ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ka ta ba. Stoppet: ka tab. Betydning: han skrev. Den afsluttende korte vokal falder væk ved et stop."
+      },
+      "translit": "ka ta ba / ka tab",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c031",
+      "front": {
+        "ar": "ذَهَبَ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: dha ha ba. Stoppet: dha hab. Betydning: han gik. Den afsluttende korte vokal falder væk ved et stop."
+      },
+      "translit": "dha ha ba / dha hab",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c032",
+      "front": {
+        "ar": "فَتَحَ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: fa ta ḥa. Stoppet: fa taḥ. Betydning: han åbnede. Den afsluttende korte vokal falder væk ved et stop."
+      },
+      "translit": "fa ta ḥa / fa taḥ",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c033",
+      "front": {
+        "ar": "أَحْمَدُ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ʔaḥ ma du. Stoppet: ʔaḥ mad. Betydning: Aḥmad (et navn). Den afsluttende korte vokal falder væk ved et stop."
+      },
+      "translit": "ʔaḥ ma du / ʔaḥ mad",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c034",
+      "front": {
+        "ar": "أَحْمَدِ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ʔaḥ ma di. Stoppet: ʔaḥ mad. Betydning: Aḥmad (et navn). Den afsluttende korte vokal falder væk ved et stop."
+      },
+      "translit": "ʔaḥ ma di / ʔaḥ mad",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c035",
+      "front": {
+        "ar": "فِي",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: fii. Stoppet: fii. Betydning: i. Langt ii forbliver langt."
+      },
+      "translit": "fii / fii",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c036",
+      "front": {
+        "ar": "لَا",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: laa. Stoppet: laa. Betydning: nej. Langt aa forbliver langt."
+      },
+      "translit": "laa / laa",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c037",
+      "front": {
+        "ar": "هُنَا",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: hu naa. Stoppet: hu naa. Betydning: her. Langt aa forbliver langt."
+      },
+      "translit": "hu naa / hu naa",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c038",
+      "front": {
+        "ar": "مِنْ",
+        "en": "Sig det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: min. Stoppet: min. Betydning: fra. Ender på en sukuun: intet ændrer sig."
+      },
+      "translit": "min / min",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c039",
+      "front": {
+        "ar": "بَيْتٌ كَبِيرٌ",
+        "en": "Læs det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: bay tun ka bii run. Stoppet: bay tun ka biir. Betydning: et stort hus. Kun det sidste ord stoppes."
+      },
+      "translit": "bay tun ka bii run / bay tun ka biir",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c040",
+      "front": {
+        "ar": "مَدْرَسَةٌ جَمِيلَةٌ",
+        "en": "Læs det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: mad ra sa tun ja mii la tun. Stoppet: mad ra sa tun ja mii lah. Betydning: en smuk skole. Kun det sidste ord stoppes."
+      },
+      "translit": "mad ra sa tun ja mii la tun / mad ra sa tun ja mii lah",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c041",
+      "front": {
+        "ar": "أَهْلًا وَسَهْلًا",
+        "en": "Læs det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: ʔah lan wa sah lan. Stoppet: ʔah lan wa sah laa. Betydning: velkommen. Kun det sidste ord stoppes."
+      },
+      "translit": "ʔah lan wa sah lan / ʔah lan wa sah laa",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c042",
+      "front": {
+        "ar": "فِي بَيْتٍ كَبِيرٍ",
+        "en": "Læs det først videre og så stoppet."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: fii bay tin ka bii rin. Stoppet: fii bay tin ka biir. Betydning: i et stort hus. Kun det sidste ord stoppes."
+      },
+      "translit": "fii bay tin ka bii rin / fii bay tin ka biir",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c043",
+      "front": {
+        "ar": "وَجْهٌ",
+        "en": "Sig det først videre og så stoppet. Ændrer det sidste bogstav sig?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: waj hun. Stoppet: wajh. Betydning: ansigt. Dette er et almindeligt ه (ingen prikker), så h'et forbliver et h; kun tanween falder væk. ة (to prikker) ville skifte fra t til h."
+      },
+      "translit": "waj hun / wajh",
+      "tags": [
+        "taa-marbuutah",
+        "contrast"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch05-q001",
+      "prompt": {
+        "en": "Du læser et ord videre ind i det næste i samme åndedrag. Hvad sker der med dets afslutning?"
+      },
+      "options": [
+        {
+          "en": "Hver afslutning udtales fuldt ud"
+        },
+        {
+          "en": "Den sidste vokal falder væk"
+        },
+        {
+          "en": "Kun tanween udtales"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At læse videre (waṣl) betyder, at hver afslutning udtales fuldt ud; at afslutningen falder væk, hører til at stoppe (waqf).",
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-q002",
+      "prompt": {
+        "en": "Du slutter en sætning på dette ord. Hvilken tilstand bruger du?"
+      },
+      "options": [
+        {
+          "en": "Waqf (at stoppe)"
+        },
+        {
+          "en": "Waṣl (at læse videre)"
+        },
+        {
+          "en": "Ingen af dem: afslutninger læses altid fuldt ud"
+        }
+      ],
+      "correct": 0,
+      "explanation": "I slutningen af en vending eller sætning stopper du (waqf) og skærer afslutningen væk.",
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-q003",
+      "prompt": {
+        "en": "Stavningen af بَيْتٌ er den samme. Hvad ændrer sig mellem at læse videre og at stoppe?"
+      },
+      "options": [
+        {
+          "en": "Tegnene skrives om"
+        },
+        {
+          "en": "Vokalen i midten forkortes"
+        },
+        {
+          "en": "Kun hvordan du udtaler den sidste stavelse"
+        }
+      ],
+      "correct": 2,
+      "explanation": "De skrevne tegn ændrer sig aldrig, og det indre af ordet læses ens i begge tilstande. Kun den sidste stavelse ændrer sig.",
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-q004",
+      "prompt": {
+        "en": "Hvordan læses dette, når der kommer et ord mere (videre)?",
+        "ar": "بَيْتٌ"
+      },
+      "options": [
+        {
+          "en": "bayt"
+        },
+        {
+          "en": "bay tin"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bay tan"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween ḍammah udtales fuldt ud, når du læser videre: -un.",
+      "source": "lesson:linking-sounds-everything"
+    },
+    {
+      "id": "ch05-q005",
+      "prompt": {
+        "en": "Hvordan læses dette, når der kommer et ord mere (videre)?",
+        "ar": "كَتَبَ"
+      },
+      "options": [
+        {
+          "en": "ka ta ba"
+        },
+        {
+          "en": "ka tab"
+        },
+        {
+          "en": "ka ta bu"
+        },
+        {
+          "en": "ka ta baa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Når du læser videre, udtales den afsluttende fatḥah som et kort a.",
+      "source": "lesson:linking-sounds-everything"
+    },
+    {
+      "id": "ch05-q006",
+      "prompt": {
+        "en": "Hvordan læses dette, når der kommer et ord mere (videre)?",
+        "ar": "بَيْتًا"
+      },
+      "options": [
+        {
+          "en": "bay taa"
+        },
+        {
+          "en": "bayt"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bay tan"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Når du læser videre, er tanween fatḥah -an, og alif'en efter den er stum.",
+      "source": "lesson:linking-sounds-everything"
+    },
+    {
+      "id": "ch05-q007",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "بَيْتٌ"
+      },
+      "options": [
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bayt"
+        },
+        {
+          "en": "bay taa"
+        },
+        {
+          "en": "bay tu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ved et stop falder tanween ḍammah helt væk, så ordet ender på konsonanten: bayt.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q008",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "قَلَمٌ"
+      },
+      "options": [
+        {
+          "en": "qa lam"
+        },
+        {
+          "en": "qa la mun"
+        },
+        {
+          "en": "qa la maa"
+        },
+        {
+          "en": "qa la mu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween ḍammah (-un) falder væk ved et stop: qa lam.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q009",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "بَابٍ"
+      },
+      "options": [
+        {
+          "en": "baa bin"
+        },
+        {
+          "en": "baa baa"
+        },
+        {
+          "en": "baab"
+        },
+        {
+          "en": "baa bi"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween kasrah (-in) falder væk ved et stop. Det lange aa inde i ordet forbliver langt: baab.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q010",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "كَتَبَ"
+      },
+      "options": [
+        {
+          "en": "ka ta ba"
+        },
+        {
+          "en": "ka tab"
+        },
+        {
+          "en": "ka ta baa"
+        },
+        {
+          "en": "ka ta bu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En afsluttende kort vokal falder væk ved et stop: ka tab.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q011",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "أَحْمَدِ"
+      },
+      "options": [
+        {
+          "en": "ʔaḥ mad"
+        },
+        {
+          "en": "ʔaḥ ma di"
+        },
+        {
+          "en": "ʔaḥ maa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den afsluttende kasrah falder væk ved et stop. Aḥmad med hver af de tre korte afslutninger stopper som ʔaḥ mad.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q012",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "مَاءٌ"
+      },
+      "options": [
+        {
+          "en": "maa ʔun"
+        },
+        {
+          "en": "maaʔ"
+        },
+        {
+          "en": "maa ʔaa"
+        },
+        {
+          "en": "maa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween ḍammah falder væk ved et stop, så ordet ender på hamzah: maaʔ.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q013",
+      "prompt": {
+        "en": "Hvad sker der med tanween ḍammah (-un), når du stopper?"
+      },
+      "options": [
+        {
+          "en": "Den forsvinder helt, n'et inklusive"
+        },
+        {
+          "en": "Den bliver til et langt uu"
+        },
+        {
+          "en": "Kun n'et forsvinder, så du siger -u"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Både vokalen og n'et falder væk, og ordet ender på sin sidste konsonant.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q014",
+      "prompt": {
+        "en": "Nogen stopper på وَلَدٌ og siger \"wa la du\". Hvad er forkert?"
+      },
+      "options": [
+        {
+          "en": "Der er en vokal tilbage til sidst; det skal være wa lad"
+        },
+        {
+          "en": "Tanween skulle være blevet til aa"
+        },
+        {
+          "en": "Intet er forkert"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved et stop er der ingen vokal tilbage efter den sidste konsonant. Tanween ḍammah bliver ikke til aa; det gør kun tanween fatḥah.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q015",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "وَلَدًا"
+      },
+      "options": [
+        {
+          "en": "wa la dan"
+        },
+        {
+          "en": "wa lad"
+        },
+        {
+          "en": "wa la daa"
+        },
+        {
+          "en": "wa la dah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween fatḥah med en alif bliver til et langt aa ved et stop: wa la daa.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q016",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "شُكْرًا"
+      },
+      "options": [
+        {
+          "en": "shuk ran"
+        },
+        {
+          "en": "shukr"
+        },
+        {
+          "en": "shuk raa"
+        },
+        {
+          "en": "shuk rah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween fatḥah bliver til et langt aa ved et stop. Den falder ikke væk som de andre tanween.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q017",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "مَرْحَبًا"
+      },
+      "options": [
+        {
+          "en": "mar ḥa baa"
+        },
+        {
+          "en": "mar ḥa ban"
+        },
+        {
+          "en": "mar ḥab"
+        },
+        {
+          "en": "mar ḥa bah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "-an bliver til aa ved et stop: mar ḥa baa.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q018",
+      "prompt": {
+        "en": "Hvilken tanween bliver til en lang vokal, når du stopper?"
+      },
+      "options": [
+        {
+          "en": "Tanween fatḥah (-an)"
+        },
+        {
+          "en": "Tanween ḍammah (-un)"
+        },
+        {
+          "en": "Tanween kasrah (-in)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun tanween fatḥah bliver til aa. Tanween ḍammah og kasrah falder simpelthen væk.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q019",
+      "prompt": {
+        "en": "Hvilken alif er stum, når du læser videre, men udtales som aa, når du stopper?"
+      },
+      "options": [
+        {
+          "ar": "بَابٌ"
+        },
+        {
+          "ar": "بَيْتًا"
+        },
+        {
+          "ar": "هُنَا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "I بَيْتًا bærer alif'en kun tanween: stum, når du læser videre (bay tan), aa, når du stopper (bay taa). I de andre ord er alif'en en del af en lang vokal og udtales altid.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q020",
+      "prompt": {
+        "en": "Hvilket skrevet ord læses \"qa la maa\", når det stoppes?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمًا"
+        },
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "قَلَمٍ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun tanween fatḥah med en alif bliver til aa. De to andre stopper som qa lam.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q021",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "مَدْرَسَةٌ"
+      },
+      "options": [
+        {
+          "en": "mad ra sat"
+        },
+        {
+          "en": "mad ra sa tun"
+        },
+        {
+          "en": "mad ra sah"
+        },
+        {
+          "en": "mad ra saa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Et afsluttende ة bliver til et let h, når du stopper: mad ra sah.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q022",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "مَدْرَسَةً"
+      },
+      "options": [
+        {
+          "en": "mad ra saa"
+        },
+        {
+          "en": "mad ra sah"
+        },
+        {
+          "en": "mad ra sa tan"
+        },
+        {
+          "en": "mad ra sat"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ة med ـً har ingen alif, så der er intet langt aa. Det stopper på -ah som ethvert andet ة.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q023",
+      "prompt": {
+        "en": "Dette ord efterfølges af et andet ord. Hvordan læses det?",
+        "ar": "شَجَرَةٌ"
+      },
+      "options": [
+        {
+          "en": "sha ja rah"
+        },
+        {
+          "en": "sha ja run"
+        },
+        {
+          "en": "sha ja raa"
+        },
+        {
+          "en": "sha ja ra tun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Når du læser videre, er ة et almindeligt t og beholder sin vokal eller tanween: sha ja ra tun.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q024",
+      "prompt": {
+        "en": "Hvilket ord ender på -ah, når du stopper?"
+      },
+      "options": [
+        {
+          "ar": "شَجَرٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "شَجَرًا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kun ordet med ة giver -ah. شَجَرٌ stopper som sha jar, og شَجَرًا stopper som sha ja raa.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q025",
+      "prompt": {
+        "en": "Hvordan læses dette, når du stopper (slutningen af en vending)?",
+        "ar": "فِي"
+      },
+      "options": [
+        {
+          "en": "fii"
+        },
+        {
+          "en": "fi"
+        },
+        {
+          "en": "fi yaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En afsluttende lang vokal forbliver lang, når du stopper.",
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-q026",
+      "prompt": {
+        "en": "Hvilket ord lyder anderledes, når du stopper?"
+      },
+      "options": [
+        {
+          "ar": "بَيْتٌ"
+        },
+        {
+          "ar": "مِنْ"
+        },
+        {
+          "ar": "هَلْ"
+        },
+        {
+          "ar": "لَا"
+        }
+      ],
+      "correct": 0,
+      "explanation": "مِنْ, هَلْ og لَا ender allerede på en sukuun eller en lang vokal, så de ændrer sig ikke. بَيْتٌ mister sin -un.",
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-q027",
+      "prompt": {
+        "en": "Hvilket ord læses ens, uanset om du læser videre eller stopper?"
+      },
+      "options": [
+        {
+          "ar": "كَبِيرٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "مَا"
+        },
+        {
+          "ar": "بَيْتًا"
+        }
+      ],
+      "correct": 2,
+      "explanation": "مَا ender på en lang vokal, som aldrig ændrer sig. De tre andre ændrer afslutning ved et stop.",
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-q028",
+      "prompt": {
+        "en": "Du læser sætningen بَيْتٌ كَبِيرٌ og stopper til sidst. Hvilke ord stoppes?"
+      },
+      "options": [
+        {
+          "en": "Begge ord"
+        },
+        {
+          "en": "Kun det første ord"
+        },
+        {
+          "en": "Kun det sidste ord"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Kun vendingens sidste ord stoppes. Det første ord forbliver læst videre: bay tun ka biir.",
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-q029",
+      "prompt": {
+        "en": "Hvad er det første spørgsmål i tretrinsrutinen?"
+      },
+      "options": [
+        {
+          "en": "Læser jeg videre til et andet ord, eller stopper jeg?"
+        },
+        {
+          "en": "Hvilken kasus viser afslutningen?"
+        },
+        {
+          "en": "Hvor mange bogstaver har ordet?"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Først beslutter du: videre eller stop. Så læser du det sidste tegn, og så bruger du tabellen. Du behøver aldrig grammatik.",
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-q030",
+      "prompt": {
+        "en": "Læs denne vending videre (flere ord følger).",
+        "ar": "فِي بَيْتٍ كَبِيرٍ"
+      },
+      "options": [
+        {
+          "en": "fii bay tin ka biir"
+        },
+        {
+          "en": "fii bayt ka biir"
+        },
+        {
+          "en": "fii bay tan ka bii ran"
+        },
+        {
+          "en": "fii bay tin ka bii rin"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Når du læser videre, udtales hver afslutning fuldt ud.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q031",
+      "prompt": {
+        "en": "Læs denne vending stoppet (den slutter her).",
+        "ar": "فِي بَيْتٍ كَبِيرٍ"
+      },
+      "options": [
+        {
+          "en": "fii bay tin ka bii rin"
+        },
+        {
+          "en": "fii bay tin ka biir"
+        },
+        {
+          "en": "fii bayt ka biir"
+        },
+        {
+          "en": "fii bay tin ka bii raa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kun det sidste ord stoppes: tanween kasrah falder væk på det. De tidligere ord forbliver læst videre.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q032",
+      "prompt": {
+        "en": "Læs denne vending stoppet (den slutter her).",
+        "ar": "أَهْلًا وَسَهْلًا"
+      },
+      "options": [
+        {
+          "en": "ʔah lan wa sah laa"
+        },
+        {
+          "en": "ʔah laa wa sah laa"
+        },
+        {
+          "en": "ʔah lan wa sah lan"
+        },
+        {
+          "en": "ʔah lan wa sahl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun den sidste -an bliver til aa. Det første ord forbliver læst videre.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q033",
+      "prompt": {
+        "en": "Læs denne vending stoppet (den slutter her).",
+        "ar": "مَدْرَسَةٌ جَمِيلَةٌ"
+      },
+      "options": [
+        {
+          "en": "mad ra sah ja mii lah"
+        },
+        {
+          "en": "mad ra sa tun ja mii lat"
+        },
+        {
+          "en": "mad ra sa tun ja mii lah"
+        },
+        {
+          "en": "mad ra sa tun ja mii la tun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Det første ة forbliver t, fordi et ord følger. Kun det sidste ة bliver til h.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q034",
+      "prompt": {
+        "en": "Læs denne vending stoppet (den slutter her).",
+        "ar": "مَعَ وَلَدٍ صَغِيرٍ"
+      },
+      "options": [
+        {
+          "en": "maʿ wa lad ṣa ghiir"
+        },
+        {
+          "en": "ma ʿa wa la din ṣa ghiir"
+        },
+        {
+          "en": "ma ʿa wa la din ṣa ghii rin"
+        },
+        {
+          "en": "ma ʿa wa la din ṣa ghii raa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kun det sidste ord stoppes. مَعَ beholder sit afsluttende a, og وَلَدٍ beholder sin -in, fordi der kommer flere ord.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q035",
+      "prompt": {
+        "en": "Hvilket ord skifter et bogstav fra t til h, når du stopper?"
+      },
+      "options": [
+        {
+          "ar": "وَجْهٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "مِنْ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kun ة (to prikker) er t, når du læser videre, og h, når du stopper. I وَجْهٌ er ه allerede et h i begge tilstande, og مِنْ ender på en sukuun.",
+      "source": "lesson:taa-marbuutah-endings"
+    }
+  ]
+}

@@ -1,0 +1,2408 @@
+{
+  "chapter": 8,
+  "title": "At læse koranens tegn",
+  "sheet": {
+    "title": "Koranens tegn, gjort enkle.",
+    "subtitle": "Visuel guide til koranudgavens små tegn og deres opgaver",
+    "coreIdea": "Hvert lille tegn er en **instruktion**: **tilføj** en lyd, **hold** en lyd, **udelad** et bogstav, **ændr** en lyd eller **stop**. Lær først formen, så opgaven.",
+    "coreIdeaNote": "Koranrecitation lærer man hos en kvalificeret lærer; dette ark er til at genkende tegnene.",
+    "sections": [
+      {
+        "heading": "Tilføj eller hold en lyd",
+        "note": "Kig oven over bogstavet",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "DOLK-ALIF",
+                "kicker": "lodret streg",
+                "ar": "هَٰذَا",
+                "translit": "haa dhaa",
+                "caption": "bogstav + fatḥah + ـٰ = lang **aa**"
+              },
+              {
+                "title": "LILLE WAAW",
+                "kicker": "efter هُ",
+                "ar": "لَهُۥ",
+                "translit": "la huu",
+                "caption": "lang **uu**, når du læser videre"
+              },
+              {
+                "title": "LILLE YAAʔ",
+                "kicker": "efter هِ",
+                "ar": "بِهِۦ",
+                "translit": "bi hii",
+                "caption": "lang **ii**, når du læser videre"
+              },
+              {
+                "title": "MADDAH",
+                "kicker": "bølgelinje",
+                "ar": "جَآءَ",
+                "translit": "jaa ʔa",
+                "caption": "hold den lange vokal **længere**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Udelad et bogstav: to nuller, to opgaver",
+        "note": "Rund = aldrig. Flad = kun ved stop",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Form",
+              "Når du læser videre",
+              "Når du stopper"
+            ],
+            "rows": [
+              [
+                "ءَامَنُوا۟",
+                "rundt nul (cirkel)",
+                "læses ikke",
+                "læses ikke"
+              ],
+              [
+                "أَنَا۠",
+                "aflangt nul (fladt)",
+                "læses ikke: ʔa na",
+                "**læses**: ʔa naa"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Bland dem ikke sammen:",
+            "text": "Rundt nul = læses **aldrig**. Fladt nul = læses **kun, når du stopper**."
+          }
+        ]
+      },
+      {
+        "heading": "Læs videre og ændr en lyd",
+        "note": "Stum alif, lille meem",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALIF WAṢL",
+                "kicker": "lille hoved på alif",
+                "ar": "بِسْمِ ٱللَّهِ",
+                "translit": "bis mil laa hi",
+                "caption": "læses ved **starten**, stum, når du **læser videre**"
+              },
+              {
+                "title": "LILLE MEEM",
+                "kicker": "nuun før baaʔ",
+                "ar": "مِنۢ بَعْدِ",
+                "translit": "mim baʿ di",
+                "caption": "nuun lyder som **m**"
+              },
+              {
+                "title": "KORANENS SUKUUN",
+                "kicker": "tegn med åbent hoved",
+                "ar": "مِنۡ",
+                "translit": "min",
+                "caption": "som det almindelige sukuun: **ingen vokal**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Stoptegn og vers-slutningstegn",
+        "note": "Skal / må ikke / valgfrit",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Ligner",
+              "Betydning"
+            ],
+            "rows": [
+              [
+                "قَالَ ۘ",
+                "lille miim (م)",
+                "**Skal stoppe**"
+              ],
+              [
+                "قَالَ ۙ",
+                "lille laam-alif (لا)",
+                "**Må ikke stoppe**"
+              ],
+              [
+                "قَالَ ۚ",
+                "lille jiim (ج)",
+                "Stop **eller** læs videre"
+              ],
+              [
+                "قَالَ ۖ",
+                "ligatur som ṣaad",
+                "At læse videre **foretrækkes**"
+              ],
+              [
+                "قَالَ ۗ",
+                "ligatur som qaaf",
+                "At stoppe **foretrækkes**"
+              ],
+              [
+                "۝٣",
+                "rundt ornament med tal",
+                "Slutningen af vers 3"
+              ]
+            ],
+            "compact": false,
+            "bigFirst": true
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Øvelser.",
+    "exerciseIntro": "Syv korte øvelser. Sig svaret højt, før du tjekker det.",
+    "exerciseTips": [
+      {
+        "title": "Form først",
+        "text": "Find det lille tegn, før du læser ordet."
+      },
+      {
+        "title": "Find opgaven",
+        "text": "Tilføje, holde, udelade, ændre eller stoppe? Læs så."
+      },
+      {
+        "title": "Forbind til sidst",
+        "text": "Læs ord for ord, sæt dem så sammen og drop de stumme alif."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Navngiv tegnet og dets opgave",
+        "method": "Dæk svaret til. Sig tegnets navn og så dets opgave: tilføje, holde, udelade, ændre eller stoppe. Tjek med kortene.",
+        "example": {
+          "ar": "هَـٰذَا",
+          "translit": "",
+          "note": "Dolk-alif -> TILFØJ en lang aa"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Læs ord med dolk-alif eller maddah",
+        "method": "Find først den lodrette streg eller bølgelinjen, læs så hele ordet og træk den vokal ud. Sig det to gange, langsommere anden gang.",
+        "example": {
+          "ar": "هَٰذَا",
+          "translit": "haa dhaa",
+          "note": "dolk-alif = lang aa"
+        },
+        "contrast": {
+          "ar": "جَآءَ",
+          "translit": "jaa ʔa",
+          "note": "maddah = hold aa længere"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Lang eller kort -hu / -hi?",
+        "method": "Kig efter en lille waaw eller lille yaaʔ efter endelsen. Hvis den er trykt, så træk vokalen ud, når du læser videre. Hvis ikke, så hold den kort.",
+        "example": {
+          "ar": "بِهِۦ",
+          "translit": "bi hii",
+          "note": "lille yaaʔ trykt: lang ii"
+        },
+        "contrast": {
+          "ar": "فِيهِ",
+          "translit": "fii hi",
+          "note": "intet trykt: kort"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Hvilket nul er det?",
+        "method": "Se på formen. En rund cirkel: læses aldrig. Et fladt, kasseformet nul: springes over, når du læser videre, og læses, når du stopper. Sig ordet begge veje.",
+        "example": {
+          "ar": "ءَامَنُوا۟",
+          "translit": "ʔaa ma nuu",
+          "note": "rundt nul: alif læses aldrig"
+        },
+        "contrast": {
+          "ar": "أَنَا۠",
+          "translit": "ʔa na / ʔa naa",
+          "note": "fladt nul: læses kun ved stop"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Forbind ordene og drop de stumme alif",
+        "method": "Find hver alif waṣl. Læs det første ord, og lad så dets ende løbe direkte over i næste bogstav uden at sige alif.",
+        "example": {
+          "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ",
+          "translit": "bis mil laa hir raḥ maa ni",
+          "note": "to stumme alif, én dolk-alif"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Stop eller læs videre?",
+        "method": "Sortér hvert tegn i en bunke: skal stoppe, må ikke stoppe eller valgfrit. Sig så, hvad du ville gøre på det sted.",
+        "example": {
+          "ar": "قَالَ ۘ",
+          "translit": "",
+          "note": "lille miim: skal stoppe"
+        },
+        "contrast": {
+          "ar": "قَالَ ۙ",
+          "translit": "",
+          "note": "lille laam-alif: må ikke stoppe"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Læs en hel frase med tegnene",
+        "method": "Peg på hvert lille tegn med fingeren, navngiv dets opgave, og læs så frasen langsomt og derefter én gang til i jævnt tempo.",
+        "example": {
+          "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "translit": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na",
+          "note": "én alif waṣl læses, én er stum, én dolk-alif"
+        }
+      }
+    ],
+    "exerciseFooter": "Skynd dig ikke. Navngiv tegnet, gør dets opgave, og tag spørgsmål om recitation med til en kvalificeret lærer."
+  },
+  "lesson": {
+    "intro": "Efter dette kapitel kan du genkende de små ekstra tegn i en koranudgave i uthmanisk stil, sige, hvad hvert tegn beder dig tilføje, udelade, holde eller stoppe, og læse nogle få korte, meget kendte vendinger højt. Det er læseøvelse i bogstaver og tegn, ikke et kursus i recitation.",
+    "sections": [
+      {
+        "id": "same-letters-extra-marks",
+        "heading": "Samme bogstaver, nogle få ekstra tegn",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Koranen skrives med de samme 28 bogstaver og de samme vokaltegn, som du allerede kender. Skriften, kaldet **uthmanisk stil**, tilføjer nogle få ekstra tegn over og under bogstaverne. Tegnene er ikke bogstaver. Hvert af dem er en lille instruktion til læseren, og hver instruktion er én af fem opgaver:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Opgave",
+              "Tegn du møder"
+            ],
+            "rows": [
+              [
+                "Tilføj en lyd, som stavemåden udelader",
+                "dolk-alif, lille waaw, lille yaaʔ"
+              ],
+              [
+                "Hold en lyd længere",
+                "maddah"
+              ],
+              [
+                "Udelad et bogstav, der er skrevet",
+                "alif waṣl, rundt nul, aflangt nul"
+              ],
+              [
+                "Ændr en lyd",
+                "lille meem"
+              ],
+              [
+                "Stop eller fortsæt",
+                "stoptegn (waqf), vers-slutningstegn"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Udgaver er lidt forskellige i, hvordan de tegner og placerer tegnene. Eksemplerne her følger den udbredte Madinah-stil, og de første sider i din egen udgave forklarer eventuelle forskelle. Én ændring af formen er værd at kende med det samme: mange koranudgaver tegner **sukuun** (tegnet for \"ingen vokal\") som et lille tegn med åbent hoved, ligesom toppen af bogstavet ḥaa, i stedet for den lille lukkede cirkel, du kender. Det betyder præcis det samme. I dette kursus bruger eksemplerne det sukuun, du allerede kender, så siden holdes enkel. Vær opmærksom i en ægte udgave i Madinah-stil: en lille rund cirkel er dér ikke et sukuun, men det runde nul (omtalt nedenfor), som markerer et bogstav, der ikke læses."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SUKUUN, ALMINDELIG FORM",
+                "ar": "مِنْ",
+                "translit": "min",
+                "caption": "nuun har **ingen vokal**"
+              },
+              {
+                "title": "SUKUUN, KORANENS FORM",
+                "ar": "مِنۡ",
+                "translit": "min",
+                "caption": "samme lyd, anden **tegning**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Vær klar over, hvad dette kapitel er:",
+            "text": "Her lærer du at genkende tegnene, og hvad de gør ved udtalen. At recitere koranen godt, med de rigtige længder, nasale lyde og pauser, kaldes **tajwiid**, og det lærer man ved at lytte til en kvalificeret lærer og gentage efter læreren. Lyt-knappen bruger en almindelig arabisk stemme: den er ikke en reciter og springer måske nogle af koranens tegn over. Brug dette kapitel som forberedelse, så det bliver lettere at følge en lærers undervisning."
+          }
+        ]
+      },
+      {
+        "id": "dagger-alif",
+        "heading": "Dolk-alif: en lang aa uden alif",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "I den uthmaniske stavemåde af mange meget almindelige ord er den fulde alif udeladt, og i stedet står en lille lodret streg over bogstavet. Denne streg, ـٰ, er **dolk-alif** (kaldes også lille alif). Den betyder: læs en lang **aa** her, præcis som hvis en fuld alif var skrevet. Bogstavet har som regel også en fatḥah, så mønstret er **bogstav + fatḥah + dolk-alif = bogstavet og derefter lang aa** (cirka to slag)."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "DETTE",
+                "ar": "هَٰذَا",
+                "translit": "haa dhaa",
+                "caption": "dolk-alif sidder på **haa**",
+                "note": "Ikke \"ha dha\"."
+              },
+              {
+                "title": "DET",
+                "ar": "ذَٰلِكَ",
+                "translit": "dhaa li ka",
+                "caption": "lang **aa** på det første bogstav"
+              },
+              {
+                "title": "ET AF GUDS NAVNE",
+                "ar": "ٱلرَّحْمَٰنِ",
+                "translit": "ʔar raḥ maa ni",
+                "caption": "\"den Altbarmhjertige\"; lang **aa** efter **m**"
+              },
+              {
+                "title": "VERDENERNE",
+                "ar": "ٱلْعَٰلَمِينَ",
+                "translit": "ʔal ʿaa la mii na",
+                "caption": "lang **aa** efter **ʿayn**"
+              },
+              {
+                "title": "HERSKER, EJER",
+                "ar": "مَٰلِكِ",
+                "translit": "maa li ki",
+                "caption": "lang **aa** efter **m**"
+              },
+              {
+                "title": "BØNNEN",
+                "ar": "ٱلصَّلَوٰةَ",
+                "translit": "ʔaṣ ṣa laa ta",
+                "caption": "dolk-alif sidder på en **waaw**",
+                "note": "Waaw læses ikke som w her: den bærer kun den lange aa."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tænk på det som en særlig stavemåde af den samme lyd. Den almindelige stavemåde af bønnen er الصَّلَاةَ, og koranens stavemåde er ٱلصَّلَوٰةَ; begge læses aṣ ṣa laa ta."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse disse ord med kort vokal (ha dha i stedet for haa dhaa). Dolk-alif er lille og let at overse. Forveksl den ikke med fatḥah, som er en kort **skrå** streg; dolk-alif er **lodret**, som en lille alif. Ofte sidder begge på det samme bogstav: fatḥah giver det korte a, og dolk-alif gør det langt."
+          }
+        ]
+      },
+      {
+        "id": "small-waaw-yaa",
+        "heading": "Lille waaw og lille yaaʔ efter hu og hi",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Endelsen **-hu** eller **-hi** betyder \"hans\", \"ham\" eller \"den/det\", som i لَهُ (til ham) eller بِهِ (med den). Når bogstavet før har en kort vokal, og du læser direkte videre ind i næste ord, forlænges endelsen ofte: **-hu bliver -huu** og **-hi bliver -hii**. Du behøver ikke regne ud, hvornår: udgaven viser det. Det vises med en lille waaw (ـۥ) efter هُ eller en lille yaaʔ (ـۦ) efter هِ. Læs dem som de lange vokaler **uu** og **ii**, ikke som konsonanterne w og y."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LILLE WAAW",
+                "ar": "لَهُۥ",
+                "translit": "la huu",
+                "caption": "\"til ham\"; hu -> **huu**"
+              },
+              {
+                "title": "LILLE WAAW",
+                "ar": "إِنَّهُۥ",
+                "translit": "in na huu",
+                "caption": "\"sandelig han / den\"; hu -> **huu**"
+              },
+              {
+                "title": "LILLE YAAʔ",
+                "ar": "بِهِۦ",
+                "translit": "bi hii",
+                "caption": "\"med den\"; hi -> **hii**"
+              },
+              {
+                "title": "LILLE YAAʔ",
+                "ar": "رَبِّهِۦ",
+                "translit": "rab bi hii",
+                "caption": "\"hans Herre\"; hi -> **hii**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sammenlign nu فِيهِ (i den). Der er ingen lille yaaʔ trykt, så endelsen forbliver kort: **fii hi**. For dig som læser er reglen enkel: **lille waaw eller lille yaaʔ trykt = lang; intet trykt = kort.** Den ekstra længde hører kun til, når du læser videre; hvis du stopper lige på ordet, bruger du den ikke. Her forbliver den kort, fordi endelsen følger efter en lang vokal (ii)."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "INTET TRYKT",
+                "ar": "فِيهِ",
+                "translit": "fii hi",
+                "caption": "\"i den\"; hi forbliver **kort**"
+              },
+              {
+                "title": "LILLE YAAʔ TRYKT",
+                "ar": "بِهِۦ",
+                "translit": "bi hii",
+                "caption": "\"med den\"; hi er **lang**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Ét sted mere, hvor du møder dem: **inde i** et ord læses en lille waaw eller lille yaaʔ altid lang, også hvis du stopper på ordet. Navnet دَاوُۥدُ læses **daa wuu du**."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At udtale den lille waaw som w (la hu-w) eller den lille yaaʔ som y (bi hi-y). De er kun de lange vokaler uu og ii. Den anden fejl er at ignorere dem og læse en kort hu / hi."
+          }
+        ]
+      },
+      {
+        "id": "maddah",
+        "heading": "Maddah: hold den lange vokal",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Maddah** er en lille bølgelinje over et bogstav: ـٓ. Du kender den måske fra آ, hvor den i almindeligt arabisk betyder hamzah efterfulgt af en lang aa. I en koranudgave står det samme tegn også midt i ord, som regel over en alif, og så betyder det: **hold denne lange vokal længere** end de normale to slag."
+          },
+          {
+            "type": "text",
+            "text": "Hvor meget længere afhænger af ordet og af det, der følger. Lærere angiver almindeligvis længder på cirka fire til seks slag, afhængigt af tilfældet, og den præcise tælling er noget af det første, en tajwiid-lærer viser dig. Lær for nu at få øje på tegnet og trække vokalen tydeligt ud, før du går videre."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "HAN KOM",
+                "ar": "جَآءَ",
+                "translit": "jaa ʔa",
+                "caption": "træk **aa** ud, så ʔa"
+              },
+              {
+                "title": "HIMLEN",
+                "ar": "ٱلسَّمَآءِ",
+                "translit": "ʔas sa maa ʔi",
+                "caption": "træk **aa** ud, så ʔi"
+              },
+              {
+                "title": "DEM, DER GÅR I VILDFARELSE",
+                "ar": "ٱلضَّآلِّينَ",
+                "translit": "ʔaḍ ḍaal lii na",
+                "caption": "træk **aa** ud, så det dobbelte l"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "Sig den forlængede vokal først, langsomt, og tilføj først derefter den næste lyd: jaaaa-ʔa, ikke ja-ʔa. En tydelig forlængelse er bedre end et forhastet ord."
+          }
+        ]
+      },
+      {
+        "id": "alif-wasl",
+        "heading": "Alif waṣl: alif, der ikke altid læses",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Alif waṣl** (\"forbindende alif\") er alif i starten af kendeordet ٱلْ og af nogle få andre ord. I en koranudgave tegnes den som en alif med et lille hoved øverst: ٱ. Regel: hvis du **begynder** at tale med dette ord, siger du alif med en kort vokal (for kendeordet er det et kort a, så ٱلْ læses **ʔal**, med hamzah-lyden fra kapitel 4). Hvis du **læser videre** fra ordet før, er alif **stum**, og enden af det forrige ord løber direkte over i næste bogstav."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "I STARTEN",
+                "ar": "ٱلْحَمْدُ",
+                "translit": "ʔal ḥam du",
+                "caption": "alif **læses**: ʔal",
+                "note": "\"lovprisningen\""
+              },
+              {
+                "title": "EFTER ET ANDET ORD",
+                "ar": "بِسْمِ ٱللَّهِ",
+                "translit": "bis mil laa hi",
+                "caption": "alif er **stum**: mil",
+                "note": "\"i Guds navn\""
+              },
+              {
+                "title": "EFTER ET ANDET ORD, IGEN",
+                "ar": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+                "translit": "ʔar raḥ maa nir ra ḥii mi",
+                "caption": "første alif læses (**ʔar**), anden er stum (**nir**)",
+                "note": "enden af ét ord løber over i det næste"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Du kender allerede sol- og månebogstaverne fra kapitel 6, og reglen gælder stadig. Foran et månebogstav beholder laam i ٱلْ sit sukuun og høres: ٱلْقَمَرُ (ʔal qa ma ru). Foran et solbogstav har laam intet sukuun, og det næste bogstav har en shaddah: ٱلشَّمْسُ (ʔash sham su)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At sige en hamzah midt i en frase (bismi ʔallaah). Når du læser videre, høres alif waṣl slet ikke: bis-mil-laa-hi."
+          }
+        ]
+      },
+      {
+        "id": "two-zeros",
+        "heading": "To nuller: bland dem ikke sammen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "To små tegn, der minder om nuller, sidder over et bogstav. De ligner hinanden, og de betyder **noget forskelligt**. At forveksle dem er den almindeligste fejl i dette kapitel. Begge fortæller, at bogstavet nedenunder er skrevet, men måske ikke læses."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Navn og form",
+              "Når du læser videre",
+              "Når du stopper på ordet"
+            ],
+            "rows": [
+              [
+                "ءَامَنُوا۟",
+                "**Rundt nul**: en lille cirkel",
+                "bogstavet læses **ikke**",
+                "bogstavet læses **stadig ikke**"
+              ],
+              [
+                "أَنَا۠",
+                "**Aflangt nul**: et lille fladt, kasseformet nul",
+                "bogstavet læses **ikke**",
+                "bogstavet **læses**"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En god huskeregel: **rund = læses aldrig, uanset hvad.** Det **flade** springes kun over, mens du læser videre; du **læser** bogstavet, når du stopper. I nogle skrifttyper ligner de to former næsten hinanden, så lær dem også på ordene: det runde nul er det almindelige. Det sidder ofte over den ekstra alif, der skrives efter en waaw i slutningen af et ord:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "RUNDT NUL",
+                "ar": "ءَامَنُوا۟",
+                "translit": "ʔaa ma nuu",
+                "caption": "\"de troede\"; den sidste alif læses **aldrig**"
+              },
+              {
+                "title": "RUNDT NUL",
+                "ar": "قَالُوا۟",
+                "translit": "qaa luu",
+                "caption": "\"de sagde\"; den sidste alif læses **aldrig**"
+              },
+              {
+                "title": "AFLANGT NUL",
+                "ar": "أَنَا۠",
+                "translit": "ʔa na / ʔa naa",
+                "caption": "\"jeg\"; læser videre: **ʔa na**; stopper: **ʔa naa**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse alif i ءَامَنُوا۟ (ʔaa ma nuu-waa). Det runde nul siger: aldrig. Og den modsatte fejl: at springe alif i أَنَا۠ over, når du stopper. Forveksl ikke nogen af de to tegn med cifferet nul ٠ fra kapitlet om tal: det er et symbol i fuld størrelse i et tal, mens disse er små tegn over et bogstav."
+          }
+        ]
+      },
+      {
+        "id": "small-meem",
+        "heading": "Lille meem: en nuun, der lyder som m",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Når en **nuun**-lyd (en nuun uden vokal, eller tanween) efterfølges af bogstavet **baaʔ** (ب), udtales nuun som et **m** med en blid summelyd gennem næsen. Udgaven advarer dig ved at sætte en **lille meem** over bogstavet, der bærer nuun-lyden: ـۢ. Læs m, ikke n."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "NUUN + BAAʔ",
+                "ar": "مِنۢ بَعْدِ",
+                "translit": "mim baʿ di",
+                "caption": "\"fra efter\"; **min** læses **mim**"
+              },
+              {
+                "title": "TANWEEN + BAAʔ",
+                "ar": "سَمِيعٌۢ بَصِيرٌ",
+                "translit": "sa mii ʿum ba ṣii run",
+                "caption": "\"hørende, seende\"; **-un** læses **-um**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse nuun som n (min baʿ di). Når du ser den lille meem, så sig m. Summelydens længde og kvalitet er endnu noget, du lærer hos en lærer."
+          }
+        ]
+      },
+      {
+        "id": "stop-signs",
+        "heading": "Stoptegn og vers-slutningstegnet",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Mellem ordene ser du små tegn over linjen. De er ikke bogstaver, der skal læses; de fortæller, om du må **stoppe** (tage en indånding, kaldet **waqf**) på det sted. De er vigtige, fordi et stop på det forkerte sted kan ødelægge en sætnings betydning. De fleste tegn er et lille bogstav eller en ligatur, så lær hvert tegn på dets form."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Ligner",
+              "Nogle udgaver bruger",
+              "Hvad det fortæller dig"
+            ],
+            "rows": [
+              [
+                "قَالَ ۘ",
+                "en lille miim",
+                "م",
+                "**Skal stoppe** her."
+              ],
+              [
+                "قَالَ ۙ",
+                "en lille laam med alif",
+                "لا",
+                "**Må ikke stoppe** her; læs videre."
+              ],
+              [
+                "قَالَ ۚ",
+                "en lille jiim",
+                "ج",
+                "Du **må stoppe eller læse videre**; begge dele er fint."
+              ],
+              [
+                "قَالَ ۖ",
+                "en lille ligatur, der begynder som ṣaad",
+                "-",
+                "**At læse videre foretrækkes**; at stoppe er tilladt."
+              ],
+              [
+                "قَالَ ۗ",
+                "en lille ligatur, der begynder som qaaf",
+                "-",
+                "**At stoppe foretrækkes**; at læse videre er tilladt."
+              ],
+              [
+                "قَالَ ۛ",
+                "tre prikker, vist **to gange** i ét stykke tekst",
+                "-",
+                "Stop på **ét** af de to steder, **ikke begge**."
+              ]
+            ],
+            "compact": false,
+            "bigFirst": true
+          },
+          {
+            "type": "text",
+            "text": "Nogle udgaver skriver de tre første som de almindelige bogstaver م, لا og ج i stedet for de små tegn. Betydningen er den samme. Andre udgaver tilføjer flere bogstaver; tjek nøglen forrest i din udgave."
+          },
+          {
+            "type": "text",
+            "text": "**Vers-slutningstegnet** er et lille rundt ornament, ۝, som regel med **versnummeret** indeni, skrevet med de arabisk-indiske cifre fra kapitlet om tal: ۝٣ er slutningen af vers 3. En versslutning er normalt et godt sted at holde pause; hvis et stoptegn står lige ved versslutningen, så følg det tegn. Hvordan du stopper på et ord (den endelse, du dropper eller beholder), fungerer som i kapitlet om ordendelser."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "Sortér tegnene i tre bunker: **skal** (miim), **må ikke** (laam-alif) og **valgfrit** (jiim, de to præferencer og tre-prik-parret, hvor du vælger ét sted). Det er nok til at læse med tegnene i tankerne."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Saml det hele: læs med tegnene",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Brug denne rutine, hver gang et ord fra koranen ser mærkeligt ud."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Opdag",
+                "text": "Kig efter et lille tegn over og under hvert bogstav, før du læser ordet."
+              },
+              {
+                "title": "Find opgaven",
+                "text": "Tilføje en lyd, holde den, udelade et bogstav, ændre en lyd eller stoppe?"
+              },
+              {
+                "title": "Læs langsomt, så forbind",
+                "text": "Først ord for ord, så sæt ordene sammen, og husk, hvilke alif der bliver stumme."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Læs nu disse tre meget kendte vendinger fra begyndelsen af koranen. De er kun med som udtaleøvelse. Tryk på Lyt ved hver af dem, og læs den derefter selv. Kig efter dolk-alif og de stumme alif waṣl."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "I GUDS NAVN, DEN ALTBARMHJERTIGE, DEN BARMHJERTIGE",
+                "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+                "translit": "bis mil laa hir raḥ maa nir ra ḥii mi",
+                "caption": "tre alif waṣl er stumme; én dolk-alif giver **maa**"
+              },
+              {
+                "title": "LOVPRISNING TIL GUD, VERDENERNES HERRE",
+                "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+                "translit": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na",
+                "caption": "første alif waṣl læses (**ʔal**), anden er stum (**bil**); dolk-alif giver **ʿaa**"
+              },
+              {
+                "title": "HERSKEREN OVER DOMMENS DAG",
+                "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+                "translit": "maa li ki yaw mid dii ni",
+                "caption": "dolk-alif giver **maa**; alif waṣl er stum (**mid**)"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "En sidste påmindelse:",
+            "text": "Nu kan du genkende tegnene og sige, hvad de beder om. At recitere koranen med de rigtige længder, nasale lyde og pauser lærer man hos en kvalificeret lærer. Tag formerne og betydningerne fra dette kapitel med til den undervisning."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Koranens skrift bruger de samme bogstaver; de små tegn er instruktioner om at tilføje, holde, udelade, ændre eller stoppe.",
+      "En dolk-alif (lille lodret streg) betyder en lang aa uden skrevet alif: هَٰذَا er haa dhaa.",
+      "En lille waaw efter هُ eller en lille yaaʔ efter هِ betyder lang uu eller ii, når du læser videre; intet trykt betyder kort.",
+      "Maddah (lille bølgelinje) betyder: hold den lange vokal længere end to slag.",
+      "Alif waṣl læses ved starten (ʔal) og er stum, når du læser videre (bis mil laa hi).",
+      "Rundt nul: bogstavet læses aldrig. Aflangt nul: springes over, når du læser videre, og læses, når du stopper.",
+      "En lille meem over et bogstav betyder, at nuun-lyden læses som m før baaʔ.",
+      "Stoptegn: miim skal stoppe, laam-alif må ikke stoppe, jiim begge dele, to tegn viser en præference, og de tre prikker betyder stop på ét af to steder. Selve koranrecitationen lærer man hos en kvalificeret lærer."
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch08-c001",
+      "front": {
+        "ar": "ـٰ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Dolk-alif (lille alif). Læs en lang **aa** efter dette bogstav, som om en fuld alif var skrevet. Eksempel: هَٰذَا er haa dhaa."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif",
+      "plain": true
+    },
+    {
+      "id": "ch08-c002",
+      "front": {
+        "ar": "ـۥ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille waaw efter هُ. Læs endelsen som en lang **uu** (huu), når du læser videre til næste ord. Eksempel: لَهُۥ er la huu."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa",
+      "plain": true
+    },
+    {
+      "id": "ch08-c003",
+      "front": {
+        "ar": "ـۦ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille yaaʔ efter هِ. Læs endelsen som en lang **ii** (hii), når du læser videre til næste ord. Eksempel: بِهِۦ er bi hii."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa",
+      "plain": true
+    },
+    {
+      "id": "ch08-c004",
+      "front": {
+        "ar": "ـٓ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Maddah (lille bølgelinje). Hold den lange vokal **længere** end de sædvanlige to slag. Eksempel: جَآءَ er jaa ʔa."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "maddah"
+      ],
+      "source": "lesson:maddah",
+      "plain": true
+    },
+    {
+      "id": "ch08-c005",
+      "front": {
+        "ar": "ٱ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif waṣl (forbindende alif). **Læses**, når du begynder at tale med dette ord (ٱلْ er ʔal); **stum**, når du læser videre fra ordet før."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl",
+      "plain": true
+    },
+    {
+      "id": "ch08-c006",
+      "front": {
+        "ar": "ـ۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Rundt nul (lille cirkel). Bogstavet er skrevet, men læses **aldrig**, uanset om du læser videre eller stopper. Eksempel: قَالُوا۟ er qaa luu."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c007",
+      "front": {
+        "ar": "ـ۠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Aflangt nul (lille fladt, kasseformet nul). Bogstavet **springes over, når du læser videre**, og **læses, når du stopper**. Eksempel: أَنَا۠ er ʔa na (læser videre) eller ʔa naa (stopper)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c008",
+      "front": {
+        "ar": "ـۢ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille meem. Nuun-lyden før baaʔ læses som **m**. Eksempel: مِنۢ بَعْدِ er mim baʿ di."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "small-meem"
+      ],
+      "source": "lesson:small-meem",
+      "plain": true
+    },
+    {
+      "id": "ch08-c009",
+      "front": {
+        "ar": "ـۡ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Koranens form af sukuun (lille tegn med åbent hoved, som toppen af ḥaa). Samme betydning som det almindelige sukuun: **ingen vokal** på dette bogstav."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "sukuun"
+      ],
+      "source": "lesson:same-letters-extra-marks",
+      "plain": true
+    },
+    {
+      "id": "ch08-c010",
+      "front": {
+        "ar": "ـۘ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille miim (nogle udgaver skriver م). **Skal stoppe** her."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c011",
+      "front": {
+        "ar": "ـۙ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille laam med alif (nogle udgaver skriver لا). **Må ikke stoppe** her; læs videre."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c012",
+      "front": {
+        "ar": "ـۚ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille jiim (nogle udgaver skriver ج). Du **må stoppe eller læse videre**; begge dele er fint."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c013",
+      "front": {
+        "ar": "ـۖ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille ligatur, der begynder som ṣaad. **At læse videre foretrækkes**; at stoppe er tilladt."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c014",
+      "front": {
+        "ar": "ـۗ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille ligatur, der begynder som qaaf. **At stoppe foretrækkes**; at læse videre er tilladt."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c015",
+      "front": {
+        "ar": "ـۛ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Tre prikker, vist to gange i ét stykke tekst. Stop på **ét** af de to steder, **ikke begge**."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c016",
+      "front": {
+        "ar": "۝٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Vers-slutningstegn med versnummeret inde i: slutningen af vers **3**. Normalt et godt sted at holde pause."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "verse-end"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c017",
+      "front": {
+        "ar": "هَٰذَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "haa dhaa: \"dette\". Dolk-alif giver den lange aa efter haa."
+      },
+      "translit": "haa dhaa",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c018",
+      "front": {
+        "ar": "ذَٰلِكَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dhaa li ka: \"det\". Dolk-alif giver den lange aa efter dhaal."
+      },
+      "translit": "dhaa li ka",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c019",
+      "front": {
+        "ar": "ٱلرَّحْمَٰنِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔar raḥ maa ni: \"den Altbarmhjertige\", et af Guds navne. Dolk-alif giver den lange aa efter miim."
+      },
+      "translit": "ʔar raḥ maa ni",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c020",
+      "front": {
+        "ar": "ٱلْعَٰلَمِينَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ʿaa la mii na: \"verdenerne\". Dolk-alif giver den lange aa efter ʿayn."
+      },
+      "translit": "ʔal ʿaa la mii na",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c021",
+      "front": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔaṣ ṣa laa ta: \"bønnen\". Dolk-alif sidder på en waaw, som her kun bærer den lange aa."
+      },
+      "translit": "ʔaṣ ṣa laa ta",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c022",
+      "front": {
+        "ar": "لَهُۥ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "la huu: \"til ham\". Den lille waaw gør endelsen til en lang uu, når du læser videre."
+      },
+      "translit": "la huu",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c023",
+      "front": {
+        "ar": "بِهِۦ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bi hii: \"med den\". Den lille yaaʔ gør endelsen til en lang ii, når du læser videre."
+      },
+      "translit": "bi hii",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c024",
+      "front": {
+        "ar": "فِيهِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fii hi: \"i den\". Der er ingen lille yaaʔ trykt, så endelsen hi forbliver kort."
+      },
+      "translit": "fii hi",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c025",
+      "front": {
+        "ar": "جَآءَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "jaa ʔa: \"han kom\". Maddah siger, at aa skal holdes længere."
+      },
+      "translit": "jaa ʔa",
+      "tags": [
+        "word",
+        "maddah"
+      ],
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-c026",
+      "front": {
+        "ar": "ٱلسَّمَآءِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔas sa maa ʔi: \"himlen\". Hold aa længere, så ʔi. Den første alif waṣl læses ved starten."
+      },
+      "translit": "ʔas sa maa ʔi",
+      "tags": [
+        "word",
+        "maddah"
+      ],
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-c027",
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔaḍ ḍaal lii na: \"dem, der går i vildfarelse\". Hold aa længere, så den dobbelte laam."
+      },
+      "translit": "ʔaḍ ḍaal lii na",
+      "tags": [
+        "word",
+        "maddah"
+      ],
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-c028",
+      "front": {
+        "ar": "ءَامَنُوا۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔaa ma nuu: \"de troede\". Den sidste alif har et rundt nul, så den læses aldrig."
+      },
+      "translit": "ʔaa ma nuu",
+      "tags": [
+        "word",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-c029",
+      "front": {
+        "ar": "قَالُوا۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qaa luu: \"de sagde\". Den sidste alif har et rundt nul, så den læses aldrig."
+      },
+      "translit": "qaa luu",
+      "tags": [
+        "word",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-c030",
+      "front": {
+        "ar": "أَنَا۠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "\"Jeg\". Den sidste alif har et aflangt nul: springes over, når du læser videre (ʔa na), læses, når du stopper (ʔa naa)."
+      },
+      "translit": "ʔa na / ʔa naa",
+      "tags": [
+        "word",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-c031",
+      "front": {
+        "ar": "ٱلْحَمْدُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ḥam du: \"lovprisningen\". Når du begynder at tale, læses alif waṣl: ʔal."
+      },
+      "translit": "ʔal ḥam du",
+      "tags": [
+        "word",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-c032",
+      "front": {
+        "ar": "بِسْمِ ٱللَّهِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bis mil laa hi: \"i Guds navn\". Alif waṣl er stum, fordi du læser videre fra bismi."
+      },
+      "translit": "bis mil laa hi",
+      "tags": [
+        "word",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-c033",
+      "front": {
+        "ar": "مِنۢ بَعْدِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mim baʿ di: \"fra efter\". Den lille meem gør nuun-lyden til m før baaʔ."
+      },
+      "translit": "mim baʿ di",
+      "tags": [
+        "word",
+        "small-meem"
+      ],
+      "source": "lesson:small-meem"
+    },
+    {
+      "id": "ch08-c034",
+      "front": {
+        "ar": "سَمِيعٌۢ بَصِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sa mii ʿum ba ṣii run: \"hørende, seende\". Den lille meem gør tanween -un til -um før baaʔ."
+      },
+      "translit": "sa mii ʿum ba ṣii run",
+      "tags": [
+        "word",
+        "small-meem"
+      ],
+      "source": "lesson:small-meem"
+    },
+    {
+      "id": "ch08-c035",
+      "front": {
+        "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bis mil laa hir raḥ maa nir ra ḥii mi: \"I Guds navn, den Altbarmhjertige, den Barmhjertige.\" Tre stumme alif waṣl og én dolk-alif."
+      },
+      "translit": "bis mil laa hir raḥ maa nir ra ḥii mi",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-c036",
+      "front": {
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na: \"Lovprisning til Gud, verdenernes Herre.\" Første alif waṣl læses, anden er stum; én dolk-alif."
+      },
+      "translit": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-c037",
+      "front": {
+        "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "maa li ki yaw mid dii ni: \"Herskeren over Dommens dag.\" Én dolk-alif og én stum alif waṣl."
+      },
+      "translit": "maa li ki yaw mid dii ni",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-c038",
+      "front": {
+        "ar": "",
+        "en": "Hvilket lille tegn står over et bogstav, der **aldrig** læses, uanset om du læser videre eller stopper?"
+      },
+      "back": {
+        "ar": "ـ۟",
+        "en": "Det runde nul (lille cirkel)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c039",
+      "front": {
+        "ar": "",
+        "en": "Hvilket lille tegn springes over, når du læser videre, men **læses**, når du stopper?"
+      },
+      "back": {
+        "ar": "ـ۠",
+        "en": "Det aflange nul (lille fladt, kasseformet nul)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c040",
+      "front": {
+        "ar": "",
+        "en": "Hvilket stoptegn betyder **må ikke stoppe her**?"
+      },
+      "back": {
+        "ar": "ـۙ",
+        "en": "Den lille laam med alif (nogle udgaver skriver لا)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c041",
+      "front": {
+        "ar": "دَاوُۥدُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "daa wuu du: navnet Dawud. En lille waaw inde i et ord læses altid som en lang uu, også når du stopper."
+      },
+      "translit": "daa wuu du",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c042",
+      "front": {
+        "ar": "ٱلشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔash sham su: \"solen\". Solbogstav: laam har intet sukuun og høres ikke, og shin er fordoblet."
+      },
+      "translit": "ʔash sham su",
+      "tags": [
+        "word",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch08-q001",
+      "prompt": {
+        "en": "Hvad betyder denne lille lodrette streg over et bogstav?",
+        "ar": "ـٰ"
+      },
+      "options": [
+        {
+          "en": "Et kort a, som en fatḥah"
+        },
+        {
+          "en": "En lang aa, som om en alif var skrevet"
+        },
+        {
+          "en": "Bogstavet er stumt"
+        },
+        {
+          "en": "Stop her"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Dolk-alif står for en lang aa uden en skrevet alif. Fatḥah er den korte skrå streg.",
+      "source": "lesson:dagger-alif",
+      "plain": true
+    },
+    {
+      "id": "ch08-q002",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "هَٰذَا"
+      },
+      "options": [
+        {
+          "en": "haa dhaa"
+        },
+        {
+          "en": "ha dha"
+        },
+        {
+          "en": "ha dhaa"
+        },
+        {
+          "en": "haa dha"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Dolk-alif på haa giver en lang aa; den sidste alif efter dhaal er også lang: haa dhaa.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q003",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "ذَٰلِكَ"
+      },
+      "options": [
+        {
+          "en": "dhaal ka"
+        },
+        {
+          "en": "dha li ka"
+        },
+        {
+          "en": "dha lii ka"
+        },
+        {
+          "en": "dhaa li ka"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Dolk-alif efter dhaal gør den lang: dhaa. Laam har en kasrah, som er kort: li.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q004",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "ٱلرَّحْمَٰنِ"
+      },
+      "options": [
+        {
+          "en": "ʔar raḥ ma ni"
+        },
+        {
+          "en": "ʔar ra ḥaa ni"
+        },
+        {
+          "en": "ʔar raḥ maa ni"
+        },
+        {
+          "en": "ʔar raḥ mii ni"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Dolk-alif over miim giver en lang aa: maa. Alif waṣl læses her, fordi ordet begynder frasen: ʔar.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q005",
+      "prompt": {
+        "en": "I hvilket ord bærer waaw kun en lang aa og læses ikke som w?"
+      },
+      "options": [
+        {
+          "en": "ʔal ʿaa la mii na",
+          "ar": "ٱلْعَٰلَمِينَ"
+        },
+        {
+          "en": "ʔaṣ ṣa laa ta",
+          "ar": "ٱلصَّلَوٰةَ"
+        },
+        {
+          "en": "in na huu",
+          "ar": "إِنَّهُۥ"
+        },
+        {
+          "en": "jaa ʔa",
+          "ar": "جَآءَ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "I الصَّلَوٰةَ sidder dolk-alif på en waaw, som ikke lyder som w; den læses laa.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q006",
+      "prompt": {
+        "en": "Hvilket ord har INGEN dolk-alif?"
+      },
+      "options": [
+        {
+          "ar": "ٱلسَّمَآءِ"
+        },
+        {
+          "ar": "ذَٰلِكَ"
+        },
+        {
+          "ar": "هَٰذَا"
+        },
+        {
+          "ar": "ٱلرَّحْمَٰنِ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱلسَّمَآءِ har en maddah (bølgelinjen), ikke en dolk-alif. De tre andre har hver en lille lodret alif.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q007",
+      "prompt": {
+        "en": "Hvordan læses dette ord, når du læser videre til næste ord?",
+        "ar": "لَهُۥ"
+      },
+      "options": [
+        {
+          "en": "la hii"
+        },
+        {
+          "en": "la hu"
+        },
+        {
+          "en": "lah"
+        },
+        {
+          "en": "la huu"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Den lille waaw efter هُ betyder, at endelsen trækkes ud til en lang uu.",
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-q008",
+      "prompt": {
+        "en": "Hvordan læses dette ord, når du læser videre til næste ord?",
+        "ar": "بِهِۦ"
+      },
+      "options": [
+        {
+          "en": "bi hi"
+        },
+        {
+          "en": "bi huu"
+        },
+        {
+          "en": "bi hii"
+        },
+        {
+          "en": "bih"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den lille yaaʔ efter هِ betyder, at endelsen trækkes ud til en lang ii.",
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-q009",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "فِيهِ"
+      },
+      "options": [
+        {
+          "en": "fii hii"
+        },
+        {
+          "en": "fii hi"
+        },
+        {
+          "en": "fii hu"
+        },
+        {
+          "en": "fiy hi"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Der er ingen lille yaaʔ trykt efter هِ her, så endelsen forbliver kort: fii hi.",
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-q010",
+      "prompt": {
+        "en": "Hvad beder maddah dig om at gøre?",
+        "ar": "ـٓ"
+      },
+      "options": [
+        {
+          "en": "Holde den lange vokal længere"
+        },
+        {
+          "en": "Gøre bogstavet stumt"
+        },
+        {
+          "en": "Stoppe her"
+        },
+        {
+          "en": "Gøre vokalen kortere"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Maddah (lille bølgelinje) fortæller dig, at den lange vokal skal holdes længere end de sædvanlige to slag.",
+      "source": "lesson:maddah",
+      "plain": true
+    },
+    {
+      "id": "ch08-q011",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "ٱلسَّمَآءِ"
+      },
+      "options": [
+        {
+          "en": "ʔas sa ma ʔi"
+        },
+        {
+          "en": "ʔas sa maaʔ"
+        },
+        {
+          "en": "ʔas sa maa ʔa"
+        },
+        {
+          "en": "ʔas sa maa ʔi"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif med maddah er en lang aa, der holdes længere, efterfulgt af ʔi (hamzah med kasrah).",
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-q012",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "جَآءَ"
+      },
+      "options": [
+        {
+          "en": "jaa ʔi"
+        },
+        {
+          "en": "ja ʔa"
+        },
+        {
+          "en": "jaa ʔa"
+        },
+        {
+          "en": "jaa wa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Maddah forlænger aa; hamzah har derefter en fatḥah: ʔa.",
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-q013",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "options": [
+        {
+          "en": "ʔaḍ ḍa lii na"
+        },
+        {
+          "en": "ʔaḍ ḍaal lii na"
+        },
+        {
+          "en": "ʔaḍ ḍaa lii na"
+        },
+        {
+          "en": "ʔaḍ ḍaal li na"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hold aa (maddah), så er laam fordoblet (shaddah), og den næste vokal er den lange ii: ʔaḍ ḍaal lii na.",
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-q014",
+      "prompt": {
+        "en": "Når du BEGYNDER at tale med dette ord, hvordan læser du så den første del?",
+        "ar": "ٱلْحَمْدُ"
+      },
+      "options": [
+        {
+          "en": "ʔal"
+        },
+        {
+          "en": "ʔil"
+        },
+        {
+          "en": "laa"
+        },
+        {
+          "en": "ʔaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved starten læses alif waṣl med et kort a, så ٱلْ er ʔal.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q015",
+      "prompt": {
+        "en": "Hvordan læses denne frase?",
+        "ar": "بِسْمِ ٱللَّهِ"
+      },
+      "options": [
+        {
+          "en": "bis mi ʔal laa hi"
+        },
+        {
+          "en": "bis mi ʔil laa hi"
+        },
+        {
+          "en": "bis mil la hi"
+        },
+        {
+          "en": "bis mil laa hi"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif waṣl i ٱللَّهِ er stum efter bismi, så miim forbindes med laam: bis mil laa hi.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q016",
+      "prompt": {
+        "en": "Hvad gør alif waṣl, når du læser videre fra ordet før?",
+        "ar": "ٱ"
+      },
+      "options": [
+        {
+          "en": "Den læses som ʔa"
+        },
+        {
+          "en": "Den læses som en lang aa"
+        },
+        {
+          "en": "Den er stum"
+        },
+        {
+          "en": "Den bliver til waaw"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Når du læser videre, høres alif waṣl ikke; enden af det forrige ord løber over i næste bogstav.",
+      "source": "lesson:alif-wasl",
+      "plain": true
+    },
+    {
+      "id": "ch08-q017",
+      "prompt": {
+        "en": "Hvor mange stumme alif waṣl er der, når du læser hele frasen i ét åndedræt?",
+        "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      },
+      "options": [
+        {
+          "en": "Én"
+        },
+        {
+          "en": "Tre"
+        },
+        {
+          "en": "To"
+        },
+        {
+          "en": "Fire"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱللَّهِ, ٱلرَّحْمَٰنِ og ٱلرَّحِيمِ begynder hver med en alif waṣl, og hver følger efter et andet ord, så alle tre er stumme.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q018",
+      "prompt": {
+        "en": "Hvad betyder det runde nul?",
+        "ar": "ـ۟"
+      },
+      "options": [
+        {
+          "en": "Bogstavet er skrevet, men læses aldrig"
+        },
+        {
+          "en": "Bogstavet læses kun, når du stopper"
+        },
+        {
+          "en": "Holde vokalen længere"
+        },
+        {
+          "en": "Stoppe her"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det runde nul markerer et bogstav, der aldrig udtales, uanset om du læser videre eller stopper.",
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-q019",
+      "prompt": {
+        "en": "Hvad betyder det aflange nul?",
+        "ar": "ـ۠"
+      },
+      "options": [
+        {
+          "en": "Læses aldrig"
+        },
+        {
+          "en": "En lang uu"
+        },
+        {
+          "en": "Læses kun, når du læser videre"
+        },
+        {
+          "en": "Springes over ved videre læsning, læses ved stop"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Det aflange nul er \"kun ved stop\"-nullet: bogstavet springes over, når du læser videre, og læses, når du stopper.",
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-q020",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "ءَامَنُوا۟"
+      },
+      "options": [
+        {
+          "en": "ʔaa ma nuu waa"
+        },
+        {
+          "en": "ʔa ma nuu"
+        },
+        {
+          "en": "ʔaa ma nuu"
+        },
+        {
+          "en": "ʔaa ma nu waa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den sidste alif har et rundt nul, så den læses aldrig: ʔaa ma nuu.",
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-q021",
+      "prompt": {
+        "en": "Du stopper på dette ord. Hvordan læses det?",
+        "ar": "أَنَا۠"
+      },
+      "options": [
+        {
+          "en": "ʔa na"
+        },
+        {
+          "en": "ʔa naa"
+        },
+        {
+          "en": "ʔan na"
+        },
+        {
+          "en": "ʔa nuu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det aflange nul læses, når du stopper, så den sidste alif høres: ʔa naa.",
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-q022",
+      "prompt": {
+        "en": "Du læser dette ord videre til det næste. Hvordan læses det?",
+        "ar": "أَنَا۠"
+      },
+      "options": [
+        {
+          "en": "ʔa na"
+        },
+        {
+          "en": "ʔa naa"
+        },
+        {
+          "en": "ʔan naa"
+        },
+        {
+          "en": "ʔa nii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Når du læser videre, springes alif med et aflangt nul over: ʔa na.",
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-q023",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مِنۢ بَعْدِ"
+      },
+      "options": [
+        {
+          "en": "min baʿ di"
+        },
+        {
+          "en": "mim ba di"
+        },
+        {
+          "en": "mi baʿ di"
+        },
+        {
+          "en": "mim baʿ di"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Den lille meem fortæller dig, at nuun-lyden før baaʔ læses som m: mim baʿ di.",
+      "source": "lesson:small-meem"
+    },
+    {
+      "id": "ch08-q024",
+      "prompt": {
+        "en": "Hvad fortæller en lille meem over et bogstav dig?",
+        "ar": "ـۢ"
+      },
+      "options": [
+        {
+          "en": "Bogstavet er stumt"
+        },
+        {
+          "en": "Hold vokalen længere"
+        },
+        {
+          "en": "Nuun-lyden før baaʔ læses som m"
+        },
+        {
+          "en": "Du skal stoppe"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den viser, at en nuun-lyd (nuun uden vokal, eller tanween) læses som m før baaʔ.",
+      "source": "lesson:small-meem",
+      "plain": true
+    },
+    {
+      "id": "ch08-q025",
+      "prompt": {
+        "en": "Hvad fortæller dette tegn dig?",
+        "ar": "ـۘ"
+      },
+      "options": [
+        {
+          "en": "Må ikke stoppe"
+        },
+        {
+          "en": "Skal stoppe"
+        },
+        {
+          "en": "Stop eller læs videre, begge dele er fint"
+        },
+        {
+          "en": "At læse videre foretrækkes"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Den lille miim (م i nogle udgaver) markerer et sted, hvor du skal stoppe.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q026",
+      "prompt": {
+        "en": "Hvilket tegn fortæller dig, at du IKKE må stoppe?"
+      },
+      "options": [
+        {
+          "ar": "ـۙ"
+        },
+        {
+          "ar": "ـۚ"
+        },
+        {
+          "ar": "ـۗ"
+        },
+        {
+          "ar": "ـۘ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den lille laam med alif (لا) betyder, at du ikke må stoppe. Miim betyder, at du skal stoppe; jiim og qaaf-ligaturen tillader begge, at man stopper.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q027",
+      "prompt": {
+        "en": "Hvad fortæller dette tegn dig?",
+        "ar": "ـۖ"
+      },
+      "options": [
+        {
+          "en": "At stoppe foretrækkes"
+        },
+        {
+          "en": "Skal stoppe"
+        },
+        {
+          "en": "Må ikke stoppe"
+        },
+        {
+          "en": "At læse videre foretrækkes"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ligaturen, der begynder som ṣaad, betyder, at det foretrækkes at læse videre, men det er tilladt at stoppe.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q028",
+      "prompt": {
+        "en": "Hvilket tegn betyder, at det foretrækkes at stoppe?"
+      },
+      "options": [
+        {
+          "ar": "ـۖ"
+        },
+        {
+          "ar": "ـۙ"
+        },
+        {
+          "ar": "ـۗ"
+        },
+        {
+          "ar": "ـۘ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ligaturen, der begynder som qaaf, betyder, at det foretrækkes at stoppe. Forveksl den ikke med den ṣaad-lignende, som foretrækker at læse videre.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q029",
+      "prompt": {
+        "en": "Hvilket tegn betyder, at du må stoppe eller læse videre, begge dele er fint?"
+      },
+      "options": [
+        {
+          "ar": "ـۙ"
+        },
+        {
+          "ar": "ـۚ"
+        },
+        {
+          "ar": "ـۘ"
+        },
+        {
+          "ar": "ـۗ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Den lille jiim (ج i nogle udgaver) markerer et sted, hvor både at stoppe og at læse videre er fint.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q030",
+      "prompt": {
+        "en": "Hvad er dette tegn?",
+        "ar": "۝٣"
+      },
+      "options": [
+        {
+          "en": "Slutningen af et vers med dets nummer"
+        },
+        {
+          "en": "Et tegn, hvor det foretrækkes at stoppe"
+        },
+        {
+          "en": "En maddah"
+        },
+        {
+          "en": "En lille meem"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det runde ornament er vers-slutningstegnet; tallet inde i det er versnummeret (her 3).",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q031",
+      "prompt": {
+        "en": "Hvordan læses denne frase?",
+        "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      },
+      "options": [
+        {
+          "en": "bis mil laa hir raḥ maa ni ʔar ra ḥii mi"
+        },
+        {
+          "en": "bis mi ʔal laa hi ʔar raḥ maa ni ʔar ra ḥii mi"
+        },
+        {
+          "en": "bis mil la hir raḥ ma nir ra ḥi mi"
+        },
+        {
+          "en": "bis mil laa hir raḥ maa nir ra ḥii mi"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alle tre alif waṣl er stumme, og dolk-alif giver maa: bis mil laa hir raḥ maa nir ra ḥii mi.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-q032",
+      "prompt": {
+        "en": "Hvordan læses denne frase?",
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+      },
+      "options": [
+        {
+          "en": "ʔal ḥam du lil la hi rab bil ʿaa la mii na"
+        },
+        {
+          "en": "ʔal ḥam du lil laa hi rab bi ʔal ʿa la mii na"
+        },
+        {
+          "en": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na"
+        },
+        {
+          "en": "ʔal ḥam du lil laa hi rab bil ʿa la mii na"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den anden alif waṣl er stum (bil), og dolk-alif giver ʿaa.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-q033",
+      "prompt": {
+        "en": "I mange koranudgaver ser sukuun sådan ud. Hvad betyder det?",
+        "ar": "ـۡ"
+      },
+      "options": [
+        {
+          "en": "En lang aa"
+        },
+        {
+          "en": "Ingen vokal på dette bogstav"
+        },
+        {
+          "en": "Hold vokalen længere"
+        },
+        {
+          "en": "Skal stoppe"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kun tegningen ændrer sig: tegnet med åbent hoved betyder stadig ingen vokal.",
+      "source": "lesson:same-letters-extra-marks",
+      "plain": true
+    },
+    {
+      "id": "ch08-q034",
+      "prompt": {
+        "en": "Hvordan læses dette ord, når du begynder at tale med det?",
+        "ar": "ٱلشَّمْسُ"
+      },
+      "options": [
+        {
+          "en": "ʔash sham su"
+        },
+        {
+          "en": "ʔal sham su"
+        },
+        {
+          "en": "ʔash shaam su"
+        },
+        {
+          "en": "ʔas sham su"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Shin er et solbogstav: laam høres ikke, og shin er fordoblet (shaddah). Alif waṣl læses, fordi du begynder med den.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q035",
+      "prompt": {
+        "en": "Hvordan læses dette navn?",
+        "ar": "دَاوُۥدُ"
+      },
+      "options": [
+        {
+          "en": "daa wu du"
+        },
+        {
+          "en": "daa wuu du"
+        },
+        {
+          "en": "daa wuw du"
+        },
+        {
+          "en": "daa wud"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En lille waaw inde i et ord er altid en lang uu, også når du stopper: daa wuu du.",
+      "source": "lesson:small-waaw-yaa"
+    }
+  ]
+}

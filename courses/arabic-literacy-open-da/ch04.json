@@ -1,0 +1,2603 @@
+{
+  "chapter": 4,
+  "title": "Særlige bogstaver og hamzah",
+  "sheet": {
+    "title": "Særlige bogstaver, gjort enkelt.",
+    "subtitle": "Hamzah og dens sæder, alif maddah, taa marbuuṭah, alif maqṣuurah og tanween fatḥah",
+    "coreIdea": "Fem former kræver et ekstra blik. Sig **stoppet** for ء, lad den **stærkeste vokal** vælge sædet, og **tæl prikkerne** for at kende forskel på ت ة ه og ى ي.",
+    "coreIdeaNote": "Et sæde læses aldrig: kun hamzah og dens vokal høres.",
+    "sections": [
+      {
+        "heading": "Hamzah og dens sæder",
+        "note": "ʔ = et hurtigt stop i struben",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Form",
+              "Sæde",
+              "Eksempel",
+              "Læses"
+            ],
+            "rows": [
+              [
+                "ء",
+                "på linjen",
+                "مَاءٌ",
+                "maa ʔun"
+              ],
+              [
+                "أ",
+                "alif, tegn over",
+                "أَخٌ",
+                "ʔa khun"
+              ],
+              [
+                "إ",
+                "alif, tegn under",
+                "إِنْسَانٌ",
+                "ʔin saa nun"
+              ],
+              [
+                "ؤ",
+                "waaw",
+                "سُؤَالٌ",
+                "su ʔaa lun"
+              ],
+              [
+                "ئ",
+                "yaaʔ, uden prikker",
+                "بِئْرٌ",
+                "biʔ run"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      },
+      {
+        "heading": "Vælg sædet",
+        "note": "læsehjælp: kasrah > ḍammah > fatḥah",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Sammenlign",
+                "text": "Vokalen på hamzah og vokalen før den. En sukuun tæller ikke."
+              },
+              {
+                "title": "Rangér",
+                "text": "Kasrah er stærkest, så ḍammah, så fatḥah."
+              },
+              {
+                "title": "Sæde",
+                "text": "Kasrah -> ئ. Ḍammah -> ؤ. Fatḥah -> أ."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Alif maddah og tanween-alif",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALIF MADDAH",
+                "kicker": "آ = ʔ + aa",
+                "ar": "آخِرٌ",
+                "translit": "ʔaa khi run"
+              },
+              {
+                "title": "TANWEEN FATḤAH",
+                "kicker": "ـًا = an, alif er stum",
+                "ar": "بَيْتًا",
+                "translit": "bay tan"
+              },
+              {
+                "title": "EFTER ة",
+                "kicker": "ـةً = tan, ingen alif",
+                "ar": "شَجَرَةً",
+                "translit": "sha ja ra tan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tæl prikkerne",
+        "note": "først prikkerne, så lyden",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Bogstav",
+              "Prikker",
+              "Lyd",
+              "Eksempel"
+            ],
+            "rows": [
+              [
+                "ت",
+                "to over",
+                "t",
+                "تَمْرٌ tam run"
+              ],
+              [
+                "ة",
+                "to over, kun i ordets slutning",
+                "t + endelse",
+                "تَمْرَةٌ tam ra tun"
+              ],
+              [
+                "ه",
+                "ingen",
+                "h",
+                "نَهْرٌ nah run"
+              ],
+              [
+                "ي",
+                "to under",
+                "ii",
+                "فِي fii"
+              ],
+              [
+                "ى",
+                "ingen, kun i ordets slutning",
+                "aa",
+                "عَلَى ʿa laa"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Øvelser.",
+    "exerciseIntro": "Syv korte øvelser. Brug ordene fra lektionen eller en hvilken som helst arabisk tekst med alle vokaltegn.",
+    "exerciseTips": [
+      {
+        "title": "Sig stoppet",
+        "text": "Begynd hver hamzah med et lille stop i struben."
+      },
+      {
+        "title": "Tæl, og læs så",
+        "text": "Tjek prikkerne først, navngiv så bogstavet, og sig derefter lyden."
+      },
+      {
+        "title": "Brug Lyt",
+        "text": "Sammenlign din oplæsning med lyden, før du går videre."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Find hamzah-sædet",
+        "method": "Find hver hamzah. Afgør: på linjen, alif-, waaw- eller yaaʔ-sæde? Læs så ordet med et lille stop ved ʔ.",
+        "example": {
+          "ar": "سُؤَالٌ",
+          "translit": "su ʔaa lun",
+          "note": "ؤ er et waaw-sæde: su, stop, aa, lun"
+        },
+        "contrast": {
+          "ar": "مَاءٌ",
+          "translit": "maa ʔun",
+          "note": "på linjen, intet sæde"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Forudsig sædet",
+        "method": "Skriv vokalen på hamzah og vokalen på bogstavet før. Den stærkeste vinder: kasrah, så ḍammah, så fatḥah. En sukuun tæller ikke.",
+        "example": {
+          "ar": "رَئِيسٌ",
+          "translit": "ra ʔii sun",
+          "note": "kasrah slår fatḥah: yaaʔ-sæde ئ"
+        },
+        "contrast": {
+          "ar": "فُؤَادٌ",
+          "translit": "fu ʔaa dun",
+          "note": "ḍammah slår fatḥah: waaw-sæde ؤ"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Læs alif maddah",
+        "method": "Find bølgestregen på en alif. Sig stoppet, og hold så aa i to slag.",
+        "example": {
+          "ar": "آلَةٌ",
+          "translit": "ʔaa la tun",
+          "note": "ʔ + aa: to slag"
+        },
+        "contrast": {
+          "ar": "أَخٌ",
+          "translit": "ʔa khun",
+          "note": "almindelig أَ: ét slag efter stoppet"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Tæl prikkerne",
+        "method": "To prikker over eller ingen? En rund krop formet som haaʔ i ordets slutning? Så er det ة. Ellers er det ت (to prikker) eller ه (ingen).",
+        "example": {
+          "ar": "تَمْرَةٌ",
+          "translit": "tam ra tun",
+          "note": "ة til sidst: t + endelsen"
+        },
+        "contrast": {
+          "ar": "تَمْرٌ",
+          "translit": "tam run",
+          "note": "almindelig ت: ikke marbuuṭah"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Sidste ى eller ي?",
+        "method": "Se under det sidste bogstav. To prikker under betyder ii. Ingen prikker og en fatḥah før betyder aa.",
+        "example": {
+          "ar": "عَلَى",
+          "translit": "ʿa laa",
+          "note": "ingen prikker: aa"
+        },
+        "contrast": {
+          "ar": "فِي",
+          "translit": "fii",
+          "note": "to prikker under: ii"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Læs tanween fatḥah",
+        "method": "Læs bogstavet plus ً som -an. Alif efter det er stum. Efter ة, eller en hamzah på linjen efter et langt aa, er der ingen alif.",
+        "example": {
+          "ar": "بَيْتًا",
+          "translit": "bay tan",
+          "note": "bay + tan, alif er stum"
+        },
+        "contrast": {
+          "ar": "شَجَرَةً",
+          "translit": "sha ja ra tan",
+          "note": "ة tager ً uden alif"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Læs hele ord",
+        "method": "Navngiv først hver særlig form i ordet. Læs så stavelse for stavelse, og sig hvert ʔ og hvert t.",
+        "example": {
+          "ar": "فَاكِهَةٌ",
+          "translit": "faa ki ha tun",
+          "note": "ه inde i ordet, ة til sidst"
+        },
+        "contrast": {
+          "ar": "مِرْآةٌ",
+          "translit": "mir ʔaa tun",
+          "note": "آ = ʔaa, ة = tun"
+        }
+      }
+    ],
+    "exerciseFooter": "Genkendelse kommer af gentagelse: først former og prikker, så lyde."
+  },
+  "lesson": {
+    "intro": "Efter dette kapitel kan du genkende de fem særlige former, som får begyndere til at tøve: hamzah med sine sæder, alif maddah, taa marbuuṭah, alif maqṣuurah og den alif, der bærer tanween fatḥah. Du kommer til at læse hver af dem rigtigt og kende forskel på bogstaver, der ligner hinanden, ved at tælle prikker.",
+    "sections": [
+      {
+        "id": "hamzah-sound",
+        "heading": "Hamzah: stoppet i struben",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Hamzah** (ء) er en fuld konsonant, og det er den ene lyd i dette kursus, som du ikke er vant til at høre som en lyd for sig. Det er et lille stop i struben: stemmebåndene lukker et øjeblik og slipper så igen. Du laver den allerede. Sig langsomt engelsk 'uh-oh', og læg mærke til det lille brud mellem de to halvdele; det brud er en hamzah. Nogle engelske accenter bruger den midt i 'button', og de fleste bruger den uden at bemærke det i begyndelsen af et eftertrykkeligt 'Out!' eller 'Apple!'."
+          },
+          {
+            "type": "text",
+            "text": "I kursets læsehjælp skrives hamzah **ʔ**. Hold den let og hurtig, som et lille hik snarere end en hoste. Den er ikke det dybe klem fra ʿayn (ع) og ikke det luftige h fra haaʔ (ه). Én vane sparer dig for mange fejl: et arabisk ord i dette kapitel, der lyder, som om det begynder med en vokal, begynder i virkeligheden med en hamzah, så أَخٌ er ʔa khun (bror), aldrig bare 'a khun'."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "BEGYNDELSEN AF ET ORD",
+                "ar": "أَخٌ",
+                "translit": "ʔa khun",
+                "caption": "bror",
+                "kicker": "ʔ + a"
+              },
+              {
+                "title": "MIDTEN AF ET ORD",
+                "ar": "سُؤَالٌ",
+                "translit": "su ʔaa lun",
+                "caption": "spørgsmål",
+                "kicker": "su + ʔ + aa"
+              },
+              {
+                "title": "SLUTNINGEN AF ET ORD",
+                "ar": "مَاءٌ",
+                "translit": "maa ʔun",
+                "caption": "vand",
+                "kicker": "aa + ʔ"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Fordi hamzah er en konsonant, bærer den sin egen vokal eller sukuun ligesom ethvert andet bogstav. I أَخٌ har den en fatḥah (ʔa), i سُؤَالٌ har den også en fatḥah (ʔaa, forlænget af den alif, der kommer efter), og i مَاءٌ bærer den tanween ḍammah, så ordet ender på ʔun."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At glide henover hamzah. سُؤَالٌ er su-ʔaa-lun med et lille stop efter su, ikke 'swaa-lun' og ikke 'su-aa-lun' løbet sammen. Tryk på Lyt, og kopiér stoppet."
+          }
+        ]
+      },
+      {
+        "id": "hamzah-seats",
+        "heading": "Hamzah på linjen og på sæder",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Hamzah tegnes som et lille **ء**. I midten eller i begyndelsen af et ord sidder den ofte på et **sæde**: et bærebogstav, der giver den noget at stå på. Sædet er en alif, en waaw eller en yaaʔ uden prikker. Når der ikke er noget sæde, står hamzah alene **på linjen** ligesom ethvert andet lille bogstav."
+          },
+          {
+            "type": "text",
+            "text": "Sædet er kun et sted at sidde. Det **læses ikke** som sin egen lyd: du hører hamzah og dens vokal, intet andet. Her er alle fem former."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Form",
+              "Hvad det er",
+              "Eksempel",
+              "Læses",
+              "Betydning"
+            ],
+            "rows": [
+              [
+                "ء",
+                "hamzah på linjen, uden sæde",
+                "مَاءٌ",
+                "maa ʔun",
+                "vand"
+              ],
+              [
+                "أ",
+                "hamzah på alif, tegn over",
+                "أَخٌ",
+                "ʔa khun",
+                "bror"
+              ],
+              [
+                "إ",
+                "hamzah på alif, tegn under",
+                "إِنْسَانٌ",
+                "ʔin saa nun",
+                "menneske"
+              ],
+              [
+                "ؤ",
+                "hamzah på et waaw-sæde",
+                "سُؤَالٌ",
+                "su ʔaa lun",
+                "spørgsmål"
+              ],
+              [
+                "ئ",
+                "hamzah på et yaaʔ-sæde (uden prikker)",
+                "بِئْرٌ",
+                "biʔ run",
+                "brønd"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I begyndelsen af et ord er sædet altid en alif. Hamzah-tegnet sidder over alif, når hamzah har fatḥah eller ḍammah (أَ og أُ), og under den, sammen med kasrah, når hamzah har kasrah (إِ)."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH",
+                "ar": "أَسَدٌ",
+                "translit": "ʔa sa dun",
+                "caption": "løve",
+                "kicker": "أَ = ʔa"
+              },
+              {
+                "title": "ḌAMMAH",
+                "ar": "أُذُنٌ",
+                "translit": "ʔu dhu nun",
+                "caption": "øre",
+                "kicker": "أُ = ʔu"
+              },
+              {
+                "title": "KASRAH",
+                "ar": "إِبْرِيقٌ",
+                "translit": "ʔib rii qun",
+                "caption": "kande",
+                "kicker": "إِ = ʔi"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse sædet som en vokal. I سُؤَالٌ er ؤ ikke et langt uu, og i بِئْرٌ er ئ ikke et langt ii. Sædet er stumt; kun ʔ og dens egen vokal høres."
+          }
+        ]
+      },
+      {
+        "id": "choose-seat",
+        "heading": "En genvej til at genkende sædet",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Inde i et ord er sædet ikke tilfældigt. Du behøver ikke de fulde stavningsregler for at læse, men en enkel **læsehjælp** hjælper dit øje med at genkende mønstret og se, hvorfor en hamzah sidder, hvor den gør. Den bruger de to vokaler omkring hamzah."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se på to vokaler",
+                "text": "Vokalen på hamzah og vokalen på bogstavet lige før. En sukuun tæller som ingenting."
+              },
+              {
+                "title": "Find den stærkeste",
+                "text": "Kasrah (i) er stærkest, så ḍammah (u), så fatḥah (a)."
+              },
+              {
+                "title": "Vælg sædet",
+                "text": "Kasrah -> yaaʔ-sæde ئ. Ḍammah -> waaw-sæde ؤ. Fatḥah -> alif-sæde أ."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Ord",
+              "På hamzah",
+              "På bogstavet før",
+              "Stærkest",
+              "Sæde",
+              "Læses"
+            ],
+            "rows": [
+              [
+                "رَأْسٌ",
+                "sukuun",
+                "fatḥah",
+                "fatḥah",
+                "alif أ",
+                "raʔ sun"
+              ],
+              [
+                "بِئْرٌ",
+                "sukuun",
+                "kasrah",
+                "kasrah",
+                "yaaʔ ئ",
+                "biʔ run"
+              ],
+              [
+                "فُؤَادٌ",
+                "fatḥah",
+                "ḍammah",
+                "ḍammah",
+                "waaw ؤ",
+                "fu ʔaa dun"
+              ],
+              [
+                "رَئِيسٌ",
+                "kasrah",
+                "fatḥah",
+                "kasrah",
+                "yaaʔ ئ",
+                "ra ʔii sun"
+              ],
+              [
+                "مِئَةٌ",
+                "fatḥah",
+                "kasrah",
+                "kasrah",
+                "yaaʔ ئ",
+                "mi ʔa tun"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "Læg mærke til, at en sukuun ignoreres: i رَأْسٌ har hamzah en sukuun, så fatḥah på bogstavet før afgør det, og sædet er en alif. I رَئِيسٌ og مِئَةٌ vinder kasrah over en fatḥah, uanset hvor den står, så begge bruger yaaʔ-sædet."
+          },
+          {
+            "type": "text",
+            "text": "Der er ét mønster mere at genkende. Helt til sidst i et ord, efter en lang vokal eller efter et bogstav med sukuun, står hamzah som regel **på linjen** uden sæde."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "EFTER LANGT AA",
+                "ar": "مَاءٌ",
+                "translit": "maa ʔun",
+                "caption": "vand",
+                "kicker": "aa + ʔ"
+              },
+              {
+                "title": "EFTER LANGT UU",
+                "ar": "هُدُوءٌ",
+                "translit": "hu duu ʔun",
+                "caption": "ro, stilhed",
+                "kicker": "uu + ʔ"
+              },
+              {
+                "title": "EFTER EN SUKUUN",
+                "ar": "جُزْءٌ",
+                "translit": "juz ʔun",
+                "caption": "del",
+                "kicker": "z + ʔ"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "En læsehjælp, ikke hele loven:",
+            "text": "Skriftlig arabisk har mere detaljerede hamzah-regler og nogle få undtagelser. For eksempel står en hamzah med fatḥah lige efter et langt aa på linjen (قِرَاءَةٌ, qi raa ʔa tun), selvom en hamzah med kasrah samme sted sidder på en yaaʔ (مَائِدَةٌ, maa ʔi da tun). En anden undtagelse: شَيْءٌ (shay ʔun, ting) har sin hamzah på linjen, men med tanween fatḥah skrives det شَيْئًا (shay ʔan) med et yaaʔ-sæde. For at kunne læse behøver du kun at genkende formen og sige ʔ."
+          }
+        ]
+      },
+      {
+        "id": "alif-maddah",
+        "heading": "Alif maddah آ",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Se på det første bogstav i آخِرٌ. Det er en alif med en lille bølgestreg øverst, **maddah** (et ord, der betyder 'strækning'). Formen **آ** er en kort måde at skrive **hamzah med fatḥah efterfulgt af et langt aa** på: ʔ + aa. To lyde sidder i én form. Lav det hurtige stop, og hold så aa i to slag."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "I BEGYNDELSEN",
+                "ar": "آخِرٌ",
+                "translit": "ʔaa khi run",
+                "caption": "sidste",
+                "kicker": "آ = ʔaa"
+              },
+              {
+                "title": "I BEGYNDELSEN",
+                "ar": "آلَةٌ",
+                "translit": "ʔaa la tun",
+                "caption": "redskab, maskine",
+                "kicker": "آ = ʔaa"
+              },
+              {
+                "title": "I MIDTEN",
+                "ar": "مِرْآةٌ",
+                "translit": "mir ʔaa tun",
+                "caption": "spejl",
+                "kicker": "آ = ʔaa",
+                "note": "Bogstavet før, ر, har en sukuun."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En almindelig alif (ا) har intet tegn på sig. Alif maddah har altid bølgestregen, og den behøver ingen fatḥah over sig, fordi maddah allerede giver en. Forveksl den ikke med shaddah: shaddah ligner et lille w og sidder over en konsonant for at fordoble den, mens maddah er en bølgestreg og kun sidder på en alif."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse آ som et almindeligt aa. آخِرٌ er ʔaa khi run, ikke 'aa khi run'. Begynd med stoppet, og stræk så."
+          }
+        ]
+      },
+      {
+        "id": "taa-marbuutah",
+        "heading": "Taa marbuuṭah ة og bogstaverne, der ligner den",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Bogstavet **ة** hedder **taa marbuuṭah**, 'den bundne taa'. Det ligner haaʔ (ه) med to prikker over, og det står kun helt til sidst i et ord. Det forbindes med bogstavet før, når det bogstav kan forbindes med det næste (شَجَرَةٌ), og står for sig selv efter et bogstav, der ikke forbindes med det næste, som alif (مِشْكَاةٌ). Du møder det i mange hverdagsord."
+          },
+          {
+            "type": "text",
+            "text": "Når endelsen udtales (ة bærer en vokal eller en tanween), lyder den som **t**. Derfor er شَجَرَةٌ sha ja ra **t**un. Når du stopper med at tale på sådan et ord, ændrer endelsen sig; det handler kapitel 5 om. Læs indtil videre ة som t, og sig hele endelsen."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TRÆ",
+                "ar": "شَجَرَةٌ",
+                "translit": "sha ja ra tun",
+                "caption": "træ",
+                "kicker": "ـَةٌ = ra tun"
+              },
+              {
+                "title": "SKOLE",
+                "ar": "مَدْرَسَةٌ",
+                "translit": "mad ra sa tun",
+                "caption": "skole",
+                "kicker": "ـَةٌ = sa tun"
+              },
+              {
+                "title": "FRUGT",
+                "ar": "فَاكِهَةٌ",
+                "translit": "faa ki ha tun",
+                "caption": "frugt",
+                "kicker": "ه inde i ordet, ة til sidst",
+                "note": "To bogstaver, der ligner hinanden, i ét ord: ha og så tun."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tre bogstaver ligner hinanden. Tæl prikkerne, og se på, hvor bogstavet står:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Bogstav",
+              "Prikker",
+              "Hvor det står",
+              "Lyd",
+              "Eksempel",
+              "Læses"
+            ],
+            "rows": [
+              [
+                "ت",
+                "to over",
+                "overalt i et ord",
+                "t",
+                "تَمْرٌ",
+                "tam run"
+              ],
+              [
+                "ة",
+                "to over, på en krop formet som haaʔ",
+                "kun i ordets slutning",
+                "t (med endelsen)",
+                "تَمْرَةٌ",
+                "tam ra tun"
+              ],
+              [
+                "ه",
+                "ingen",
+                "overalt i et ord",
+                "h",
+                "نَهْرٌ",
+                "nah run"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sammenlign بَقَرٌ (ba qa run, køer) med بَقَرَةٌ (ba qa ra tun, en ko). ة tilføjer lydene ra tun til sidst, og du kan se den, før du læser: en rund krop med to prikker, der lukker ordet."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse ة som h, som i 'mad ra sa hun', eller at springe den helt over. Når der følger en endelse, er ة et t. Og behandl ikke en almindelig ت i slutningen af et ord som en marbuuṭah: tjek formen."
+          }
+        ]
+      },
+      {
+        "id": "alif-maqsuurah",
+        "heading": "Alif maqṣuurah ى mod yaaʔ ي",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nogle ord ender på en form, der ligner en yaaʔ, men uden prikker: **ى**. Den hedder **alif maqṣuurah**, 'den forkortede alif', og den lyder som et langt **aa**, præcis som en alif. Den læses aldrig ii. Den står kun i slutningen af et ord, og bogstavet før har en fatḥah."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TIL",
+                "ar": "إِلَى",
+                "translit": "ʔi laa",
+                "caption": "til",
+                "kicker": "ـِلَى = laa"
+              },
+              {
+                "title": "PÅ",
+                "ar": "عَلَى",
+                "translit": "ʿa laa",
+                "caption": "på",
+                "kicker": "ـَلَى = laa"
+              },
+              {
+                "title": "NÅR",
+                "ar": "مَتَى",
+                "translit": "ma taa",
+                "caption": "når",
+                "kicker": "ـَتَى = taa"
+              },
+              {
+                "title": "ET NAVN",
+                "ar": "مُوسَى",
+                "translit": "muu saa",
+                "caption": "Musa (Moses), et navn",
+                "kicker": "ـُوسَى = saa"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Den rigtige yaaʔ (ي) har to prikker under sig. I slutningen af et ord lyder den normalt ii efter en kasrah. Brug prikkerne som din test, og brug vokalen før bogstavet som en ekstra kontrol:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Bogstav",
+              "Prikker",
+              "Lyd",
+              "Eksempel",
+              "Læses"
+            ],
+            "rows": [
+              [
+                "ى",
+                "ingen",
+                "aa (fatḥah før)",
+                "عَلَى",
+                "ʿa laa"
+              ],
+              [
+                "ي",
+                "to under",
+                "ii (kasrah før)",
+                "فِي",
+                "fii"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Godt at vide:",
+            "text": "Nogle trykte tekster, mange af dem egyptiske, udelader prikkerne på en sidste yaaʔ. Så fortæller vokalen før dig det: en kasrah før betyder ii. Hold også ى adskilt fra hamzah-sædet ئ: sædet bærer altid en lille hamzah, mens ى ikke bærer noget."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse ى uden prikker som ii eller som ya. Hvis der ingen prikker er, og bogstavet før har en fatḥah, så sig aa: عَلَى er ʿa laa, ikke 'ʿa lii'."
+          }
+        ]
+      },
+      {
+        "id": "tanween-fathah",
+        "heading": "Tanween fatḥah og dens alif",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Du kender allerede tanween: et fordoblet vokaltegn i slutningen af et ord, der lyder som et ekstra n. **Tanween fatḥah** (ً) lyder **an**. Den skrives som regel sammen med en ekstra **alif** efter bogstavet: بَيْتًا er bay tan (hus; 'bay' lyder som ej i 'hej'). Afhængigt af skrifttype og trykstil sidder tegnet enten på bogstavet før alif (بَيْتًا) eller på selve alif (بَيْتاً). Lyden er den samme."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "MED EN ALIF",
+                "ar": "بَيْتًا",
+                "translit": "bay tan",
+                "caption": "hus",
+                "kicker": "ـًا = an"
+              },
+              {
+                "title": "MED EN ALIF",
+                "ar": "بَابًا",
+                "translit": "baa ban",
+                "caption": "dør",
+                "kicker": "ـًا = an"
+              },
+              {
+                "title": "TAK",
+                "ar": "شُكْرًا",
+                "translit": "shuk ran",
+                "caption": "tak",
+                "kicker": "ـًا = an"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Denne alif er kun en stavehjælp. Når du læser videre uden at stoppe, er den **stum**: بَيْتًا ender på -tan, ikke -taa og ikke -taan. (Kapitel 5 viser, hvad der sker, når du stopper på den.) Der er to tilfælde uden ekstra alif. Efter en taa marbuuṭah sidder tanween fatḥah på ة alene. Og efter en hamzah, der står på linjen lige efter et langt aa, sidder den på hamzah alene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "EFTER ة",
+                "ar": "شَجَرَةً",
+                "translit": "sha ja ra tan",
+                "caption": "træ",
+                "kicker": "ـةً = tan",
+                "note": "Ingen ekstra alif."
+              },
+              {
+                "title": "EFTER HAMZAH PÅ LINJEN",
+                "ar": "مَاءً",
+                "translit": "maa ʔan",
+                "caption": "vand",
+                "kicker": "ءً = ʔan",
+                "note": "Ingen ekstra alif."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tanween fatḥah er almindelig i slutningen af hverdagshilsner: مَرْحَبًا (mar ḥa ban, hej), شُكْرًا (shuk ran, tak) og أَهْلًا (ʔah lan, velkommen)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At strække alif til et langt aa. Læs endelsen som et kort a plus n, aldrig som 'baa' eller 'taa'."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Saml det hele",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nu kender du de fem særlige former: **hamzah** med sine sæder, **alif maddah**, **taa marbuuṭah**, **alif maqṣuurah** og den **alif, der bærer tanween fatḥah**. At læse hurtigt handler om at genkende hver af dem med det samme. Brug denne rutine på hvert ord:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find",
+                "text": "Find enhver særlig form: en hamzah, en bølgestreg, en ة, en sidste ى eller ي, eller en tanween med alif."
+              },
+              {
+                "title": "Tæl",
+                "text": "Tæl prikkerne på bogstaver, der ligner hinanden: ت ة ه og ى ي."
+              },
+              {
+                "title": "Sig",
+                "text": "Sig stoppet for ʔ, t for ة, aa for ى og stilhed for alif efter tanween."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Ord eller udtryk",
+              "Særlige former",
+              "Læses",
+              "Betydning"
+            ],
+            "rows": [
+              [
+                "مَرْحَبًا",
+                "tanween fatḥah med alif",
+                "mar ḥa ban",
+                "hej"
+              ],
+              [
+                "قِرَاءَةٌ",
+                "hamzah på linjen, ة",
+                "qi raa ʔa tun",
+                "læsning"
+              ],
+              [
+                "مَائِدَةٌ",
+                "hamzah på et yaaʔ-sæde, ة",
+                "maa ʔi da tun",
+                "bord"
+              ],
+              [
+                "مِرْآةٌ",
+                "alif maddah, ة",
+                "mir ʔaa tun",
+                "spejl"
+              ],
+              [
+                "فَاكِهَةٌ",
+                "ه inde i ordet, ة til sidst",
+                "faa ki ha tun",
+                "frugt"
+              ],
+              [
+                "أَهْلًا وَسَهْلًا",
+                "to tanween fatḥah med alif",
+                "ʔah lan wa sah lan",
+                "velkommen (en hilsen)"
+              ],
+              [
+                "مَاءٌ بَارِدٌ",
+                "hamzah på linjen",
+                "maa ʔun baa ri dun",
+                "koldt vand"
+              ],
+              [
+                "عَلَى مَائِدَةٍ",
+                "ى, hamzah på et yaaʔ-sæde, ة",
+                "ʿa laa maa ʔi da tin",
+                "på et bord"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "Dæk kolonnen Læses til, og sig hver linje højt; tryk derefter på Lyt for at tjekke. Hvis en linje får dig til at snuble, så spørg dig selv, hvilke af de fem former den indeholder, og brug dens regel."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Hamzah (ء, skrives ʔ) er et hurtigt stop i struben, som bruddet i engelsk 'uh-oh'; det er en fuld konsonant med sin egen vokal.",
+      "En hamzah står på linjen eller på et sæde: alif (أ إ), waaw (ؤ) eller en yaaʔ uden prikker (ئ). Sædet er stumt.",
+      "Læsehjælp: den stærkeste nabovokal vælger sædet. Kasrah giver yaaʔ-sædet, ḍammah waaw-sædet, fatḥah alif-sædet.",
+      "آ (alif maddah) er hamzah plus et langt aa: ʔaa.",
+      "ة (taa marbuuṭah) står kun i slutningen af et ord, har to prikker på en haaʔ-form og lyder t, når en endelse følger. ه har ingen prikker.",
+      "ى (alif maqṣuurah) har ingen prikker og lyder aa; ي har to prikker under og lyder ii.",
+      "Tanween fatḥah lyder an; den alif, der skrives med den, er stum, og ة eller en hamzah på linjen efter et langt aa tager tegnet uden alif."
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch04-c001",
+      "front": {
+        "ar": "ء",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hamzah (ʔ): et hurtigt stop i struben, som bruddet i engelsk uh-oh"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c002",
+      "front": {
+        "ar": "",
+        "en": "Hvilket arabisk bogstav laver det lille brud i engelsk 'uh-oh'?"
+      },
+      "back": {
+        "ar": "ء",
+        "en": "hamzah (ʔ)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c003",
+      "front": {
+        "ar": "",
+        "en": "Hamzah eller ʿayn: hvilken er det lette, hurtige stop i struben?"
+      },
+      "back": {
+        "ar": "ء",
+        "en": "hamzah. ع (ʿayn) er et andet, dybere klem."
+      },
+      "translit": "ʔ",
+      "tags": [
+        "hamzah",
+        "look-alike"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c004",
+      "front": {
+        "ar": "أَخٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bror -- ʔ i begyndelsen af et ord"
+      },
+      "translit": "ʔa khun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c005",
+      "front": {
+        "ar": "سُؤَالٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "spørgsmål -- ʔ i midten: su, lille stop, aa, lun"
+      },
+      "translit": "su ʔaa lun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c006",
+      "front": {
+        "ar": "مَاءٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "vand -- ʔ i slutningen af et ord"
+      },
+      "translit": "maa ʔun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c007",
+      "front": {
+        "ar": "أَسَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "løve -- hamzah på alif, tegn over"
+      },
+      "translit": "ʔa sa dun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c008",
+      "front": {
+        "ar": "أُذُنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "øre -- hamzah på alif, tegn over (ḍammah)"
+      },
+      "translit": "ʔu dhu nun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c009",
+      "front": {
+        "ar": "إِبْرِيقٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "kande -- hamzah på alif, tegn under (kasrah)"
+      },
+      "translit": "ʔib rii qun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c010",
+      "front": {
+        "ar": "إِنْسَانٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "menneske -- hamzah på alif, tegn under (kasrah)"
+      },
+      "translit": "ʔin saa nun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c011",
+      "front": {
+        "ar": "سُؤَالٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "spørgsmål -- hamzah på et waaw-sæde"
+      },
+      "translit": "su ʔaa lun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c012",
+      "front": {
+        "ar": "بِئْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "brønd -- hamzah på et yaaʔ-sæde (uden prikker)"
+      },
+      "translit": "biʔ run",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c013",
+      "front": {
+        "ar": "",
+        "en": "Hamzah på alif med tegnet over"
+      },
+      "back": {
+        "ar": "أ",
+        "en": "alif-sæde, for fatḥah eller ḍammah"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c014",
+      "front": {
+        "ar": "",
+        "en": "Hamzah på alif med tegnet under"
+      },
+      "back": {
+        "ar": "إ",
+        "en": "alif-sæde, for kasrah"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c015",
+      "front": {
+        "ar": "",
+        "en": "Hamzah på en waaw"
+      },
+      "back": {
+        "ar": "ؤ",
+        "en": "waaw-sæde. Kun ʔ høres, ikke et langt uu."
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c016",
+      "front": {
+        "ar": "",
+        "en": "Hamzah på en yaaʔ uden prikker"
+      },
+      "back": {
+        "ar": "ئ",
+        "en": "yaaʔ-sæde. Kun ʔ høres, ikke et langt ii."
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c017",
+      "front": {
+        "ar": "سُؤَالٌ",
+        "en": "Læses ؤ som et langt uu?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej. Sædet er stumt; du hører su, ʔ, aa."
+      },
+      "translit": "su ʔaa lun",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c018",
+      "front": {
+        "ar": "",
+        "en": "Kasrah er den stærkeste vokal ved siden af en hamzah. Hvilket sæde vælger den?"
+      },
+      "back": {
+        "ar": "ئ",
+        "en": "yaaʔ-sædet (kasrah -> yaaʔ)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c019",
+      "front": {
+        "ar": "",
+        "en": "Ḍammah er den stærkeste vokal ved siden af en hamzah. Hvilket sæde vælger den?"
+      },
+      "back": {
+        "ar": "ؤ",
+        "en": "waaw-sædet (ḍammah -> waaw)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c020",
+      "front": {
+        "ar": "",
+        "en": "Fatḥah er den stærkeste vokal ved siden af en hamzah. Hvilket sæde vælger den?"
+      },
+      "back": {
+        "ar": "أ",
+        "en": "alif-sædet (fatḥah -> alif)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c021",
+      "front": {
+        "ar": "رَأْسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hoved -- sukuun tæller ikke; fatḥah før den vælger alif"
+      },
+      "translit": "raʔ sun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c022",
+      "front": {
+        "ar": "رَئِيسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "leder, præsident -- kasrah slår fatḥah før den, så yaaʔ-sæde"
+      },
+      "translit": "ra ʔii sun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c023",
+      "front": {
+        "ar": "مَاءٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "vand -- på linjen efter et langt aa"
+      },
+      "translit": "maa ʔun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c024",
+      "front": {
+        "ar": "جُزْءٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "del -- på linjen efter et bogstav med sukuun"
+      },
+      "translit": "juz ʔun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c025",
+      "front": {
+        "ar": "قِرَاءَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "læsning -- hamzah med fatḥah efter et langt aa står på linjen"
+      },
+      "translit": "qi raa ʔa tun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c026",
+      "front": {
+        "ar": "مَائِدَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bord -- hamzah med kasrah efter et langt aa sidder på en yaaʔ"
+      },
+      "translit": "maa ʔi da tun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c027",
+      "front": {
+        "ar": "آ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "alif maddah: hamzah + langt aa (ʔaa)"
+      },
+      "translit": "ʔaa",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c028",
+      "front": {
+        "ar": "",
+        "en": "Bølgestregen på en alif: hvad hedder den, og hvad tilføjer den?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Maddah. Den tilføjer en hamzah og et langt aa: ʔaa."
+      },
+      "translit": "ʔaa",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c029",
+      "front": {
+        "ar": "آخِرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sidste -- آ = ʔaa i begyndelsen"
+      },
+      "translit": "ʔaa khi run",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c030",
+      "front": {
+        "ar": "آلَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "redskab, maskine -- آ = ʔaa i begyndelsen"
+      },
+      "translit": "ʔaa la tun",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c031",
+      "front": {
+        "ar": "مِرْآةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "spejl -- آ = ʔaa i midten"
+      },
+      "translit": "mir ʔaa tun",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c032",
+      "front": {
+        "ar": "ة",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "taa marbuuṭah: to prikker på en haaʔ-form, kun i slutningen af et ord; t, når en endelse følger"
+      },
+      "translit": "t",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c033",
+      "front": {
+        "ar": "",
+        "en": "To prikker oven på en rund krop formet som haaʔ, i slutningen af et ord"
+      },
+      "back": {
+        "ar": "ة",
+        "en": "taa marbuuṭah"
+      },
+      "translit": "t",
+      "tags": [
+        "taa-marbuutah",
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c034",
+      "front": {
+        "ar": "",
+        "en": "Et rundt bogstav formet som haaʔ uden prikker"
+      },
+      "back": {
+        "ar": "ه",
+        "en": "haaʔ (h)"
+      },
+      "translit": "h",
+      "tags": [
+        "taa-marbuutah",
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c035",
+      "front": {
+        "ar": "شَجَرَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "træ -- ة = t før endelsen: sha ja ra tun"
+      },
+      "translit": "sha ja ra tun",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c036",
+      "front": {
+        "ar": "مَدْرَسَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "skole -- ة = t før endelsen"
+      },
+      "translit": "mad ra sa tun",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c037",
+      "front": {
+        "ar": "فَاكِهَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "frugt -- ه inde i ordet, ة til sidst"
+      },
+      "translit": "faa ki ha tun",
+      "tags": [
+        "taa-marbuutah",
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c038",
+      "front": {
+        "ar": "تَمْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dadler (frugten) -- almindelig ت, ingen marbuuṭah"
+      },
+      "translit": "tam run",
+      "tags": [
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c039",
+      "front": {
+        "ar": "تَمْرَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "én dadel -- ة tilføjer ra tun til sidst"
+      },
+      "translit": "tam ra tun",
+      "tags": [
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c040",
+      "front": {
+        "ar": "نَهْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "flod -- ه har ingen prikker"
+      },
+      "translit": "nah run",
+      "tags": [
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c041",
+      "front": {
+        "ar": "ى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "alif maqṣuurah: ingen prikker, kun i slutningen af et ord, lyder som et langt aa"
+      },
+      "translit": "aa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c042",
+      "front": {
+        "ar": "إِلَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "til -- sidste ى = aa"
+      },
+      "translit": "ʔi laa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c043",
+      "front": {
+        "ar": "عَلَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "på -- sidste ى = aa, ikke ii"
+      },
+      "translit": "ʿa laa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c044",
+      "front": {
+        "ar": "مَتَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "når -- sidste ى = aa"
+      },
+      "translit": "ma taa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c045",
+      "front": {
+        "ar": "فِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "i -- sidste ي har to prikker under: ii"
+      },
+      "translit": "fii",
+      "tags": [
+        "alif-maqsuurah",
+        "look-alike"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c046",
+      "front": {
+        "ar": "",
+        "en": "En sidste yaaʔ med to prikker under: hvilken lyd?"
+      },
+      "back": {
+        "ar": "ي",
+        "en": "ii, som i fii"
+      },
+      "translit": "ii",
+      "tags": [
+        "alif-maqsuurah",
+        "look-alike"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c047",
+      "front": {
+        "ar": "بَيْتًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hus -- ـًا = an; alif er stum"
+      },
+      "translit": "bay tan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c048",
+      "front": {
+        "ar": "بَابًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dør -- ـًا = an; alif er stum"
+      },
+      "translit": "baa ban",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c049",
+      "front": {
+        "ar": "شَجَرَةً",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "træ -- ingen ekstra alif efter ة"
+      },
+      "translit": "sha ja ra tan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c050",
+      "front": {
+        "ar": "مَاءً",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "vand -- ingen ekstra alif efter en hamzah på linjen"
+      },
+      "translit": "maa ʔan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c051",
+      "front": {
+        "ar": "مَرْحَبًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hej -- en almindelig hilsen"
+      },
+      "translit": "mar ḥa ban",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c052",
+      "front": {
+        "ar": "شُكْرًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "tak -- et almindeligt ord for tak"
+      },
+      "translit": "shuk ran",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch04-q001",
+      "prompt": {
+        "en": "Hvilket af disse bogstaver er hamzah?"
+      },
+      "options": [
+        {
+          "ar": "ء"
+        },
+        {
+          "ar": "ع"
+        },
+        {
+          "ar": "ه"
+        },
+        {
+          "ar": "ح"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ء er hamzah. ع er ʿayn, ه er haaʔ og ح er ḥaaʔ.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q002",
+      "prompt": {
+        "en": "Hvilken lyd ligner hamzah mest?"
+      },
+      "options": [
+        {
+          "en": "h i 'hat'"
+        },
+        {
+          "en": "Det lille brud mellem de to halvdele af engelsk 'uh-oh'"
+        },
+        {
+          "en": "k i 'kat'"
+        },
+        {
+          "en": "Et langt aa som i 'far'"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hamzah er et hurtigt stop af stemmen i struben, som bruddet i 'uh-oh'.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q003",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "أَخٌ"
+      },
+      "options": [
+        {
+          "en": "a khun (uden stop)"
+        },
+        {
+          "en": "ʿa khun"
+        },
+        {
+          "en": "ʔa khun"
+        },
+        {
+          "en": "ʔaa khun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ordet begynder med en hamzah (ʔ) med en kort fatḥah, så kh, så ḍammah + n: ʔa khun.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q004",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "سُؤَالٌ"
+      },
+      "options": [
+        {
+          "en": "suu aa lun"
+        },
+        {
+          "en": "su waa lun"
+        },
+        {
+          "en": "sa ʔaa lun"
+        },
+        {
+          "en": "su ʔaa lun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ḍammah på bogstavet sin giver su; så kommer hamzah (på et waaw-sæde) og det lange aa: su ʔaa lun.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q005",
+      "prompt": {
+        "en": "Hvad er ؤ i dette ord?",
+        "ar": "سُؤَالٌ"
+      },
+      "options": [
+        {
+          "en": "En hamzah på et waaw-sæde"
+        },
+        {
+          "en": "En lang vokal uu"
+        },
+        {
+          "en": "En almindelig waaw-konsonant"
+        },
+        {
+          "en": "En taa marbuuṭah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ؤ er en hamzah på et waaw-sæde. Waaw er kun sædet og læses ikke.",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q006",
+      "prompt": {
+        "en": "Hvor sidder hamzah i dette ord?",
+        "ar": "مَاءٌ"
+      },
+      "options": [
+        {
+          "en": "På en alif"
+        },
+        {
+          "en": "På linjen, uden sæde"
+        },
+        {
+          "en": "På en waaw"
+        },
+        {
+          "en": "På en yaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Efter et langt aa i slutningen af et ord står hamzah på linjen: maa ʔun.",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q007",
+      "prompt": {
+        "en": "Tre af disse ord har hamzah på et alif-sæde. Hvilket ord skiller sig ud?"
+      },
+      "options": [
+        {
+          "ar": "أَخٌ"
+        },
+        {
+          "ar": "أُذُنٌ"
+        },
+        {
+          "ar": "سُؤَالٌ"
+        },
+        {
+          "ar": "إِنْسَانٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سُؤَالٌ har sin hamzah på et waaw-sæde. De tre andre har den på en alif (أ eller إ).",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q008",
+      "prompt": {
+        "en": "Tre af disse ord har hamzah på linjen. Hvilket har et sæde?"
+      },
+      "options": [
+        {
+          "ar": "مَاءٌ"
+        },
+        {
+          "ar": "جُزْءٌ"
+        },
+        {
+          "ar": "هُدُوءٌ"
+        },
+        {
+          "ar": "بِئْرٌ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "بِئْرٌ har sin hamzah på et yaaʔ-sæde (ئ). I de tre andre står hamzah alene på linjen.",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q009",
+      "prompt": {
+        "en": "Den stærkeste vokal ved siden af en hamzah er en kasrah. Hvilket sæde får hamzah?"
+      },
+      "options": [
+        {
+          "ar": "ئ"
+        },
+        {
+          "ar": "ؤ"
+        },
+        {
+          "ar": "أ"
+        },
+        {
+          "ar": "ء"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kasrah er stærkest og hører til yaaʔ-sædet (ئ).",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q010",
+      "prompt": {
+        "en": "Den stærkeste vokal ved siden af en hamzah er en ḍammah. Hvilket sæde får hamzah?"
+      },
+      "options": [
+        {
+          "ar": "ئ"
+        },
+        {
+          "ar": "ؤ"
+        },
+        {
+          "ar": "أ"
+        },
+        {
+          "ar": "ء"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ḍammah (u) hører til waaw-sædet (ؤ).",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q011",
+      "prompt": {
+        "en": "Hvilken stavemåde er raʔ sun (hoved)?"
+      },
+      "options": [
+        {
+          "ar": "رَؤْسٌ"
+        },
+        {
+          "ar": "رَئْسٌ"
+        },
+        {
+          "ar": "رَأْسٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Hamzah har en sukuun, så fatḥah på raa afgør det: alif-sæde, رَأْسٌ.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q012",
+      "prompt": {
+        "en": "Hvilken stavemåde er biʔ run (brønd)?"
+      },
+      "options": [
+        {
+          "ar": "بِئْرٌ"
+        },
+        {
+          "ar": "بِأْرٌ"
+        },
+        {
+          "ar": "بِؤْرٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kasrah på baa afgør det: yaaʔ-sæde, بِئْرٌ.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q013",
+      "prompt": {
+        "en": "Hvilken stavemåde er fu ʔaa dun (hjerte)?"
+      },
+      "options": [
+        {
+          "ar": "فُئَادٌ"
+        },
+        {
+          "ar": "فُؤَادٌ"
+        },
+        {
+          "ar": "فُأَادٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ḍammah på faa er stærkere end fatḥah på hamzah: waaw-sæde, فُؤَادٌ.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q014",
+      "prompt": {
+        "en": "Hvorfor har رَئِيسٌ (ra ʔii sun) et yaaʔ-sæde?"
+      },
+      "options": [
+        {
+          "en": "Fatḥah før den er stærkere end kasrah"
+        },
+        {
+          "en": "Hver hamzah midt i et ord bruger et yaaʔ-sæde"
+        },
+        {
+          "en": "En sukuun er den stærkeste vokal"
+        },
+        {
+          "en": "Kasrah på hamzah er stærkere end fatḥah før den"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Kasrah slår fatḥah, så sædet er en yaaʔ. En sukuun tæller ikke.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q015",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بِئْرٌ"
+      },
+      "options": [
+        {
+          "en": "biʔ run"
+        },
+        {
+          "en": "bii run"
+        },
+        {
+          "en": "biʔ ran"
+        },
+        {
+          "en": "buʔ run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ئ er kun et sæde: du hører hamzah med en sukuun, ikke et langt ii. Biʔ run.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q016",
+      "prompt": {
+        "en": "Hvad står آ for?"
+      },
+      "options": [
+        {
+          "en": "En hamzah efterfulgt af et kort a"
+        },
+        {
+          "en": "En hamzah efterfulgt af et langt aa"
+        },
+        {
+          "en": "En almindelig alif med en shaddah"
+        },
+        {
+          "en": "En alif efterfulgt af en hamzah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Maddah på en alif betyder ʔ + langt aa.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q017",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "آخِرٌ"
+      },
+      "options": [
+        {
+          "en": "ʔa khi run"
+        },
+        {
+          "en": "aa khi run"
+        },
+        {
+          "en": "ʔaa khi run"
+        },
+        {
+          "en": "ʔaa khi ran"
+        }
+      ],
+      "correct": 2,
+      "explanation": "آ begynder med stoppet og holder aa: ʔaa khi run.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q018",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مِرْآةٌ"
+      },
+      "options": [
+        {
+          "en": "mi raa tun"
+        },
+        {
+          "en": "mir ʔa tun"
+        },
+        {
+          "en": "mir ʔaa hun"
+        },
+        {
+          "en": "mir ʔaa tun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ر har en sukuun, så kommer آ = ʔaa, så ة = t + un: mir ʔaa tun.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q019",
+      "prompt": {
+        "en": "Hvilket af disse ord indeholder en alif maddah?"
+      },
+      "options": [
+        {
+          "ar": "آلَةٌ"
+        },
+        {
+          "ar": "أَخٌ"
+        },
+        {
+          "ar": "إِنْسَانٌ"
+        },
+        {
+          "ar": "أُذُنٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun آلَةٌ har bølgestregen på sin alif.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q020",
+      "prompt": {
+        "en": "Hvilket bogstav er taa marbuuṭah?"
+      },
+      "options": [
+        {
+          "ar": "ت"
+        },
+        {
+          "ar": "ة"
+        },
+        {
+          "ar": "ه"
+        },
+        {
+          "ar": "ط"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ة har to prikker og en krop formet som haaʔ. ت er en almindelig taa, ه er haaʔ, og ط er et andet bogstav.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q021",
+      "prompt": {
+        "en": "Hvilket af disse bogstaver har slet ingen prikker?"
+      },
+      "options": [
+        {
+          "ar": "ت"
+        },
+        {
+          "ar": "ة"
+        },
+        {
+          "ar": "ه"
+        },
+        {
+          "ar": "ي"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ه har ingen prikker. ت og ة har to over, og ي har to under.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q022",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "شَجَرَةٌ"
+      },
+      "options": [
+        {
+          "en": "sha ja ra hun"
+        },
+        {
+          "en": "sha ja ra nun"
+        },
+        {
+          "en": "sha ja ra tan"
+        },
+        {
+          "en": "sha ja ra tun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ة lyder t før sin endelse, og tanween ḍammah giver -un: sha ja ra tun.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q023",
+      "prompt": {
+        "en": "Hvilket ord ender på en taa marbuuṭah?"
+      },
+      "options": [
+        {
+          "ar": "تَمْرَةٌ"
+        },
+        {
+          "ar": "تَمْرٌ"
+        },
+        {
+          "ar": "نَهْرٌ"
+        },
+        {
+          "ar": "وَجْهٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "تَمْرَةٌ ender på ة. De tre andre ender på almindelige bogstaver: تَمْرٌ og نَهْرٌ på ر, وَجْهٌ på ه (som ikke har nogen prikker).",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q024",
+      "prompt": {
+        "en": "Hvilket ord indeholder både haaʔ (ه) og taa marbuuṭah?"
+      },
+      "options": [
+        {
+          "ar": "مَدْرَسَةٌ"
+        },
+        {
+          "ar": "فَاكِهَةٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "مَكْتَبَةٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "فَاكِهَةٌ har ه i midten (ha) og ة til sidst (tun). De tre andre har kun en ة.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q025",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "تَمْرَةٌ"
+      },
+      "options": [
+        {
+          "en": "tam run"
+        },
+        {
+          "en": "tam ra hun"
+        },
+        {
+          "en": "tam ra tun"
+        },
+        {
+          "en": "ta ma ra tun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ت, så م med en sukuun giver tam; så ر + ة med sin endelse: tam ra tun.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q026",
+      "prompt": {
+        "en": "Hvilken lyd har det sidste ى i dette ord?",
+        "ar": "عَلَى"
+      },
+      "options": [
+        {
+          "en": "Et langt ii"
+        },
+        {
+          "en": "En j-lyd som i 'ja'"
+        },
+        {
+          "en": "Et kort a"
+        },
+        {
+          "en": "Et langt aa"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Det ى, der ikke har prikker, er alif maqṣuurah og lyder aa.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q027",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "عَلَى"
+      },
+      "options": [
+        {
+          "en": "ʿa laa"
+        },
+        {
+          "en": "ʿa lii"
+        },
+        {
+          "en": "ʿi laa"
+        },
+        {
+          "en": "ʔa laa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ع, så fatḥah, ل, så ى = aa: ʿa laa.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q028",
+      "prompt": {
+        "en": "Hvilket af disse er den prikkede yaaʔ?"
+      },
+      "options": [
+        {
+          "ar": "ى"
+        },
+        {
+          "ar": "ي"
+        },
+        {
+          "ar": "ئ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ي har to prikker under. ى har ingen, og ئ bærer en hamzah.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q029",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "فِي"
+      },
+      "options": [
+        {
+          "en": "faa"
+        },
+        {
+          "en": "fay"
+        },
+        {
+          "en": "fii"
+        },
+        {
+          "en": "fi"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den sidste ي har to prikker under, efter en kasrah: et langt ii. Fii.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q030",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بَيْتًا"
+      },
+      "options": [
+        {
+          "en": "bay taa"
+        },
+        {
+          "en": "bay taan"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bay tan"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Tanween fatḥah lyder an, og den alif, der skrives med den, er stum: bay tan.",
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-q031",
+      "prompt": {
+        "en": "Hvordan udtales den sidste alif i dette ord?",
+        "ar": "قَلَمًا"
+      },
+      "options": [
+        {
+          "en": "Den er stum; endelsen lyder -an"
+        },
+        {
+          "en": "Som et langt aa"
+        },
+        {
+          "en": "Som en hamzah"
+        },
+        {
+          "en": "Som en waaw"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif efter tanween fatḥah er kun en stavehjælp: qa la man.",
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-q032",
+      "prompt": {
+        "en": "Hvilket ord har tanween fatḥah uden en ekstra alif, fordi det ender på ة?"
+      },
+      "options": [
+        {
+          "ar": "بَيْتًا"
+        },
+        {
+          "ar": "شَجَرَةً"
+        },
+        {
+          "ar": "بَابًا"
+        },
+        {
+          "ar": "شُكْرًا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Efter ة sidder tanween fatḥah på ة alene: sha ja ra tan.",
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-q033",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مَرْحَبًا"
+      },
+      "options": [
+        {
+          "en": "mar ha ban"
+        },
+        {
+          "en": "mar ḥa baa"
+        },
+        {
+          "en": "mar ḥa ban"
+        },
+        {
+          "en": "mur ḥa ban"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ر har en sukuun (mar), ح er det dybe ḥ med fatḥah (ḥa), og ب bærer tanween fatḥah: ban. Den sidste alif er stum: mar ḥa ban.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch04-q034",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "عَلَى مَائِدَةٍ"
+      },
+      "options": [
+        {
+          "en": "ʿa lii maa ʔi da tin"
+        },
+        {
+          "en": "ʿa laa maa ʔi da hin"
+        },
+        {
+          "en": "ʿa laa maa yi da tin"
+        },
+        {
+          "en": "ʿa laa maa ʔi da tin"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ى = aa, hamzah på sit yaaʔ-sæde = ʔi, ة = t, og tanween kasrah = in.",
+      "source": "lesson:put-it-together"
+    }
+  ]
+}

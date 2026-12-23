@@ -1,0 +1,2682 @@
+{
+  "chapter": 7,
+  "title": "Arabiske tal",
+  "lesson": {
+    "intro": "Efter dette kapitel kan du genkende de ti arabiske cifre, læse tal som ٣٥ og ٢٠٢٥ i den rigtige rækkefølge og sige ethvert ciffer højt som et arabisk tælleord. Du møder også ordene for ti, elleve til nitten, tierne, hundrede og tusind.",
+    "sections": [
+      {
+        "id": "eastern-digits",
+        "heading": "De ti arabiske cifre",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabisk har sit eget sæt af ti ciffersymboler. Et **ciffer** er ét symbol; et **tal** er ét eller flere cifre skrevet sammen. Du ser de arabiske cifre på skilte, kvitteringer, kalendere og skærme i mange lande i Mellemøsten. De cifre, du kender fra dansk (0 1 2 3 4 5 6 7 8 9), bruges også i arabisk skrift, og i store dele af Nordafrika (Marokko, Algeriet, Tunesien) er de det almindelige valg. En arabisk læser møder altså begge sæt. Dette kapitel lærer dig det arabiske sæt, fordi det er det, du ikke kan gætte dig til."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Arabisk ciffer",
+              "Værdi",
+              "Formhjælp"
+            ],
+            "rows": [
+              [
+                "٠",
+                "0",
+                "en enkelt prik"
+              ],
+              [
+                "١",
+                "1",
+                "en opretstående streg"
+              ],
+              [
+                "٢",
+                "2",
+                "en krogformet streg, som et 2 lagt på siden"
+              ],
+              [
+                "٣",
+                "3",
+                "tre små tænder langs toppen, lidt som et m"
+              ],
+              [
+                "٤",
+                "4",
+                "en krøllet form, som et spejlvendt 3"
+              ],
+              [
+                "٥",
+                "5",
+                "rund, som en lille løkke eller et vestligt 0"
+              ],
+              [
+                "٦",
+                "6",
+                "ligner et vestligt 7"
+              ],
+              [
+                "٧",
+                "7",
+                "et V"
+              ],
+              [
+                "٨",
+                "8",
+                "et V på hovedet"
+              ],
+              [
+                "٩",
+                "9",
+                "ligner et vestligt 9"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Bemærk, at intet her kræver et vokaltegn: cifre er symboler, ikke bogstaver. Skrifttyper er lidt forskellige, så et ciffer kan se lidt tykkere eller rundere ud på din telefon end i denne tabel. Formhjælpene er dit holdepunkt."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Andre skrifter:",
+            "text": "Persisk og urdu skriver 4, 5 og 6 med andre former (۴, ۵, ۶). Hvis du nogensinde ser dem, er de ikke fejl; det er et nabosprogs vane. Dette kursus bruger kun de almindelige arabiske former ovenfor."
+          }
+        ]
+      },
+      {
+        "id": "look-alikes",
+        "heading": "Cifre der ligner: hvilken form er hvilken",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "De fleste læsefejl kommer fra nogle få cifre, der ligner vestlige cifre, men har en anden værdi. Lær dem som grupper, ikke ét ad gangen."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "NUL ELLER FEM?",
+                "kicker": "٠ er en prik, ٥ er en løkke",
+                "ar": "٠ · ٥",
+                "caption": "Prikken ٠ er **nul**. Den runde løkke ٥ er **fem**. Den ligner et vestligt 0, men er ikke nul.",
+                "note": "Nul er det 'tomme' ciffer, så det er det lille, der ser tomt ud."
+              },
+              {
+                "title": "SEKS, SYV, OTTE, NI",
+                "kicker": "en 7-form, et V, et V på hovedet, en 9-form",
+                "ar": "٦ · ٧ · ٨ · ٩",
+                "caption": "٦ ligner et vestligt 7, men er **seks**. ٧ er et V: **syv**. ٨ er et V på hovedet: **otte**. ٩ ligner et 9: **ni**."
+              },
+              {
+                "title": "TRE ELLER FIRE?",
+                "kicker": "tænder eller krølle",
+                "ar": "٣ · ٤",
+                "caption": "٣ har tre små tænder langs toppen: **tre**. ٤ er en rund, krøllet form som et spejlvendt 3: **fire**."
+              },
+              {
+                "title": "CIFRET 1 ELLER ALIF?",
+                "kicker": "ciffer eller bogstav",
+                "ar": "١",
+                "caption": "Cifret 1 er en almindelig, opretstående streg, meget tæt på bogstavet alif ا.",
+                "note": "Sammenhængen afgør det: et ciffer står blandt andre cifre; alif står inde i et ord."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det sidste ciffer, der mangler, er ٢ (**to**). Det er en krogformet streg, lidt som et vestligt 2 lagt over på siden. Skrifttyper tegner det lidt forskelligt, så find det ved udelukkelse: når du kender ٠, ١, ٣, ٤, ٥, ٦, ٧, ٨, ٩, er det krogformede, der er tilbage, to."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse ٦ som 7 og ٥ som 0, fordi de ligner vestlige cifre. Ligheden er en fælde. Er du i tvivl, så gå tilbage til formhjælpen: V er syv, V på hovedet er otte, løkken er fem, prikken er nul."
+          }
+        ]
+      },
+      {
+        "id": "left-to-right",
+        "heading": "Bogstaver går fra højre mod venstre, cifre fra venstre mod højre",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabiske bogstaver løber fra højre mod venstre. Tal følger ikke den regel. Cifrene i et tal skrives og læses fra **venstre mod højre**, præcis som på dansk, med den største plads til venstre. Du kan derfor se en linje arabiske ord, der løber mod venstre, med et tal midt i, som læses mod højre. Lad ikke sætningens retning vende tallet om."
+          },
+          {
+            "type": "text",
+            "text": "En **plads** er et cifres position: enere, tiere, hundreder, tusinder. Læs et langt tal plads for plads, fra venstre."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Start til venstre",
+                "text": "Det første ciffer er den største plads."
+              },
+              {
+                "title": "Navngiv hver plads",
+                "text": "Går du mod højre, bliver pladserne mindre: tusinder, hundreder, tiere, enere."
+              },
+              {
+                "title": "Behold hver prik",
+                "text": "Et ٠ er en tom plads. Den tæller stadig med."
+              },
+              {
+                "title": "Skriv af i rækkefølge",
+                "text": "Skriv hvert ciffers vestlige modstykke i samme rækkefølge."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TO CIFRE",
+                "ar": "٣٥",
+                "caption": "3 tiere + 5 enere = **35**",
+                "note": "Ikke 53: 3 står til venstre, så det er tiercifret."
+              },
+              {
+                "title": "ET NUL I MIDTEN",
+                "ar": "٤٠٧",
+                "caption": "4 hundreder, 0 tiere, 7 enere = **407**",
+                "note": "٠ holder tierpladsen tom."
+              },
+              {
+                "title": "ET ÅRSTAL",
+                "ar": "٢٠٢٥",
+                "caption": "2 tusinder, 0 hundreder, 2 tiere, 5 enere = **2025**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Flere prikker betyder et større tal: ١٠ er 10, ١٠٠ er 100, ١٠٠٠ er 1.000. Tæl prikkerne lige så omhyggeligt, som du tæller de andre cifre."
+          },
+          {
+            "type": "text",
+            "text": "**Sammenligning af tal.** Et tal med flere cifre er større: ١٠٥ (105) slår ٩٩ (99). Med lige mange cifre sammenligner du fra venstre: ٧٤ (74) er større end ٤٧ (47), fordi 7 tiere slår 4 tiere. Sammenlign aldrig fra højre."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse ٣٥ som 53, fordi teksten omkring løber fra højre mod venstre. Selve tallet løber fra venstre mod højre: det første ciffer, du møder til venstre, er den største plads."
+          }
+        ]
+      },
+      {
+        "id": "zero-to-ten",
+        "heading": "Nul til ti som tælleord",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Hvert ciffer har et navn, og navnet er et helt almindeligt arabisk ord. I dette kapitel læser du dem som **tælleord**: sådan som du siger tallene, når du tæller højt, ét ord ad gangen."
+          },
+          {
+            "type": "text",
+            "text": "Når du tæller højt, **stopper** du efter hvert ord. Fra kapitel 5 ved du, hvad stop gør ved et ords ende: den sidste korte vokal og tanween udtales ikke, og den runde ة til sidst siges som et blødt **h**. Det arabiske ord beholder altså sin endelse i skriften (tanween står på siden), men din mund stopper før den. I tabellen viser den sidste kolonne, hvad du faktisk siger."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Ciffer",
+              "Tal",
+              "Ord",
+              "Når du tæller"
+            ],
+            "rows": [
+              [
+                "٠",
+                "0",
+                "صِفْرٌ",
+                "ṣifr"
+              ],
+              [
+                "١",
+                "1",
+                "وَاحِدٌ",
+                "waa ḥid"
+              ],
+              [
+                "٢",
+                "2",
+                "اثْنَانِ",
+                "ʔith naan"
+              ],
+              [
+                "٣",
+                "3",
+                "ثَلَاثَةٌ",
+                "tha laa thah"
+              ],
+              [
+                "٤",
+                "4",
+                "أَرْبَعَةٌ",
+                "ʔar ba ʿah"
+              ],
+              [
+                "٥",
+                "5",
+                "خَمْسَةٌ",
+                "kham sah"
+              ],
+              [
+                "٦",
+                "6",
+                "سِتَّةٌ",
+                "sit tah"
+              ],
+              [
+                "٧",
+                "7",
+                "سَبْعَةٌ",
+                "sab ʿah"
+              ],
+              [
+                "٨",
+                "8",
+                "ثَمَانِيَةٌ",
+                "tha maa ni yah"
+              ],
+              [
+                "٩",
+                "9",
+                "تِسْعَةٌ",
+                "tis ʿah"
+              ],
+              [
+                "١٠",
+                "10",
+                "عَشَرَةٌ",
+                "ʿa sha rah"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tre ord kræver lidt ekstra opmærksomhed:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SEKS",
+                "ar": "سِتَّةٌ",
+                "translit": "sit tah",
+                "caption": "seks",
+                "note": "Shaddah fordobler ت: hold t-lyden længere, som to slag: sit-tah."
+              },
+              {
+                "title": "TO",
+                "ar": "اثْنَانِ",
+                "translit": "ʔith naan",
+                "caption": "to",
+                "note": "Den første alif har intet hamzah-tegn: det er forbindelses-alif. Når du begynder at tale, åbner du med et kort i og et lille hak i halsen: ʔith naan."
+              },
+              {
+                "title": "TRE",
+                "ar": "ثَلَاثَةٌ",
+                "translit": "tha laa thah",
+                "caption": "tre",
+                "note": "Når du tæller højt, ender det på h, ikke t: tha laa thah."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Du kan også møde to skrevet som اثْنَيْنِ (ʔith nayn). Det er det samme tal i en anden form, som rigtige sætninger bruger; i dette kursus er tælleformen for to ʔith naan."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Et ord, du allerede kender:",
+            "text": "Ordet for nul, ṣifr, rejste videre til andre sprog. Det danske ord ciffer og de engelske ord zero og cipher stammer alle fra det. Det betyder 'tom', hvilket passer til prikken ٠."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At sige tanween højt (waa ḥidun, sab ʿatun), mens du tæller. Når du tæller, stopper du på hvert ord, så sig waa ḥid og sab ʿah. Hold også de to ord med ʿayn adskilt: sab ʿah (syv) og tis ʿah (ni) er forskellige i første del, ikke i endelsen."
+          }
+        ]
+      },
+      {
+        "id": "tens-hundred-thousand",
+        "heading": "Ti, elleve til nitten, tierne, hundrede, tusind",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Ti har sit eget ord: عَشَرَةٌ (ʿa sha rah). Når du tæller højt, ender det på h ligesom de andre ord, der ender på ة."
+          },
+          {
+            "type": "text",
+            "text": "**Elleve til nitten** følger ét mønster: først enhedsordet, så ordet **عَشَرَ** (ʿa shar, 'ti'). Enhedsordet mister sin tanween og ender på fatḥah. Fordi der følger en vokal, udtales ة i enhedsordet som t (kapitel 5: når du læser videre, bliver ة til t). Kun den allersidste lyd i hele udtrykket stopper. Elleve og tolv har deres egne former; fra tretten og op sætter du blot ʿashar efter det enhedsord, du allerede kender."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tal",
+              "Arabisk",
+              "Når du tæller"
+            ],
+            "rows": [
+              [
+                "11",
+                "أَحَدَ عَشَرَ",
+                "ʔa ḥa da ʿa shar"
+              ],
+              [
+                "12",
+                "اثْنَا عَشَرَ",
+                "ʔith naa ʿa shar"
+              ],
+              [
+                "13",
+                "ثَلَاثَةَ عَشَرَ",
+                "tha laa tha ta ʿa shar"
+              ],
+              [
+                "14",
+                "أَرْبَعَةَ عَشَرَ",
+                "ʔar ba ʿa ta ʿa shar"
+              ],
+              [
+                "15",
+                "خَمْسَةَ عَشَرَ",
+                "kham sa ta ʿa shar"
+              ],
+              [
+                "16",
+                "سِتَّةَ عَشَرَ",
+                "sit ta ta ʿa shar"
+              ],
+              [
+                "17",
+                "سَبْعَةَ عَشَرَ",
+                "sab ʿa ta ʿa shar"
+              ],
+              [
+                "18",
+                "ثَمَانِيَةَ عَشَرَ",
+                "tha maa ni ya ta ʿa shar"
+              ],
+              [
+                "19",
+                "تِسْعَةَ عَشَرَ",
+                "tis ʿa ta ʿa shar"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "**Tierne** fra tredive og op er bygget af enhedsordet, hvor endelsen skiftes til **ـُونَ** (uun); læg mærke til vokalen før den, som i سِتَّةٌ til سِتُّونَ. Tyve er sit eget ord. Når du tæller højt, falder den sidste fatḥah på nuun, så alle tierord ender på -uun."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tal",
+              "Arabisk",
+              "Når du tæller"
+            ],
+            "rows": [
+              [
+                "20",
+                "عِشْرُونَ",
+                "ʿish ruun"
+              ],
+              [
+                "30",
+                "ثَلَاثُونَ",
+                "tha laa thuun"
+              ],
+              [
+                "40",
+                "أَرْبَعُونَ",
+                "ʔar ba ʿuun"
+              ],
+              [
+                "50",
+                "خَمْسُونَ",
+                "kham suun"
+              ],
+              [
+                "60",
+                "سِتُّونَ",
+                "sit tuun"
+              ],
+              [
+                "70",
+                "سَبْعُونَ",
+                "sab ʿuun"
+              ],
+              [
+                "80",
+                "ثَمَانُونَ",
+                "tha maa nuun"
+              ],
+              [
+                "90",
+                "تِسْعُونَ",
+                "tis ʿuun"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "Du vil også se tierne ende på **ـِينَ** i stedet for ـُونَ, som i عِشْرِينَ (ʿish riin) og ثَلَاثِينَ (tha laa thiin). Det er det samme tal i den form, som rigtige sætninger bruger efter nogle ord; valget mellem de to er grammatik. Læs indtil videre -iin og -uun som det samme tierord."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HUNDREDE",
+                "ar": "مِائَةٌ",
+                "translit": "mi ʔah",
+                "caption": "100 = ١٠٠",
+                "note": "Stavemærkværdighed: alif efter meem er stum. Du siger mi-ʔah, ikke maa-ʔah."
+              },
+              {
+                "title": "TUSIND",
+                "ar": "أَلْفٌ",
+                "translit": "ʔalf",
+                "caption": "1000 = ١٠٠٠",
+                "note": "Laam har sukuun, så ordet har kun én stavelse: ʔalf."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tal mellem tierne siges med enerne først: femogtyve er **خَمْسَةٌ وَعِشْرُونَ** (kham sa tun wa ʿish ruun), ordret 'fem og tyve'. Her læses ordene sammen, så tanween på خَمْسَةٌ udtales som -tun. Ordet وَ (wa) betyder 'og'. Femogtredive fungerer på samme måde: خَمْسَةٌ وَثَلَاثُونَ (kham sa tun wa tha laa thuun). Med større tal siger du den største del først og sætter delene sammen med وَ: 105 er مِائَةٌ وَخَمْسَةٌ (mi ʔa tun wa kham sah), ordret 'hundrede og fem'."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Hvad dette kursus ikke lærer:",
+            "text": "I rigtige sætninger ændrer et tal sin endelse, og nogle gange hele sin form, afhængigt af hvad der tælles (fx en dreng eller en pige). Det er grammatik, og det kommer senere i et fuldt kursus. Her lærer du de enkle tælleformer, som du bruger, når du tæller højt, læser en liste eller siger et ciffer."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At forveksle tretten og tredive. ثَلَاثَةَ عَشَرَ (tha laa tha ta ʿa shar) er to ord og betyder 13. ثَلَاثُونَ (tha laa thuun) er ét ord, der ender på -uun, og betyder 30. Det samme gælder 14 og 40, 15 og 50 og så videre."
+          }
+        ]
+      },
+      {
+        "id": "digit-by-digit",
+        "heading": "Telefonnumre og koder: ciffer for ciffer",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Lange tal som telefonnumre, værelsesnumre og pinkoder siges som regel **ciffer for ciffer**: du siger tælleordet for hvert ciffer efter tur, fra venstre mod højre, med en lille pause imellem. Det er den nemmeste måde at læse et langt tal på, fordi du kun har brug for de ti ord fra afsnittet om nul til ti. Et årstal kan også læses sådan som øvelse; i hverdagssprog siges et årstal dog som ét helt tal, og det kræver former, som dette kursus udelader."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Gå fra venstre mod højre",
+                "text": "Start ved det yderste ciffer til venstre."
+              },
+              {
+                "title": "Ét ord pr. ciffer",
+                "text": "Sig dets tælleord, og stop på det."
+              },
+              {
+                "title": "Spring ikke ٠ over",
+                "text": "En prik er ṣifr. Hver prik får sit ord."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "EN KORT KODE",
+                "ar": "٠٧٩",
+                "translit": "ṣifr, sab ʿah, tis ʿah",
+                "caption": "0, 7, 9: صِفْرٌ سَبْعَةٌ تِسْعَةٌ"
+              },
+              {
+                "title": "ET ÅRSTAL, SOM ØVELSE",
+                "ar": "٢٠٢٥",
+                "translit": "ʔith naan, ṣifr, ʔith naan, kham sah",
+                "caption": "2, 0, 2, 5: اثْنَانِ صِفْرٌ اثْنَانِ خَمْسَةٌ"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sammenlign det med at læse et tal efter værdi. ٢٠٢٥ efter værdi er hele tallet 2025, sagt som én lang frase med former, som dette kursus udelader. Ciffer for ciffer kræver intet ud over nul til ni."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Øv sådan:",
+            "text": "Tryk på Lyt ved ordet, se så på cifret, og sig det. At se et ciffer og sige dets ord med det samme er hele kapitlets færdighed."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At springe det første ٠ i et telefonnummer over eller læse cifrene fra højre mod venstre. Sig dem i den rækkefølge, de står på skærmen, fra venstre."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Saml det hele",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nu kombinerer du det hele: ord, du kender fra tidligere kapitler, med cifre. På skilte og døre finder du ofte et ord efterfulgt af et ciffer. Læs først ordet (det er arabisk, så fra højre mod venstre), og sig så cifret som et tælleord."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VÆRELSE 7",
+                "ar": "غُرْفَةٌ ٧",
+                "translit": "ghur fah, sab ʿah",
+                "caption": "værelse, syv"
+              },
+              {
+                "title": "DØR 3",
+                "ar": "بَابٌ ٣",
+                "translit": "baab, tha laa thah",
+                "caption": "dør, tre"
+              },
+              {
+                "title": "HUS 9",
+                "ar": "بَيْتٌ ٩",
+                "translit": "bayt, tis ʿah",
+                "caption": "hus, ni"
+              },
+              {
+                "title": "TRÆ 5",
+                "ar": "شَجَرَةٌ ٥",
+                "translit": "sha ja rah, kham sah",
+                "caption": "træ, fem"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det er etiketter, ikke hele sætninger: du læser navneordet, stopper og siger så tallet som et tælleord. Her er en blandet kontrol. Dæk den højre kolonne til, og find hvert svar, før du kigger."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Du ser",
+              "Opgave",
+              "Svar"
+            ],
+            "rows": [
+              [
+                "٤٨",
+                "Værdi som vestligt tal",
+                "48"
+              ],
+              [
+                "١٠٥",
+                "Værdi som vestligt tal",
+                "105 (٠ holder tierpladsen)"
+              ],
+              [
+                "٠٥٦",
+                "Ciffer for ciffer",
+                "صِفْرٌ خَمْسَةٌ سِتَّةٌ (ṣifr, kham sah, sit tah)"
+              ],
+              [
+                "٧٠",
+                "Tierord",
+                "سَبْعُونَ (sab ʿuun)"
+              ],
+              [
+                "ثَمَانِيَةٌ",
+                "Ord til ciffer",
+                "٨ (8)"
+              ],
+              [
+                "خَمْسَةَ عَشَرَ",
+                "11-19 til ciffer",
+                "١٥ (15)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Selvtest:",
+            "text": "Vælg et vilkårligt tal på en skærm eller en etiket omkring dig, sig det ciffer for ciffer på arabisk, og tjek det så med Lyt. Nogle få om dagen gør cifrene automatiske."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Arabisk har sine egne ti cifre: ٠, ١, ٢, ٣, ٤, ٥, ٦, ٧, ٨, ٩. Nul er en prik; løkken ٥ er fem, ikke nul.",
+      "٦ ligner et vestligt 7 (seks), ٧ er et V (syv), ٨ er et V på hovedet (otte), ٩ ligner et 9.",
+      "Bogstaver løber fra højre mod venstre, men cifrene i et tal løber fra venstre mod højre: ٣٥ er 35.",
+      "Når du tæller højt, stopper du på hvert ord: tanween falder væk, og ة siges som h (tha laa thah).",
+      "Ti er عَشَرَةٌ. Elleve til nitten er enhedsord + ʿashar; tierne ender på -uun; hundrede er مِائَةٌ, og tusind er أَلْفٌ.",
+      "Telefonnumre og koder læses ciffer for ciffer, og hvert ٠ er ṣifr.",
+      "I rigtige sætninger skifter talformerne efter det, der tælles. Dette kursus lærer kun de enkle tælleformer."
+    ]
+  },
+  "sheet": {
+    "title": "Arabiske tal, gjort enkelt.",
+    "subtitle": "De ti cifre, deres tælleord og hvordan du læser et tal",
+    "coreIdea": "Arabiske cifre løber **fra venstre mod højre**, selv om bogstaver løber fra højre mod venstre. Lær de ti former, og sig hver som et **tælleord**: stop på ordet, så ثَلَاثَةٌ ender på h.",
+    "coreIdeaNote": "I rigtige sætninger skifter talformerne efter det, der tælles. Dette ark dækker kun de enkle tælleformer.",
+    "sections": [
+      {
+        "heading": "De ti cifre",
+        "note": "ciffer · ord · tælleform",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Ciffer",
+              "Ord",
+              "Sig",
+              "Ciffer",
+              "Ord",
+              "Sig"
+            ],
+            "rows": [
+              [
+                "٠",
+                "صِفْرٌ",
+                "ṣifr",
+                "٥",
+                "خَمْسَةٌ",
+                "kham sah"
+              ],
+              [
+                "١",
+                "وَاحِدٌ",
+                "waa ḥid",
+                "٦",
+                "سِتَّةٌ",
+                "sit tah"
+              ],
+              [
+                "٢",
+                "اثْنَانِ",
+                "ʔith naan",
+                "٧",
+                "سَبْعَةٌ",
+                "sab ʿah"
+              ],
+              [
+                "٣",
+                "ثَلَاثَةٌ",
+                "tha laa thah",
+                "٨",
+                "ثَمَانِيَةٌ",
+                "tha maa ni yah"
+              ],
+              [
+                "٤",
+                "أَرْبَعَةٌ",
+                "ʔar ba ʿah",
+                "٩",
+                "تِسْعَةٌ",
+                "tis ʿah"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Former der snyder",
+        "note": "stol ikke på det vestlige udseende",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "NUL ELLER FEM?",
+                "ar": "٠ · ٥",
+                "caption": "Prik = **nul**. Løkke = **fem**, ikke 0."
+              },
+              {
+                "title": "6 7 8 9",
+                "ar": "٦ · ٧ · ٨ · ٩",
+                "caption": "٦ ligner 7 = **seks**. V = **syv**. V på hovedet = **otte**."
+              },
+              {
+                "title": "TRE ELLER FIRE?",
+                "ar": "٣ · ٤",
+                "caption": "Tre tænder = **tre**. Krøllet, spejlvendt 3 = **fire**."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Læs et tal efter plads",
+        "note": "fra venstre mod højre",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Start til venstre",
+                "text": "Det første ciffer er den største plads."
+              },
+              {
+                "title": "Behold hvert ٠",
+                "text": "En prik er en tom plads: ١٠٠ er 100."
+              },
+              {
+                "title": "Skriv af i rækkefølge",
+                "text": "٣٥ = **35**, ikke 53. ٢٠٢٥ = **2025**."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ti og større",
+        "note": "11-19 = enhedsord + ʿashar; tierne ender på -uun",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "TI",
+                "ar": "عَشَرَةٌ",
+                "translit": "ʿa sha rah",
+                "caption": "10 = ١٠"
+              },
+              {
+                "title": "TYVE",
+                "ar": "عِشْرُونَ",
+                "translit": "ʿish ruun",
+                "caption": "20 · tredive: ثَلَاثُونَ"
+              },
+              {
+                "title": "HUNDREDE",
+                "ar": "مِائَةٌ",
+                "translit": "mi ʔah",
+                "caption": "100 = ١٠٠"
+              },
+              {
+                "title": "TUSIND",
+                "ar": "أَلْفٌ",
+                "translit": "ʔalf",
+                "caption": "1000 = ١٠٠٠"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sig det højt",
+        "note": "stop på hvert ord",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tæl højt:",
+            "text": "udelad tanween, og sig ة som h (**tha laa thah**). Telefonnumre og koder siges **ciffer for ciffer**; hvert ٠ er ṣifr."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Forveksling:",
+            "text": "13 er to ord (ثَلَاثَةَ عَشَرَ); 30 er ét ord, der ender på -uun (ثَلَاثُونَ)."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Øvelser.",
+    "exerciseIntro": "Syv korte øvelser. Sig hvert svar højt, og tjek det så med Lyt og lektionen.",
+    "exerciseTips": [
+      {
+        "title": "Sig det højt",
+        "text": "Cifre og ord hænger bedre fast, når du hører dig selv sige dem."
+      },
+      {
+        "title": "Dæk til og tjek",
+        "text": "Skjul svarkolonnen, svar, og sammenlign så."
+      },
+      {
+        "title": "Fra venstre mod højre",
+        "text": "Uanset hvordan teksten omkring løber, starter et tal ved sin venstre ende."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Navngiv hvert ciffer",
+        "method": "Læs en række cifre, sig hvert ciffers vestlige værdi, og sig så dets tælleord. Gå langsomt første gang, og tag så tid.",
+        "example": {
+          "ar": "٧",
+          "translit": "",
+          "note": "7 -- سَبْعَةٌ (sab ʿah)"
+        },
+        "contrast": {
+          "ar": "٦",
+          "translit": "",
+          "note": "6, ikke 7 -- det ligner bare et 7"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Sortér dem, der ligner hinanden",
+        "method": "Tag gruppen ٠, ٥, så ٦, ٧, ٨, ٩, så ٣, ٤. Sig højt, hvilken formhjælp der hører til hvert: prik, løkke, V, V på hovedet, tænder, krølle.",
+        "example": {
+          "ar": "٥",
+          "translit": "",
+          "note": "løkke = fem"
+        },
+        "contrast": {
+          "ar": "٠",
+          "translit": "",
+          "note": "prik = nul"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Cifre til vestligt tal",
+        "method": "Start til venstre, navngiv hver plads (tusinder, hundreder, tiere, enere), behold hvert ٠, og skriv de vestlige cifre i samme rækkefølge.",
+        "example": {
+          "ar": "٤٠٧",
+          "translit": "",
+          "note": "407 -- 4 hundreder, 0 tiere, 7 enere"
+        },
+        "contrast": {
+          "ar": "٤٠٧",
+          "translit": "",
+          "note": "IKKE 47 -- prikken holder tierpladsen"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Ciffer til ord",
+        "method": "Se på ét ciffer, sig dets tælleord højt, og stop på det. Tjek endelsen: tanween væk, ة som h.",
+        "example": {
+          "ar": "ثَلَاثَةٌ",
+          "translit": "tha laa thah",
+          "note": "٣ = 3"
+        },
+        "contrast": {
+          "ar": "ثَلَاثَةٌ",
+          "translit": "tha laa thatun",
+          "note": "NEJ -- sig ikke tanween, mens du tæller"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Ord til ciffer",
+        "method": "Læs ordet, find den første stavelse, og find det tilhørende ciffer. Par, du skal passe på: sab ʿah og tis ʿah, tha laa thah og tha maa ni yah.",
+        "example": {
+          "ar": "تِسْعَةٌ",
+          "translit": "tis ʿah",
+          "note": "٩ = 9"
+        },
+        "contrast": {
+          "ar": "سَبْعَةٌ",
+          "translit": "sab ʿah",
+          "note": "٧ = 7"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Ciffer for ciffer",
+        "method": "Læs en kode fra venstre mod højre, ét tælleord pr. ciffer, med en lille pause. Spring ingen ٠ over.",
+        "example": {
+          "ar": "٠٧٩",
+          "translit": "ṣifr, sab ʿah, tis ʿah",
+          "note": "0, 7, 9"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Tiere, 11-19, hundrede, tusind",
+        "method": "Match ord med tal. -uun betyder et tierord; et enhedsord efterfulgt af ʿa shar betyder 11 til 19.",
+        "example": {
+          "ar": "ثَلَاثُونَ",
+          "translit": "tha laa thuun",
+          "note": "30"
+        },
+        "contrast": {
+          "ar": "ثَلَاثَةَ عَشَرَ",
+          "translit": "tha laa tha ta ʿa shar",
+          "note": "13 -- to ord"
+        }
+      }
+    ],
+    "exerciseFooter": "Et tal læses fra sin venstre ende. Sig det, stop på hvert ord, og behold hver prik."
+  },
+  "cards": [
+    {
+      "id": "ch07-c001",
+      "front": {
+        "ar": "٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "0 -- nul. Cifret er en lille prik, ikke et punktum."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c002",
+      "front": {
+        "ar": "١",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "1 -- en. En almindelig, opretstående streg, tæt på bogstavet alif."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c003",
+      "front": {
+        "ar": "٢",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "2 -- to. En krogformet streg, lidt som et vestligt 2 lagt på siden."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c004",
+      "front": {
+        "ar": "٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "3 -- tre. Tre små tænder langs toppen."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c005",
+      "front": {
+        "ar": "٤",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "4 -- fire. En krøllet form som et spejlvendt 3."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c006",
+      "front": {
+        "ar": "٥",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "5 -- fem. Rund som et vestligt 0, men det er fem."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c007",
+      "front": {
+        "ar": "٦",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "6 -- seks. Det ligner et vestligt 7, men det er seks."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c008",
+      "front": {
+        "ar": "٧",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "7 -- syv. Formet som et V."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c009",
+      "front": {
+        "ar": "٨",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "8 -- otte. Formet som et V på hovedet."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c010",
+      "front": {
+        "ar": "٩",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "9 -- ni. Det ligner et vestligt 9."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c011",
+      "front": {
+        "ar": "",
+        "en": "Hvilket arabisk ciffer er 3?"
+      },
+      "back": {
+        "ar": "٣",
+        "en": "3 -- tre"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c012",
+      "front": {
+        "ar": "",
+        "en": "Hvilket arabisk ciffer er 4?"
+      },
+      "back": {
+        "ar": "٤",
+        "en": "4 -- fire"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c013",
+      "front": {
+        "ar": "",
+        "en": "Hvilket arabisk ciffer er 5? (Tip: det er rundt.)"
+      },
+      "back": {
+        "ar": "٥",
+        "en": "5 -- fem"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c014",
+      "front": {
+        "ar": "",
+        "en": "Hvilket arabisk ciffer er 6? (Tip: det ligner et 7.)"
+      },
+      "back": {
+        "ar": "٦",
+        "en": "6 -- seks"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c015",
+      "front": {
+        "ar": "",
+        "en": "Hvilket arabisk ciffer er 7? (Tip: et V.)"
+      },
+      "back": {
+        "ar": "٧",
+        "en": "7 -- syv"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c016",
+      "front": {
+        "ar": "",
+        "en": "Hvilket arabisk ciffer er 8? (Tip: et V på hovedet.)"
+      },
+      "back": {
+        "ar": "٨",
+        "en": "8 -- otte"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c017",
+      "front": {
+        "ar": "صِفْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٠",
+        "en": "0 -- nul"
+      },
+      "translit": "ṣifr",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c018",
+      "front": {
+        "ar": "وَاحِدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "١",
+        "en": "1 -- en"
+      },
+      "translit": "waa ḥid",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c019",
+      "front": {
+        "ar": "اثْنَانِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٢",
+        "en": "2 -- to"
+      },
+      "translit": "ʔith naan",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c020",
+      "front": {
+        "ar": "ثَلَاثَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٣",
+        "en": "3 -- tre"
+      },
+      "translit": "tha laa thah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c021",
+      "front": {
+        "ar": "أَرْبَعَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٤",
+        "en": "4 -- fire"
+      },
+      "translit": "ʔar ba ʿah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c022",
+      "front": {
+        "ar": "خَمْسَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٥",
+        "en": "5 -- fem"
+      },
+      "translit": "kham sah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c023",
+      "front": {
+        "ar": "سِتَّةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٦",
+        "en": "6 -- seks"
+      },
+      "translit": "sit tah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c024",
+      "front": {
+        "ar": "سَبْعَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٧",
+        "en": "7 -- syv"
+      },
+      "translit": "sab ʿah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c025",
+      "front": {
+        "ar": "ثَمَانِيَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٨",
+        "en": "8 -- otte"
+      },
+      "translit": "tha maa ni yah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c026",
+      "front": {
+        "ar": "تِسْعَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٩",
+        "en": "9 -- ni"
+      },
+      "translit": "tis ʿah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c027",
+      "front": {
+        "ar": "٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "صِفْرٌ",
+        "en": "nul. Det danske ord ciffer og de engelske ord zero og cipher kommer af dette ord."
+      },
+      "translit": "ṣifr",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c028",
+      "front": {
+        "ar": "١",
+        "en": ""
+      },
+      "back": {
+        "ar": "وَاحِدٌ",
+        "en": "en"
+      },
+      "translit": "waa ḥid",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c029",
+      "front": {
+        "ar": "٢",
+        "en": ""
+      },
+      "back": {
+        "ar": "اثْنَانِ",
+        "en": "to. Begynder med forbindelses-alif: start med et kort i, ʔith naan."
+      },
+      "translit": "ʔith naan",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c030",
+      "front": {
+        "ar": "٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَلَاثَةٌ",
+        "en": "tre. Når du tæller højt, ender det på h, ikke t."
+      },
+      "translit": "tha laa thah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c031",
+      "front": {
+        "ar": "٤",
+        "en": ""
+      },
+      "back": {
+        "ar": "أَرْبَعَةٌ",
+        "en": "fire"
+      },
+      "translit": "ʔar ba ʿah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c032",
+      "front": {
+        "ar": "٥",
+        "en": ""
+      },
+      "back": {
+        "ar": "خَمْسَةٌ",
+        "en": "fem"
+      },
+      "translit": "kham sah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c033",
+      "front": {
+        "ar": "٦",
+        "en": ""
+      },
+      "back": {
+        "ar": "سِتَّةٌ",
+        "en": "seks. Shaddah fordobler t'et."
+      },
+      "translit": "sit tah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c034",
+      "front": {
+        "ar": "٧",
+        "en": ""
+      },
+      "back": {
+        "ar": "سَبْعَةٌ",
+        "en": "syv"
+      },
+      "translit": "sab ʿah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c035",
+      "front": {
+        "ar": "٨",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَمَانِيَةٌ",
+        "en": "otte"
+      },
+      "translit": "tha maa ni yah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c036",
+      "front": {
+        "ar": "٩",
+        "en": ""
+      },
+      "back": {
+        "ar": "تِسْعَةٌ",
+        "en": "ni"
+      },
+      "translit": "tis ʿah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c037",
+      "front": {
+        "ar": "١٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "عَشَرَةٌ",
+        "en": "ti. Når du tæller højt, ender det på h."
+      },
+      "translit": "ʿa sha rah",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c038",
+      "front": {
+        "ar": "٢٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "عِشْرُونَ",
+        "en": "tyve. Sit eget ord, der ender på -uun."
+      },
+      "translit": "ʿish ruun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c039",
+      "front": {
+        "ar": "٣٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَلَاثُونَ",
+        "en": "tredive. Enhedsord + -uun. Ikke 13."
+      },
+      "translit": "tha laa thuun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c040",
+      "front": {
+        "ar": "١٠٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "مِائَةٌ",
+        "en": "hundrede. Alif efter meem er stum."
+      },
+      "translit": "mi ʔah",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c041",
+      "front": {
+        "ar": "١٠٠٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "أَلْفٌ",
+        "en": "tusind."
+      },
+      "translit": "ʔalf",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c042",
+      "front": {
+        "ar": "١١",
+        "en": ""
+      },
+      "back": {
+        "ar": "أَحَدَ عَشَرَ",
+        "en": "elleve. Egen form + ʿashar."
+      },
+      "translit": "ʔa ḥa da ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c043",
+      "front": {
+        "ar": "١٢",
+        "en": ""
+      },
+      "back": {
+        "ar": "اثْنَا عَشَرَ",
+        "en": "tolv. Egen form + ʿashar."
+      },
+      "translit": "ʔith naa ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c044",
+      "front": {
+        "ar": "١٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَلَاثَةَ عَشَرَ",
+        "en": "tretten. Enhedsord + ʿashar; ة siges t, fordi der følger en vokal."
+      },
+      "translit": "tha laa tha ta ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c045",
+      "front": {
+        "ar": "ثَلَاثَةَ عَشَرَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "١٣",
+        "en": "13 -- to ord (enhedsord + ʿashar). Forveksl det ikke med 30."
+      },
+      "translit": "tha laa tha ta ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c046",
+      "front": {
+        "ar": "ثَلَاثُونَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٣٠",
+        "en": "30 -- ét ord, der ender på -uun. Forveksl det ikke med 13."
+      },
+      "translit": "tha laa thuun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c047",
+      "front": {
+        "ar": "خَمْسَةٌ وَعِشْرُونَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٢٥",
+        "en": "25 -- Arabisk siger 'fem og tyve': enerne kommer først."
+      },
+      "translit": "kham sa tun wa ʿish ruun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c048",
+      "front": {
+        "ar": "",
+        "en": "Hvilken vej løber cifrene i et tal?"
+      },
+      "back": {
+        "ar": "٣٥",
+        "en": "Fra venstre mod højre, selv om bogstaver løber fra højre mod venstre. Dette tal er 35, ikke 53."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c049",
+      "front": {
+        "ar": "٢٠٢٥",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "2025 -- plads for plads fra venstre: 2 tusinder, 0 hundreder, 2 tiere, 5 enere."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c050",
+      "front": {
+        "ar": "٤٠٧",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "407 -- ٠ holder tierpladsen tom. Uden det ville du have 47."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c051",
+      "front": {
+        "ar": "١٠٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "100 -- hvert ٠ er en tom plads. 10 har én prik, 100 har to, 1.000 har tre."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c052",
+      "front": {
+        "ar": "ثَلَاثَةٌ",
+        "en": "Hvordan siges ordet for tre, når du tæller højt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "tha laa thah -- stop gør den sidste ة til et blødt h."
+      },
+      "translit": "tha laa thah",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c053",
+      "front": {
+        "ar": "٠٧٩",
+        "en": ""
+      },
+      "back": {
+        "ar": "صِفْرٌ سَبْعَةٌ تِسْعَةٌ",
+        "en": "Ciffer for ciffer, fra venstre mod højre: nul, syv, ni. Spring ikke ٠ over."
+      },
+      "translit": "ṣifr, sab ʿah, tis ʿah",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:digit-by-digit"
+    },
+    {
+      "id": "ch07-c054",
+      "front": {
+        "ar": "بَابٌ ٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dør, tre: læs ordet, stop, og sig så cifret som et tælleord."
+      },
+      "translit": "baab, tha laa thah",
+      "tags": [
+        "label"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch07-c055",
+      "front": {
+        "ar": "",
+        "en": "Hvilket er størst, ٤٧ eller ٧٤? Hvordan sammenligner du tal?"
+      },
+      "back": {
+        "ar": "",
+        "en": "٧٤ (74). Flere cifre betyder større; med lige mange cifre sammenligner du fra venstre: 7 tiere slår 4 tiere."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch07-q001",
+      "prompt": {
+        "en": "Hvilket tal er dette ciffer?",
+        "ar": "٧"
+      },
+      "options": [
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "7"
+        },
+        {
+          "en": "8"
+        }
+      ],
+      "correct": 2,
+      "explanation": "٧ er formet som et V: syv. ٦ ligner et vestligt 7, men er seks, og ٨ er V'et på hovedet.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q002",
+      "prompt": {
+        "en": "Hvilket ciffer er nul?"
+      },
+      "options": [
+        {
+          "ar": "٥"
+        },
+        {
+          "ar": "٠"
+        },
+        {
+          "ar": "١"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Nul er den lille prik ٠. Den runde løkke ٥ er fem, og ١ er en almindelig, opretstående streg.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q003",
+      "prompt": {
+        "en": "Løkken ٥ ligner et vestligt 0. Hvad betyder den?"
+      },
+      "options": [
+        {
+          "en": "0"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "9"
+        }
+      ],
+      "correct": 1,
+      "explanation": "٥ er fem. Læs det ikke som nul: nul er prikken ٠.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q004",
+      "prompt": {
+        "en": "Hvilket arabisk ciffer ligner et vestligt 7, men betyder seks?"
+      },
+      "options": [
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٩"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 3,
+      "explanation": "٦ er seks. Det V-formede, ٧, er syv.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q005",
+      "prompt": {
+        "en": "Hvilket ciffer er V'et på hovedet?"
+      },
+      "options": [
+        {
+          "ar": "٦"
+        },
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٩"
+        }
+      ],
+      "correct": 2,
+      "explanation": "٨ er V'et på hovedet: otte. ٧ er V'et: syv.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q006",
+      "prompt": {
+        "en": "Hvilket ciffer har tre små tænder langs toppen?"
+      },
+      "options": [
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٤"
+        },
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٥"
+        }
+      ],
+      "correct": 2,
+      "explanation": "٣ har tre små tænder. ٤ er den krøllede form som et spejlvendt 3.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q007",
+      "prompt": {
+        "en": "Hvilket ciffer er fire?"
+      },
+      "options": [
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٤"
+        },
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٥"
+        }
+      ],
+      "correct": 1,
+      "explanation": "٤ er den krøllede, spejlvendte 3-form. ٣ har tre tænder langs toppen, og ٥ er en rund løkke.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q008",
+      "prompt": {
+        "en": "Find det, der ikke passer ind: hvilket symbol er et vestligt ciffer og ikke et arabisk?"
+      },
+      "options": [
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "en": "9"
+        },
+        {
+          "ar": "٠"
+        }
+      ],
+      "correct": 2,
+      "explanation": "9 er det vestlige ciffer. ٣, ٨ og ٠ er arabiske cifre.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q009",
+      "prompt": {
+        "en": "Hvilket ciffer er den almindelige, opretstående streg, der ligner bogstavet alif?"
+      },
+      "options": [
+        {
+          "ar": "١"
+        },
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٤"
+        },
+        {
+          "ar": "٩"
+        }
+      ],
+      "correct": 0,
+      "explanation": "١ er en almindelig, opretstående streg. Sammenhængen viser, at det er et ciffer: det står blandt andre cifre, ikke inde i et ord.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q010",
+      "prompt": {
+        "en": "Hvordan læses dette tal?",
+        "ar": "٣٥"
+      },
+      "options": [
+        {
+          "en": "53"
+        },
+        {
+          "en": "35"
+        },
+        {
+          "en": "305"
+        },
+        {
+          "en": "350"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Cifrene løber fra venstre mod højre: 3 til venstre er tiercifret, 5 er enercifret. 35.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q011",
+      "prompt": {
+        "en": "Hvordan læses dette tal?",
+        "ar": "٢٠٢٥"
+      },
+      "options": [
+        {
+          "en": "2052"
+        },
+        {
+          "en": "5202"
+        },
+        {
+          "en": "2025"
+        },
+        {
+          "en": "2502"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Læs fra venstre: 2 tusinder, 0 hundreder, 2 tiere, 5 enere. 2025.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q012",
+      "prompt": {
+        "en": "Bogstaver løber fra højre mod venstre. I hvilken retning løber cifrene i et tal?"
+      },
+      "options": [
+        {
+          "en": "Fra højre mod venstre, ligesom bogstaverne"
+        },
+        {
+          "en": "Fra venstre mod højre"
+        },
+        {
+          "en": "Oppefra og ned"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tal skrives og læses fra venstre mod højre, med den største plads til venstre.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q013",
+      "prompt": {
+        "en": "Hvilken værdi har dette tal?",
+        "ar": "١٠٠"
+      },
+      "options": [
+        {
+          "en": "1"
+        },
+        {
+          "en": "10"
+        },
+        {
+          "en": "100"
+        },
+        {
+          "en": "1000"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ét ciffer 1 efterfulgt af to prikker: 100. Hvert ٠ holder en plads.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q014",
+      "prompt": {
+        "en": "Hvordan læses dette tal?",
+        "ar": "٤٠٧"
+      },
+      "options": [
+        {
+          "en": "47"
+        },
+        {
+          "en": "407"
+        },
+        {
+          "en": "470"
+        },
+        {
+          "en": "4007"
+        }
+      ],
+      "correct": 1,
+      "explanation": "4 hundreder, 0 tiere, 7 enere. ٠ holder den tomme tierplads, så det er ikke 47.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q015",
+      "prompt": {
+        "en": "Hvad gør et ٠ midt i et tal?"
+      },
+      "options": [
+        {
+          "en": "Det holder en tom plads, som i 407"
+        },
+        {
+          "en": "Det er et punktum, der afslutter tallet"
+        },
+        {
+          "en": "Det gør tallet mindre"
+        },
+        {
+          "en": "Det springes over, når man læser"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et nul holder en plads. Springer du det over, bliver ٤٠٧ (407) til 47.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q016",
+      "prompt": {
+        "en": "Hvilket ciffer er dette ord?",
+        "ar": "ثَلَاثَةٌ"
+      },
+      "options": [
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ثَلَاثَةٌ er tre. ثَمَانِيَةٌ (otte) begynder også med ث, så tjek den anden stavelse: laa for tre, maa for otte.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q017",
+      "prompt": {
+        "en": "Hvilket ciffer er dette ord?",
+        "ar": "سِتَّةٌ"
+      },
+      "options": [
+        {
+          "ar": "٥"
+        },
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٦"
+        },
+        {
+          "ar": "٩"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سِتَّةٌ er seks: sit tah, med shaddah på ت. سَبْعَةٌ (syv) har en ʿayn.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q018",
+      "prompt": {
+        "en": "Hvilket ciffer er dette ord?",
+        "ar": "تِسْعَةٌ"
+      },
+      "options": [
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٩"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 2,
+      "explanation": "تِسْعَةٌ (tis ʿah) er ni. سَبْعَةٌ (sab ʿah) er syv; begge ender på ʿah, så tjek første del.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q019",
+      "prompt": {
+        "en": "Hvilket ord er dette ciffer?",
+        "ar": "٥"
+      },
+      "options": [
+        {
+          "ar": "خَمْسَةٌ"
+        },
+        {
+          "ar": "خَمْسُونَ"
+        },
+        {
+          "ar": "سِتَّةٌ"
+        },
+        {
+          "ar": "سَبْعَةٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "٥ er خَمْسَةٌ (kham sah). خَمْسُونَ (kham suun) er halvtreds, et andet ord.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q020",
+      "prompt": {
+        "en": "Hvilket ord er dette ciffer?",
+        "ar": "٢"
+      },
+      "options": [
+        {
+          "ar": "ثَلَاثَةٌ"
+        },
+        {
+          "ar": "اثْنَانِ"
+        },
+        {
+          "ar": "عِشْرُونَ"
+        },
+        {
+          "ar": "وَاحِدٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "٢ er اثْنَانِ (ʔith naan). عِشْرُونَ er tyve.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q021",
+      "prompt": {
+        "en": "Find det, der ikke passer ind: hvilket ord ligger ikke mellem nul og ti?"
+      },
+      "options": [
+        {
+          "ar": "وَاحِدٌ"
+        },
+        {
+          "ar": "سَبْعَةٌ"
+        },
+        {
+          "ar": "عِشْرُونَ"
+        },
+        {
+          "ar": "خَمْسَةٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "عِشْرُونَ (ʿish ruun) er tyve. De andre er en, syv og fem.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q022",
+      "prompt": {
+        "en": "Hvordan siges dette ord, når du tæller højt?",
+        "ar": "ثَلَاثَةٌ"
+      },
+      "options": [
+        {
+          "en": "tha laa thah"
+        },
+        {
+          "en": "tha laa thatun"
+        },
+        {
+          "en": "tha laa thaa"
+        },
+        {
+          "en": "tha laa th"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stop fjerner tanween og gør ة til et blødt h: tha laa thah.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q023",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "سِتَّةٌ"
+      },
+      "options": [
+        {
+          "en": "sit tah"
+        },
+        {
+          "en": "si ta tah"
+        },
+        {
+          "en": "sit tun"
+        },
+        {
+          "en": "sit"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Shaddah fordobler t'et: sit-tah. Når du tæller højt, er ة h, og tanween falder væk.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q024",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "أَرْبَعَةٌ"
+      },
+      "options": [
+        {
+          "en": "ʔar ba ʔah"
+        },
+        {
+          "en": "ʔar ba ʿa tun"
+        },
+        {
+          "en": "ʔar bah"
+        },
+        {
+          "en": "ʔar ba ʿah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Den tredje stavelse har en ʿayn (ع), ikke en hamzah: ʔar-ba-ʿah. Når du tæller højt, er ة h.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q025",
+      "prompt": {
+        "en": "Hvorfor siges ثَلَاثَةٌ med et h til sidst, når du tæller højt?"
+      },
+      "options": [
+        {
+          "ar": "When you stop on a word, the final ة is said as h"
+        },
+        {
+          "ar": "The letter ة is always an h"
+        },
+        {
+          "en": "Tanween tilføjer et h"
+        },
+        {
+          "ar": "The ة is said h only when another word follows"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stop gør ة til h. Når du læser videre til et andet ord, siges det t (som i 13: tha laa tha ta ʿa shar).",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q026",
+      "prompt": {
+        "en": "Hvilket tal er dette ord?",
+        "ar": "ثَلَاثُونَ"
+      },
+      "options": [
+        {
+          "en": "3"
+        },
+        {
+          "en": "13"
+        },
+        {
+          "en": "30"
+        },
+        {
+          "en": "300"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Endelsen -uun markerer tierne: ثَلَاثُونَ (tha laa thuun) er 30. Tretten er de to ord ثَلَاثَةَ عَشَرَ.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q027",
+      "prompt": {
+        "en": "Hvilket tal er dette udtryk?",
+        "ar": "ثَلَاثَةَ عَشَرَ"
+      },
+      "options": [
+        {
+          "en": "31"
+        },
+        {
+          "en": "13"
+        },
+        {
+          "en": "30"
+        },
+        {
+          "en": "3"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Enhedsord + ʿashar giver 13. Det enkelte ord med -uun ville være 30.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q028",
+      "prompt": {
+        "en": "Hvilket tal er dette ord?",
+        "ar": "عِشْرُونَ"
+      },
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "12"
+        },
+        {
+          "en": "20"
+        },
+        {
+          "en": "200"
+        }
+      ],
+      "correct": 2,
+      "explanation": "عِشْرُونَ (ʿish ruun) er tyve, det første af -uun-ordene.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q029",
+      "prompt": {
+        "en": "Hvilket tal er dette ord?",
+        "ar": "سَبْعُونَ"
+      },
+      "options": [
+        {
+          "en": "7"
+        },
+        {
+          "en": "17"
+        },
+        {
+          "en": "70"
+        },
+        {
+          "en": "700"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سَبْعُونَ (sab ʿuun) er halvfjerds: endelsen -uun er tegnet på tierne.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q030",
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "مِائَةٌ"
+      },
+      "options": [
+        {
+          "en": "maa ʔah"
+        },
+        {
+          "en": "mi ʔah"
+        },
+        {
+          "en": "mi aa ʔah"
+        },
+        {
+          "en": "mi ʔa tun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif efter meem er stum, en stavemærkværdighed. Sig mi-ʔah; når du tæller højt, er ة h.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q031",
+      "prompt": {
+        "en": "Hvilket tal er dette ord?",
+        "ar": "أَلْفٌ"
+      },
+      "options": [
+        {
+          "en": "10"
+        },
+        {
+          "en": "100"
+        },
+        {
+          "en": "1000"
+        },
+        {
+          "en": "10000"
+        }
+      ],
+      "correct": 2,
+      "explanation": "أَلْفٌ (ʔalf) er tusind. مِائَةٌ er hundrede.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q032",
+      "prompt": {
+        "en": "Hvilket tal er dette udtryk?",
+        "ar": "خَمْسَةٌ وَعِشْرُونَ"
+      },
+      "options": [
+        {
+          "en": "52"
+        },
+        {
+          "en": "25"
+        },
+        {
+          "en": "205"
+        },
+        {
+          "en": "502"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Arabisk sætter enerne først: 'fem og tyve' er 25.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q033",
+      "prompt": {
+        "en": "Hvilke cifre er disse ord, sagt ét ad gangen?",
+        "ar": "صِفْرٌ سَبْعَةٌ تِسْعَةٌ"
+      },
+      "options": [
+        {
+          "ar": "٠٧٩"
+        },
+        {
+          "ar": "٧٩"
+        },
+        {
+          "ar": "٠٩٧"
+        },
+        {
+          "ar": "٧٠٩"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nul, syv, ni i rækkefølge er ٠٧٩. Behold det første ṣifr og rækkefølgen.",
+      "source": "lesson:digit-by-digit"
+    },
+    {
+      "id": "ch07-q034",
+      "prompt": {
+        "en": "Hvis du læser 2025 ciffer for ciffer, hvilke to ord kommer først?",
+        "ar": "٢٠٢٥"
+      },
+      "options": [
+        {
+          "en": "ʔith naan, ṣifr"
+        },
+        {
+          "en": "ṣifr, ʔith naan"
+        },
+        {
+          "en": "ʔith naan, ʔalf"
+        },
+        {
+          "en": "ʔalf, ʔith naan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det første ciffer er 2 (ʔith naan), det andet er prikken ٠ (ṣifr).",
+      "source": "lesson:digit-by-digit"
+    },
+    {
+      "id": "ch07-q035",
+      "prompt": {
+        "en": "Læs etiketten: hvilket tælleord følger efter بَابٌ?",
+        "ar": "بَابٌ ٣"
+      },
+      "options": [
+        {
+          "ar": "اثْنَانِ"
+        },
+        {
+          "ar": "ثَلَاثَةٌ"
+        },
+        {
+          "ar": "ثَلَاثُونَ"
+        },
+        {
+          "ar": "ثَمَانِيَةٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Cifret ٣ er ثَلَاثَةٌ (tha laa thah). ثَلَاثُونَ ville være 30, og ثَمَانِيَةٌ er otte.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch07-q036",
+      "prompt": {
+        "en": "Hvilket af disse er det største tal?"
+      },
+      "options": [
+        {
+          "ar": "٩٠"
+        },
+        {
+          "ar": "٧٤"
+        },
+        {
+          "ar": "١٠٥"
+        },
+        {
+          "ar": "٨٨"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Flere cifre betyder større: ١٠٥ har tre cifre (105); de andre har kun to (90, 74, 88).",
+      "source": "lesson:left-to-right"
+    }
+  ]
+}

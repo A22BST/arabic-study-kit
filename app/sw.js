@@ -1,5 +1,5 @@
-const CACHE = 'ask-v1-20261223-1';
-const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+const CACHE = 'ask-v1-20261223-2';
+const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/i18n.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];

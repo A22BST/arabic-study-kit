@@ -1,0 +1,2571 @@
+{
+  "chapter": 3,
+  "title": "Lange vokaler",
+  "lesson": {
+    "intro": "Når du har læst dette kapitel, kan du læse de tre lange vokaler aa, uu og ii, skelne dem fra konsonanterne w og y og fra lydene aw og ay, og holde hver af dem i den rigtige længde.",
+    "sections": [
+      {
+        "id": "short-and-long",
+        "heading": "Kort og lang: den samme vokal i to længder",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Du kender allerede de tre korte vokaltegn: fatḥah (a), ḍammah (u) og kasrah (i). En kort vokal er hurtig: tæl den som **ét slag**, som ét tryk med en finger på et bord. Arabisk har også tre **lange vokaler**. En lang vokal er den samme lyd holdt i cirka **to slag**, som to tryk uden pause i lyden."
+          },
+          {
+            "type": "text",
+            "text": "En lang vokal skrives med et kort vokaltegn på et bogstav **plus et støttebogstav** lige efter det: alif ا, waaw و eller yaaʔ ي. I translitteration skriver vi de lange vokaler som aa, uu og ii."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Kort tegn",
+              "Støttebogstav",
+              "Lang vokal",
+              "Dansk sammenligning"
+            ],
+            "rows": [
+              [
+                "fatḥah (a)",
+                "alif ا",
+                "aa",
+                "kort: a i kat. Lang: a i far, holdt cirka dobbelt så længe"
+              ],
+              [
+                "ḍammah (u)",
+                "waaw و",
+                "uu",
+                "kort: en kort udgave af u i sur. Lang: u i sur eller du"
+              ],
+              [
+                "kasrah (i)",
+                "yaaʔ ي",
+                "ii",
+                "kort: en kort udgave af vokalen i ti. Lang: vokalen i ti eller vi"
+              ]
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH + ALIF",
+                "kicker": "a -> aa",
+                "arFrom": "بَ",
+                "ar": "بَا",
+                "translit": "baa",
+                "caption": "ba (1 slag) -> **baa (2 slag)**",
+                "note": "Alif har ikke noget eget vokaltegn."
+              },
+              {
+                "title": "ḌAMMAH + WAAW",
+                "kicker": "u -> uu",
+                "arFrom": "بُ",
+                "ar": "بُو",
+                "translit": "buu",
+                "caption": "bu (1 slag) -> **buu (2 slag)**",
+                "note": "Waaw har ikke noget eget vokaltegn."
+              },
+              {
+                "title": "KASRAH + YAAʔ",
+                "kicker": "i -> ii",
+                "arFrom": "بِ",
+                "ar": "بِي",
+                "translit": "bii",
+                "caption": "bi (1 slag) -> **bii (2 slag)**",
+                "note": "Yaaʔ har ikke noget eget vokaltegn."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Parringen er fast: fatḥah hører sammen med alif, ḍammah med waaw, kasrah med yaaʔ. Kun disse matchende par giver en lang vokal. Tryk på Lyt på hvert kort og sammenlign versionen med ét slag og versionen med to slag."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At forkorte en lang vokal. Læs بَابٌ (dør) som baa bun med et holdt 'baa', ikke 'ba bun'. På arabisk hører længden til ordet."
+          }
+        ]
+      },
+      {
+        "id": "matching-pairs",
+        "heading": "Sådan læser du en lang vokal inde i et ord",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "I et ord skrives støttebogstavet, men det **udtales ikke som en selvstændig lyd**. Det har **intet eget tegn**, og det er **ikke en selvstændig konsonant**: det forlænger kun vokalen på bogstavet før det. I نُورٌ (lys) siger du ikke 'nu-wur'. ن har ḍammah, و har ingenting, og sammen danner de én lang stavelse: nuu run."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LANG AA",
+                "kicker": "fatḥah + alif",
+                "rows": [
+                  {
+                    "label": "dør",
+                    "ar": "بَابٌ",
+                    "translit": "baa bun"
+                  },
+                  {
+                    "label": "ild",
+                    "ar": "نَارٌ",
+                    "translit": "naa run"
+                  },
+                  {
+                    "label": "studerende",
+                    "ar": "طَالِبٌ",
+                    "translit": "ṭaa li bun"
+                  }
+                ]
+              },
+              {
+                "title": "LANG UU",
+                "kicker": "ḍammah + waaw",
+                "rows": [
+                  {
+                    "label": "lys",
+                    "ar": "نُورٌ",
+                    "translit": "nuu run"
+                  },
+                  {
+                    "label": "marked",
+                    "ar": "سُوقٌ",
+                    "translit": "suu qun"
+                  },
+                  {
+                    "label": "sult",
+                    "ar": "جُوعٌ",
+                    "translit": "juu ʿun"
+                  }
+                ]
+              },
+              {
+                "title": "LANG II",
+                "kicker": "kasrah + yaaʔ",
+                "rows": [
+                  {
+                    "label": "stor",
+                    "ar": "كَبِيرٌ",
+                    "translit": "ka bii run"
+                  },
+                  {
+                    "label": "figen",
+                    "ar": "تِينٌ",
+                    "translit": "tii nun"
+                  },
+                  {
+                    "label": "langt væk",
+                    "ar": "بَعِيدٌ",
+                    "translit": "ba ʿii dun"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Den lange vokal sidder inde i en stavelse, så du kan læse den som én blok. كَبِيرٌ er ka · bii · run: den midterste stavelse er den lange og holdes i to slag. Endelsen -un er den tanween, du allerede kender."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse støttebogstavet som en konsonant, for eksempel نُورٌ som 'nu-wur' eller كَبِيرٌ som 'ka-bi-yur'. Når bogstavet ikke har noget tegn, giver det længde, ikke en ny lyd."
+          }
+        ]
+      },
+      {
+        "id": "three-step-test",
+        "heading": "Tretrinstesten: lang vokal eller konsonant?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Waaw og yaaʔ har to liv. De kan være lange vokaler (dette kapitel), og de kan være almindelige **konsonanter**: en konsonant er et bogstav med sin egen vokal, som w i engelsk water (و) og j i ja (ي). Alif er enklere: midt i et ord forlænger den altid kun en fatḥah, og dens specialtilfælde først og sidst i et ord kommer i et senere afsnit. Hver gang du møder و eller ي inde i et ord, så brug denne test."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "1. Find",
+                "text": "Find et ا, و eller ي, der står efter et andet bogstav."
+              },
+              {
+                "title": "2. Se tilbage",
+                "text": "Har bogstavet før det den matchende vokal? Fatḥah før ا, ḍammah før و, kasrah før ي."
+              },
+              {
+                "title": "3. Se på det",
+                "text": "Intet tegn på selve bogstavet: **lang vokal**. Egen vokal: **konsonant**. Sukuun efter fatḥah: **diftong** (se nedenfor)."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Her er testen på fire ord."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Ord",
+              "Bogstavet før",
+              "Selve bogstavet",
+              "Resultat"
+            ],
+            "rows": [
+              [
+                "نُورٌ",
+                "ḍammah før و: match",
+                "و har intet tegn",
+                "lang **uu**: nuu run"
+              ],
+              [
+                "وَلَدٌ",
+                "و er det første bogstav",
+                "و har sin egen fatḥah",
+                "konsonant **w**: wa la dun (dreng)"
+              ],
+              [
+                "طَوِيلٌ",
+                "و: fatḥah før, intet match. ي: kasrah før, match",
+                "و har sin egen kasrah. ي har intet tegn",
+                "konsonant w + lang **ii**: ṭa wii lun (høj)"
+              ],
+              [
+                "يَوْمٌ",
+                "ي er det første bogstav. و: fatḥah før",
+                "ي har sin egen fatḥah. و har sukuun",
+                "konsonant y + diftong **aw**: yaw mun (dag)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At tro, at alle و og ي er lange. Testen kræver både en matchende vokal før bogstavet og intet tegn på selve bogstavet. I طَوِيلٌ har و sin egen kasrah, så det er konsonanten w; kun ي er langt."
+          }
+        ]
+      },
+      {
+        "id": "waaw-yaa-consonants",
+        "heading": "Waaw og yaaʔ som konsonanter",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Når و eller ي har sin egen fatḥah, ḍammah eller kasrah, er det en almindelig konsonant, og du læser den med den vokal: wa, wu, wi, ya, yu, yi. En konsonant w eller y har **altid sit eget vokaltegn**; et støttebogstav til en lang vokal har aldrig. De to slags står ofte side om side: وُجُودٌ begynder med en konsonant و (wu) og har et langt و (juu) i midten."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "W I BEGYNDELSEN",
+                "ar": "وَلَدٌ",
+                "translit": "wa la dun",
+                "caption": "dreng",
+                "note": "و har sin egen fatḥah: konsonant w."
+              },
+              {
+                "title": "Y I BEGYNDELSEN",
+                "ar": "يَدٌ",
+                "translit": "ya dun",
+                "caption": "hånd",
+                "note": "ي har sin egen fatḥah: konsonant y."
+              },
+              {
+                "title": "KONSONANT + LANG AA",
+                "ar": "وَاحِدٌ",
+                "translit": "waa ḥi dun",
+                "caption": "én",
+                "note": "wa + alif = waa. و er konsonanten, alif er den lange vokal."
+              },
+              {
+                "title": "TO WAAW",
+                "ar": "وُجُودٌ",
+                "translit": "wu juu dun",
+                "caption": "eksistens",
+                "note": "Første و har ḍammah: wu. Andet و står uden tegn efter ḍammah: lang uu."
+              },
+              {
+                "title": "WAAW OG DEREFTER LANG II",
+                "ar": "طَوِيلٌ",
+                "translit": "ṭa wii lun",
+                "caption": "høj, lang",
+                "note": "و har kasrah: wi. ي står uden tegn efter kasrah: lang ii."
+              },
+              {
+                "title": "Y + LANG AA",
+                "ar": "يَسَارٌ",
+                "translit": "ya saa run",
+                "caption": "venstre (side)",
+                "note": "ya, og så giver alif lang aa."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Hurtigt tjek:",
+            "text": "Se på selve støttebogstavet. Et tegn på det betyder konsonant. Intet tegn og en matchende vokal før det betyder lang vokal."
+          }
+        ]
+      },
+      {
+        "id": "diphthongs",
+        "heading": "Diftonger: aw og ay",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En **diftong** er en vokal, der glider over i en w- eller y-lyd inde i én stavelse. Arabisk har to: **aw** og **ay**. De skrives med en fatḥah og derefter و eller ي **med en sukuun** (den lille cirkel, der betyder 'ingen vokal her'). Sukuun fortæller dig, at bogstavet ikke får nogen vokal og ikke forlænger noget."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "FATḤAH + WAAW MED SUKUUN",
+                "kicker": "aw",
+                "ar": "بَوْ",
+                "translit": "baw",
+                "caption": "tæt på ow i engelsk cow",
+                "note": "Start med et kort a og glid over i w, i én stavelse. Tryk på Lyt."
+              },
+              {
+                "title": "FATḤAH + YAAʔ MED SUKUUN",
+                "kicker": "ay",
+                "ar": "بَيْ",
+                "translit": "bay",
+                "caption": "tæt på ej i hej, sagt kort og klart",
+                "note": "Start med et kort a og glid over i y. Ikke det samme som den lange ii. Tryk på Lyt."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AW",
+                "ar": "يَوْمٌ",
+                "translit": "yaw mun",
+                "caption": "dag"
+              },
+              {
+                "title": "AW",
+                "ar": "لَوْنٌ",
+                "translit": "law nun",
+                "caption": "farve"
+              },
+              {
+                "title": "AY",
+                "ar": "بَيْتٌ",
+                "translit": "bay tun",
+                "caption": "hus"
+              },
+              {
+                "title": "AY",
+                "ar": "عَيْنٌ",
+                "translit": "ʿay nun",
+                "caption": "øje"
+              },
+              {
+                "title": "AY",
+                "ar": "لَيْلٌ",
+                "translit": "lay lun",
+                "caption": "nat"
+              },
+              {
+                "title": "AY",
+                "ar": "سَيْفٌ",
+                "translit": "say fun",
+                "caption": "sværd"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sammenlign lange vokaler med diftonger. Tegnene afgør det: et bart støttebogstav efter den matchende vokal er langt; et støttebogstav med sukuun efter fatḥah er en diftong."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Lang vokal",
+              "Diftong"
+            ],
+            "rows": [
+              [
+                "بُو buu",
+                "بَوْ baw"
+              ],
+              [
+                "بِي bii",
+                "بَيْ bay"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse بَيْتٌ som 'bii tun'. En lang ii kræver en kasrah før et bart ي. Her har bogstavet før fatḥah, og ي har sukuun, så det er bay tun."
+          }
+        ]
+      },
+      {
+        "id": "alif-start-and-end",
+        "heading": "Alif først og alif maqṣuurah til sidst",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Alif først.** En lang vokal har brug for et bogstav foran sig, som den kan forlænge, så en alif helt først i et ord aldrig er en lang vokal. Det har sit eget korte vokaltegn, og du læser den vokal kort. اِبْنٌ (søn) læses ʔib nun: kasrah under alif giver et kort i, derefter ب med sukuun. ʔ er det lille hak i halsen fra kapitel 1: et ord, der begynder med en vokallyd, begynder med det (engelsk gør det samme i 'uh-oh'). Kapitel 4 og 6 forklarer disse indledende alif'er ordentligt; indtil videre skal du bare huske, at ingen lang vokal kan begynde et ord."
+          },
+          {
+            "type": "text",
+            "text": "**Alif maqṣuurah til sidst.** I slutningen af nogle ord ser du ى. Det ligner yaaʔ, men har **ingen prikker**, og det hedder alif maqṣuurah. Efter en fatḥah læses det som lang **aa**, præcis som en alif. Et **prikket** ي efter en kasrah er stadig ii. Kapitel 4 gennemgår bogstaver, der ligner hinanden, fuldt ud; her behøver du kun den grundlæggende regel."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "UDEN PRIKKER ى = AA",
+                "ar": "عَلَى",
+                "translit": "ʿa laa",
+                "caption": "på"
+              },
+              {
+                "title": "UDEN PRIKKER ى = AA",
+                "ar": "مَتَى",
+                "translit": "ma taa",
+                "caption": "hvornår"
+              },
+              {
+                "title": "UDEN PRIKKER ى = AA",
+                "ar": "مَشَى",
+                "translit": "ma shaa",
+                "caption": "han gik"
+              },
+              {
+                "title": "MED PRIKKER ي = II",
+                "ar": "فِي",
+                "translit": "fii",
+                "caption": "i",
+                "note": "Kasrah + yaaʔ med prikker: lang ii, ikke aa."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At læse et ى uden prikker til sidst som ii, fordi det ligner ي. Efter en fatḥah er det aa: عَلَى er ʿa laa, ikke 'ʿa lii'."
+          }
+        ]
+      },
+      {
+        "id": "length-and-meaning",
+        "heading": "Længde ændrer betydningen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Længde er ikke pynt. To ord kan kun adskille sig ved en kort eller en lang vokal og betyde noget forskelligt. Sig hvert par højt og tæl ét eller to slag på den markerede stavelse."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "KORT A",
+                "ar": "جَمَلٌ",
+                "translit": "ja ma lun",
+                "caption": "kamel",
+                "note": "Midterste stavelse: ét slag."
+              },
+              {
+                "title": "LANG AA",
+                "ar": "جَمَالٌ",
+                "translit": "ja maa lun",
+                "caption": "skønhed",
+                "note": "Midterste stavelse: to slag."
+              },
+              {
+                "title": "KORT A",
+                "ar": "عَلَمٌ",
+                "translit": "ʿa la mun",
+                "caption": "flag",
+                "note": "Første stavelse: ét slag."
+              },
+              {
+                "title": "LANG AA",
+                "ar": "عَالَمٌ",
+                "translit": "ʿaa la mun",
+                "caption": "verden",
+                "note": "Første stavelse: to slag."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "De tre lange vokaler adskiller sig også i kvalitet, ikke kun i længde. نَارٌ (naa run, ild) og نُورٌ (nuu run, lys) adskiller sig kun i vokalen, så tjek altid tegnet før støttebogstavet."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Træn øret:",
+            "text": "Tryk på Lyt på et par, og sig det så selv. Hvis din korte og din lange version lyder ens, så hold den lange længere, indtil du kan mærke to slag."
+          }
+        ]
+      },
+      {
+        "id": "shaddah-and-tanween",
+        "heading": "Lange vokaler med shaddah og tanween (et hurtigt kig)",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Intet ændrer sig i, hvordan du læser den lange vokal. Læs den først, og læg så det dobbelte bogstav (shaddah) eller endelsen -un (tanween) til."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LANG VOKAL + SHADDAH",
+                "ar": "حَارٌّ",
+                "translit": "ḥaar run",
+                "caption": "varm",
+                "note": "Lang aa, og så fordobles ر af shaddah."
+              },
+              {
+                "title": "SHADDAH PÅ YAAʔ",
+                "ar": "طَيَّارٌ",
+                "translit": "ṭay yaa run",
+                "caption": "pilot",
+                "note": "ي har fatḥah og shaddah, så det er en fordoblet konsonant y (ikke en lang vokal). Alif giver derefter lang aa."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Tanween med en ekstra alif:",
+            "text": "Tanween fatḥ skrives ofte med en alif efter, som i بَابًا. Kun den første alif er en lang vokal: baa ban. Den sidste alif er kun stavemåde for 'an'; træk den ikke ud."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Saml det hele",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nu skal du læse korte vendinger med alt fra dette kapitel. Hver består af et navneord efterfulgt af et ord, der beskriver det, og bruges her kun som læseøvelse. Dæk translitterationen til, læs højt, og tjek bagefter."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "1. Sorter",
+                "text": "Brug tretrinstesten på hvert ا, و og ي."
+              },
+              {
+                "title": "2. Del",
+                "text": "Del ordet op i stavelser."
+              },
+              {
+                "title": "3. Hold",
+                "text": "Giv lange vokaler to slag, korte vokaler ét."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "EN STOR DØR",
+                "ar": "بَابٌ كَبِيرٌ",
+                "translit": "baa bun ka bii run",
+                "note": "lang aa, lang ii"
+              },
+              {
+                "title": "ET SMUKT HUS",
+                "ar": "بَيْتٌ جَمِيلٌ",
+                "translit": "bay tun ja mii lun",
+                "note": "diftong ay, lang ii"
+              },
+              {
+                "title": "EN LANG DAG",
+                "ar": "يَوْمٌ طَوِيلٌ",
+                "translit": "yaw mun ṭa wii lun",
+                "note": "diftong aw, konsonant w, lang ii"
+              },
+              {
+                "title": "EN LANG NAT",
+                "ar": "لَيْلٌ طَوِيلٌ",
+                "translit": "lay lun ṭa wii lun",
+                "note": "diftong ay, konsonant w, lang ii"
+              },
+              {
+                "title": "EN LILLE DRENG",
+                "ar": "وَلَدٌ صَغِيرٌ",
+                "translit": "wa la dun ṣa ghii run",
+                "note": "konsonant w, lang ii"
+              },
+              {
+                "title": "ET MARKED I NÆRHEDEN",
+                "ar": "سُوقٌ قَرِيبٌ",
+                "translit": "suu qun qa rii bun",
+                "note": "lang uu, lang ii"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "En lang vokal er en kort vokal plus dens matchende bogstav: fatḥah + alif = aa, ḍammah + waaw = uu, kasrah + yaaʔ = ii.",
+      "En lang vokal varer cirka to slag; en kort varer ét. Længden kan ændre et ords betydning.",
+      "Støttebogstavet i en lang vokal har intet tegn og er ikke en selvstændig konsonant.",
+      "Tretrinstest for و og ي: matchende vokal før og intet tegn på selve bogstavet = lang vokal; eget vokaltegn = konsonant w eller y.",
+      "Fatḥah + و eller ي med sukuun giver diftongerne aw og ay, ikke en lang vokal.",
+      "En alif først i et ord er aldrig en lang vokal; et ى uden prikker til sidst efter fatḥah læses aa.",
+      "Med shaddah eller tanween læser du først den lange vokal og derefter det fordoblede bogstav eller endelsen -un."
+    ]
+  },
+  "sheet": {
+    "title": "Lange vokaler, enkelt forklaret.",
+    "subtitle": "Kort vokal + matchende bogstav = to slag  ·  og sådan skelner du en lang vokal fra w, y, aw og ay",
+    "coreIdea": "En **kort vokal + dens matchende bogstav** (a + ا, u + و, i + ي) giver en **lang vokal** på cirka **to slag**. Bogstavet har **intet eget tegn**.",
+    "coreIdeaNote": "Har و eller ي sin egen vokal, er det en konsonant; har det en sukuun efter fatḥah, er det aw eller ay.",
+    "sections": [
+      {
+        "heading": "Tre vokalpar",
+        "note": "Tjek tegnet på bogstavet før",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH + ALIF",
+                "kicker": "a -> aa",
+                "arFrom": "بَ",
+                "ar": "بَا",
+                "translit": "baa",
+                "caption": "ba · 1 slag  ->  **baa · 2 slag**",
+                "note": "Alif har intet tegn."
+              },
+              {
+                "title": "ḌAMMAH + WAAW",
+                "kicker": "u -> uu",
+                "arFrom": "بُ",
+                "ar": "بُو",
+                "translit": "buu",
+                "caption": "bu · 1 slag  ->  **buu · 2 slag**",
+                "note": "Waaw har intet tegn."
+              },
+              {
+                "title": "KASRAH + YAAʔ",
+                "kicker": "i -> ii",
+                "arFrom": "بِ",
+                "ar": "بِي",
+                "translit": "bii",
+                "caption": "bi · 1 slag  ->  **bii · 2 slag**",
+                "note": "Yaaʔ har intet tegn."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tretrinstest for و og ي",
+        "note": "Lang vokal, konsonant eller diftong?",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "1. Find",
+                "text": "Find ا, و eller ي efter et andet bogstav."
+              },
+              {
+                "title": "2. Se tilbage",
+                "text": "Står den matchende vokal på bogstavet før?"
+              },
+              {
+                "title": "3. Se på det",
+                "text": "Intet tegn = lang. Egen vokal = konsonant. Sukuun = aw / ay."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Hvad ser jeg på?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Du ser",
+              "Det er",
+              "Eksempel",
+              "Læs"
+            ],
+            "rows": [
+              [
+                "bart ا / و / ي efter matchende vokal",
+                "lang vokal",
+                "نُورٌ",
+                "nuu run (lys)"
+              ],
+              [
+                "و / ي med egen vokal",
+                "konsonant w / y",
+                "وَلَدٌ",
+                "wa la dun (dreng)"
+              ],
+              [
+                "fatḥah + و / ي med sukuun",
+                "diftong aw / ay",
+                "بَيْتٌ",
+                "bay tun (hus)"
+              ],
+              [
+                "ى til sidst (uden prikker) efter fatḥah",
+                "lang aa",
+                "عَلَى",
+                "ʿa laa (på)"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      },
+      {
+        "heading": "Længde ændrer betydningen",
+        "note": "Tæl ét slag eller to",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "KORT A",
+                "ar": "جَمَلٌ",
+                "translit": "ja ma lun",
+                "caption": "kamel"
+              },
+              {
+                "title": "LANG AA",
+                "ar": "جَمَالٌ",
+                "translit": "ja maa lun",
+                "caption": "skønhed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Aldrig først:",
+            "text": "En alif helt først i et ord er aldrig en lang vokal. Og støttebogstavet læses aldrig som et selvstændigt 'w', 'y' eller 'a': نُورٌ er nuu run, ikke 'nu-wur'."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Øvelser.",
+    "exerciseIntro": "Seks hurtige øvelser. Brug en vilkårlig ordliste med alle vokaltegn, tilstanden Kort eller Quiz.",
+    "exerciseTips": [
+      {
+        "title": "Bank det ud",
+        "text": "Bank på bordet én gang for en kort vokal og to gange for en lang."
+      },
+      {
+        "title": "Tegn først",
+        "text": "Læs tegnet på bogstavet før støttebogstavet, og derefter støttebogstavet."
+      },
+      {
+        "title": "Brug Lyt",
+        "text": "Tjek hvert svar med knappen Lyt."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Kort eller lang?",
+        "method": "Sig hver stavelse i ordet. Markér de lange med et dobbelt bogstav (aa, uu, ii). En lang vokal kræver et matchende støttebogstav uden tegn.",
+        "example": {
+          "ar": "جَمَالٌ",
+          "translit": "ja maa lun",
+          "note": "JA · lang aa i midten: to slag"
+        },
+        "contrast": {
+          "ar": "جَمَلٌ",
+          "translit": "ja ma lun",
+          "note": "NEJ · kun kort a: ét slag hver"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Vælg det matchende bogstav",
+        "method": "Se på vokaltegnet, og vælg så dets partner: fatḥah med alif, ḍammah med waaw, kasrah med yaaʔ. Skriv eller sig den lange stavelse.",
+        "example": {
+          "ar": "سُو",
+          "translit": "suu",
+          "note": "ḍammah + waaw = lang uu"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Lang vokal eller konsonant?",
+        "method": "Gennemgå de tre trin for hvert و og ي. Matchende vokal før og intet tegn på bogstavet: lang. Eget vokaltegn: konsonant.",
+        "example": {
+          "ar": "طَوِيلٌ",
+          "translit": "ṭa wii lun",
+          "note": "و har kasrah: konsonant w. ي står uden tegn efter kasrah: lang ii"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Lang vokal eller diftong?",
+        "method": "Find و eller ي efter en fatḥah. Sukuun på det betyder aw eller ay. Et bart bogstav efter en ḍammah eller kasrah er en lang vokal.",
+        "example": {
+          "ar": "بَيْتٌ",
+          "translit": "bay tun",
+          "note": "fatḥah + ي med sukuun: ay"
+        },
+        "contrast": {
+          "ar": "فِيلٌ",
+          "translit": "fii lun",
+          "note": "kasrah + bart ي: lang ii"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Læs det sidste bogstav",
+        "method": "Tjek prikkerne og vokalen før i slutningen af et ord. ى uden prikker efter fatḥah er aa. ي med prikker efter kasrah er ii.",
+        "example": {
+          "ar": "عَلَى",
+          "translit": "ʿa laa",
+          "note": "ى uden prikker efter fatḥah: aa"
+        },
+        "contrast": {
+          "ar": "فِي",
+          "translit": "fii",
+          "note": "ي med prikker efter kasrah: ii"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Læs en vending højt",
+        "method": "Sorter bogstaverne, del i stavelser, hold de lange vokaler. Tryk så på Lyt og sammenlign.",
+        "example": {
+          "ar": "يَوْمٌ طَوِيلٌ",
+          "translit": "yaw mun ṭa wii lun",
+          "note": "aw, så konsonant w og lang ii"
+        }
+      }
+    ],
+    "exerciseFooter": "Længde er en del af ordet: hvis to læsninger lyder ens, har du sandsynligvis forkortet en lang vokal."
+  },
+  "cards": [
+    {
+      "id": "ch03-c001",
+      "front": {
+        "ar": "بَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa -- fatḥah + alif = lang aa (2 slag)"
+      },
+      "translit": "baa",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c002",
+      "front": {
+        "ar": "بُو",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "buu -- ḍammah + waaw = lang uu (2 slag)"
+      },
+      "translit": "buu",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c003",
+      "front": {
+        "ar": "بِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bii -- kasrah + yaaʔ = lang ii (2 slag)"
+      },
+      "translit": "bii",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c004",
+      "front": {
+        "ar": "مَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "maa -- det korte ma holdt i to slag"
+      },
+      "translit": "maa",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c005",
+      "front": {
+        "ar": "نُو",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "nuu -- det korte nu holdt i to slag"
+      },
+      "translit": "nuu",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c006",
+      "front": {
+        "ar": "سِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sii -- det korte si holdt i to slag"
+      },
+      "translit": "sii",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c007",
+      "front": {
+        "ar": "",
+        "en": "Hvor lang er en lang vokal i forhold til en kort?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Cirka to slag mod ét slag for en kort vokal. Samme lyd, holdt længere."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c008",
+      "front": {
+        "ar": "",
+        "en": "Hvilket støttebogstav hører til hvilken kort vokal?"
+      },
+      "back": {
+        "ar": "بَا بُو بِي",
+        "en": "fatḥah + alif = aa; ḍammah + waaw = uu; kasrah + yaaʔ = ii. Kun matchende par giver en lang vokal."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c009",
+      "front": {
+        "ar": "بَابٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa bun -- dør (lang aa)"
+      },
+      "translit": "baa bun",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c010",
+      "front": {
+        "ar": "نَارٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "naa run -- ild (lang aa)"
+      },
+      "translit": "naa run",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c011",
+      "front": {
+        "ar": "طَالِبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭaa li bun -- studerende (lang aa)"
+      },
+      "translit": "ṭaa li bun",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c012",
+      "front": {
+        "ar": "شَارِعٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "shaa ri ʿun -- gade (lang aa)"
+      },
+      "translit": "shaa ri ʿun",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c013",
+      "front": {
+        "ar": "نُورٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "nuu run -- lys (lang uu)"
+      },
+      "translit": "nuu run",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c014",
+      "front": {
+        "ar": "سُوقٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "suu qun -- marked (lang uu)"
+      },
+      "translit": "suu qun",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c015",
+      "front": {
+        "ar": "جُوعٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "juu ʿun -- sult (lang uu)"
+      },
+      "translit": "juu ʿun",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c016",
+      "front": {
+        "ar": "كَبِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ka bii run -- stor (lang ii)"
+      },
+      "translit": "ka bii run",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c017",
+      "front": {
+        "ar": "صَغِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṣa ghii run -- lille (lang ii)"
+      },
+      "translit": "ṣa ghii run",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c018",
+      "front": {
+        "ar": "جَمِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja mii lun -- smuk (lang ii)"
+      },
+      "translit": "ja mii lun",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c019",
+      "front": {
+        "ar": "بَعِيدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ba ʿii dun -- langt væk (lang ii)"
+      },
+      "translit": "ba ʿii dun",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c020",
+      "front": {
+        "ar": "قَرِيبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa rii bun -- nær (lang ii)"
+      },
+      "translit": "qa rii bun",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c021",
+      "front": {
+        "ar": "",
+        "en": "Er و i نُورٌ en selvstændig konsonant w?"
+      },
+      "back": {
+        "ar": "نُورٌ",
+        "en": "Nej. Det har intet eget tegn og forlænger kun ḍammah: nuu run, ikke 'nu-wur'."
+      },
+      "translit": "nuu run",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c022",
+      "front": {
+        "ar": "",
+        "en": "Hvad er de tre trin for et و eller ي inde i et ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1 Find det efter et andet bogstav. 2 Står den matchende vokal på bogstavet før? 3 Intet tegn på det = lang vokal; egen vokal = konsonant; sukuun efter fatḥah = aw / ay."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-c023",
+      "front": {
+        "ar": "",
+        "en": "Et و eller ي har sin egen fatḥah, ḍammah eller kasrah. Hvad er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En almindelig konsonant (w eller y), læst med den vokal: wa, wu, wi, ya, yu, yi."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-c024",
+      "front": {
+        "ar": "وَلَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dun -- dreng (konsonant w)"
+      },
+      "translit": "wa la dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c025",
+      "front": {
+        "ar": "يَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ya dun -- hånd (konsonant y)"
+      },
+      "translit": "ya dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c026",
+      "front": {
+        "ar": "وَاحِدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "waa ḥi dun -- én (konsonant w, så lang aa)"
+      },
+      "translit": "waa ḥi dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c027",
+      "front": {
+        "ar": "وُجُودٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wu juu dun -- eksistens (konsonant w, så lang uu)"
+      },
+      "translit": "wu juu dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c028",
+      "front": {
+        "ar": "طَوِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭa wii lun -- høj, lang (konsonant w, så lang ii)"
+      },
+      "translit": "ṭa wii lun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c029",
+      "front": {
+        "ar": "يَسَارٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ya saa run -- venstre side (konsonant y, så lang aa)"
+      },
+      "translit": "ya saa run",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c030",
+      "front": {
+        "ar": "بَوْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baw -- fatḥah + waaw med sukuun = aw"
+      },
+      "translit": "baw",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c031",
+      "front": {
+        "ar": "بَيْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bay -- fatḥah + yaaʔ med sukuun = ay"
+      },
+      "translit": "bay",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c032",
+      "front": {
+        "ar": "يَوْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "yaw mun -- dag (konsonant y, så aw)"
+      },
+      "translit": "yaw mun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c033",
+      "front": {
+        "ar": "لَوْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "law nun -- farve (aw)"
+      },
+      "translit": "law nun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c034",
+      "front": {
+        "ar": "بَيْتٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bay tun -- hus (ay)"
+      },
+      "translit": "bay tun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c035",
+      "front": {
+        "ar": "عَيْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿay nun -- øje (ay)"
+      },
+      "translit": "ʿay nun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c036",
+      "front": {
+        "ar": "سَيْفٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "say fun -- sværd (ay)"
+      },
+      "translit": "say fun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c037",
+      "front": {
+        "ar": "",
+        "en": "Hvordan kan du se forskel på en diftong (aw, ay) og en lang vokal (uu, ii)?"
+      },
+      "back": {
+        "ar": "بَيْتٌ",
+        "en": "Diftong: fatḥah før, og و eller ي har en sukuun. Lang vokal: matchende ḍammah eller kasrah før, og bogstavet er bart."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c038",
+      "front": {
+        "ar": "عَلَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿa laa -- på (ى uden prikker til sidst = aa)"
+      },
+      "translit": "ʿa laa",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c039",
+      "front": {
+        "ar": "مَتَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ma taa -- hvornår (ى uden prikker til sidst = aa)"
+      },
+      "translit": "ma taa",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c040",
+      "front": {
+        "ar": "فِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fii -- i (ي med prikker efter kasrah = ii)"
+      },
+      "translit": "fii",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c041",
+      "front": {
+        "ar": "اِبْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔib nun -- søn (en alif først i ordet har et kort i, det er ikke langt)"
+      },
+      "translit": "ʔib nun",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c042",
+      "front": {
+        "ar": "",
+        "en": "Kan et ord begynde med en lang vokal (en alif, der giver aa)?"
+      },
+      "back": {
+        "ar": "اِبْنٌ",
+        "en": "Nej. En lang vokal har brug for et bogstav foran sig, som den kan forlænge. En alif først har sit eget korte vokaltegn."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c043",
+      "front": {
+        "ar": "جَمَلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja ma lun -- kamel (kort a i midten)"
+      },
+      "translit": "ja ma lun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c044",
+      "front": {
+        "ar": "جَمَالٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja maa lun -- skønhed (lang aa i midten)"
+      },
+      "translit": "ja maa lun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c045",
+      "front": {
+        "ar": "عَلَمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿa la mun -- flag (kort a først)"
+      },
+      "translit": "ʿa la mun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c046",
+      "front": {
+        "ar": "عَالَمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿaa la mun -- verden (lang aa først)"
+      },
+      "translit": "ʿaa la mun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c047",
+      "front": {
+        "ar": "حَارٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ḥaar run -- varm (lang aa, så fordoblet ر)"
+      },
+      "translit": "ḥaar run",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-c048",
+      "front": {
+        "ar": "طَيَّارٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭay yaa run -- pilot (fordoblet konsonant y, så lang aa)"
+      },
+      "translit": "ṭay yaa run",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-c049",
+      "front": {
+        "ar": "بَابٌ كَبِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa bun ka bii run -- en stor dør"
+      },
+      "translit": "baa bun ka bii run",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c050",
+      "front": {
+        "ar": "بَيْتٌ جَمِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bay tun ja mii lun -- et smukt hus"
+      },
+      "translit": "bay tun ja mii lun",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c051",
+      "front": {
+        "ar": "يَوْمٌ طَوِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "yaw mun ṭa wii lun -- en lang dag"
+      },
+      "translit": "yaw mun ṭa wii lun",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c052",
+      "front": {
+        "ar": "وَلَدٌ صَغِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dun ṣa ghii run -- en lille dreng"
+      },
+      "translit": "wa la dun ṣa ghii run",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c053",
+      "front": {
+        "ar": "مَكْتُوبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mak tuu bun -- skrevet (sukuun på ك, så lang uu)"
+      },
+      "translit": "mak tuu bun",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c054",
+      "front": {
+        "ar": "بُيُوتٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bu yuu tun -- huse (konsonant y med ḍammah, så lang uu)"
+      },
+      "translit": "bu yuu tun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c055",
+      "front": {
+        "ar": "حَمَّامٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ḥam maa mun -- badeværelse (fordoblet م, så lang aa)"
+      },
+      "translit": "ḥam maa mun",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:put-it-together"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch03-q001",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بِي"
+      },
+      "options": [
+        {
+          "en": "bi"
+        },
+        {
+          "en": "bii"
+        },
+        {
+          "en": "bay"
+        },
+        {
+          "en": "baa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah + yaaʔ giver en lang ii (2 slag). Den korte version er بِ (bi).",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q002",
+      "prompt": {
+        "en": "Hvor længe varer en lang vokal i forhold til en kort?"
+      },
+      "options": [
+        {
+          "en": "Lige længe, ét slag"
+        },
+        {
+          "en": "Cirka to slag"
+        },
+        {
+          "en": "Cirka fire slag"
+        },
+        {
+          "en": "Det afhænger af bogstavet før den"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En lang vokal er den samme lyd som den korte, holdt i cirka to slag.",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q003",
+      "prompt": {
+        "en": "Hvilken læses 'buu'?"
+      },
+      "options": [
+        {
+          "ar": "بُ"
+        },
+        {
+          "ar": "بُو"
+        },
+        {
+          "ar": "بَوْ"
+        },
+        {
+          "ar": "بِي"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ḍammah + waaw er lang uu. بُ er kort bu, بَوْ er baw og بِي er bii.",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q004",
+      "prompt": {
+        "en": "Hvilket par giver en lang vokal?"
+      },
+      "options": [
+        {
+          "en": "Fatḥah + alif"
+        },
+        {
+          "en": "Fatḥah + waaw"
+        },
+        {
+          "en": "Ḍammah + yaaʔ"
+        },
+        {
+          "en": "Kasrah + alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun matchende par virker: fatḥah + alif, ḍammah + waaw, kasrah + yaaʔ. Fatḥah + waaw med en sukuun er diftongen aw, og det er noget andet.",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q005",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "نُورٌ"
+      },
+      "options": [
+        {
+          "en": "nuu run"
+        },
+        {
+          "en": "nu wur"
+        },
+        {
+          "en": "naw run"
+        },
+        {
+          "en": "nu run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "و har intet tegn og forlænger kun ḍammah: nuu run. Det er ikke et selvstændigt w.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q006",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "كَبِيرٌ"
+      },
+      "options": [
+        {
+          "en": "ka bi run"
+        },
+        {
+          "en": "ka bii run"
+        },
+        {
+          "en": "ka bay run"
+        },
+        {
+          "en": "ka baa run"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah + et bart ي giver lang ii i den midterste stavelse: ka bii run (stor).",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q007",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بَابٌ"
+      },
+      "options": [
+        {
+          "en": "ba bun"
+        },
+        {
+          "en": "baa bun"
+        },
+        {
+          "en": "baw bun"
+        },
+        {
+          "en": "bii bun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Fatḥah + alif er lang aa: baa bun (dør). Læser du det kort, ba bun, ændrer du ordet.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q008",
+      "prompt": {
+        "en": "Hvilket ord har INGEN lang vokal?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "بَابٌ"
+        },
+        {
+          "ar": "نُورٌ"
+        },
+        {
+          "ar": "تِينٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قَلَمٌ (qa la mun, pen) har kun korte vokaler. بَابٌ har lang aa, نُورٌ har lang uu, تِينٌ har lang ii.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q009",
+      "prompt": {
+        "en": "Hvilket ord læses 'suu qun'?"
+      },
+      "options": [
+        {
+          "ar": "سُوقٌ"
+        },
+        {
+          "ar": "سَوْقٌ"
+        },
+        {
+          "ar": "سَاقٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah + bart waaw = lang uu. سَوْقٌ er saw qun (aw), og سَاقٌ er saa qun (lang aa).",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q010",
+      "prompt": {
+        "en": "Hvad er opgaven for و i جُوعٌ?"
+      },
+      "options": [
+        {
+          "en": "Det forlænger ḍammah til uu"
+        },
+        {
+          "en": "Det er en selvstændig konsonant w"
+        },
+        {
+          "en": "Det danner diftongen aw"
+        },
+        {
+          "en": "Det er stumt og gør ingenting"
+        }
+      ],
+      "correct": 0,
+      "explanation": "و har intet tegn og står efter en ḍammah, så det forlænger kun vokalen: juu ʿun.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q011",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وَلَدٌ"
+      },
+      "options": [
+        {
+          "en": "wa la dun"
+        },
+        {
+          "en": "waa la dun"
+        },
+        {
+          "en": "wuu la dun"
+        },
+        {
+          "en": "waw la dun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "و har sin egen fatḥah, så det er en konsonant w: wa la dun (dreng).",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q012",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "طَوِيلٌ"
+      },
+      "options": [
+        {
+          "en": "ṭa wii lun"
+        },
+        {
+          "en": "ṭa wi lun"
+        },
+        {
+          "en": "ṭaw lun"
+        },
+        {
+          "en": "ṭuu lun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "و har sin egen kasrah (konsonant w: wi). ي står bart efter den kasrah, så det er lang ii: ṭa wii lun.",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q013",
+      "prompt": {
+        "en": "Hvilket tegn på et و eller ي gør det til en konsonant?"
+      },
+      "options": [
+        {
+          "en": "Intet tegn overhovedet"
+        },
+        {
+          "en": "Dets egen fatḥah, ḍammah eller kasrah"
+        },
+        {
+          "en": "En matchende vokal på bogstavet før"
+        },
+        {
+          "en": "At stå til sidst i ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En konsonant w eller y har sit eget vokaltegn. Et støttebogstav til en lang vokal er bart.",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q014",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وُجُودٌ"
+      },
+      "options": [
+        {
+          "en": "wu juu dun"
+        },
+        {
+          "en": "wuu juu dun"
+        },
+        {
+          "en": "wu ju dun"
+        },
+        {
+          "en": "waw ju dun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det første و har sin egen ḍammah: konsonant (wu). Det andet و er bart efter ḍammah: lang uu (juu).",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q015",
+      "prompt": {
+        "en": "Hvilket ord har et konsonant-و og ikke en lang vokal?"
+      },
+      "options": [
+        {
+          "ar": "نُورٌ"
+        },
+        {
+          "ar": "سُوقٌ"
+        },
+        {
+          "ar": "وَلَدٌ"
+        },
+        {
+          "ar": "جُوعٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "I وَلَدٌ har و sin egen fatḥah. I de tre andre er det bart efter en ḍammah, så det er lang uu.",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q016",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "وَاحِدٌ"
+      },
+      "options": [
+        {
+          "en": "waa ḥi dun"
+        },
+        {
+          "en": "wa ḥi dun"
+        },
+        {
+          "en": "waw ḥi dun"
+        },
+        {
+          "en": "wuu ḥi dun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "و har fatḥah (konsonant w: wa), og alif'en efter det står uden tegn, så det er lang aa: waa ḥi dun (én).",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q017",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بَيْتٌ"
+      },
+      "options": [
+        {
+          "en": "bii tun"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "ba yi tun"
+        },
+        {
+          "en": "baa tun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Fatḥah + ي med sukuun er diftongen ay: bay tun (hus). En lang ii ville kræve en kasrah før et bart ي.",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q018",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "يَوْمٌ"
+      },
+      "options": [
+        {
+          "en": "yuu mun"
+        },
+        {
+          "en": "yaw mun"
+        },
+        {
+          "en": "yaa mun"
+        },
+        {
+          "en": "ya wa mun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ي har sin egen fatḥah (ya), og و har sukuun efter fatḥah, så det er aw: yaw mun (dag).",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q019",
+      "prompt": {
+        "en": "Et و med en sukuun står lige efter en fatḥah. Hvilken lyd er det?"
+      },
+      "options": [
+        {
+          "en": "Diftongen aw"
+        },
+        {
+          "en": "Lang uu"
+        },
+        {
+          "en": "Konsonant w med en vokal"
+        },
+        {
+          "en": "Ingenting, det er stumt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fatḥah + و med sukuun = aw, som i لَوْنٌ (law nun, farve).",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q020",
+      "prompt": {
+        "en": "Hvilket ord læses 'fii lun' (elefant)?"
+      },
+      "options": [
+        {
+          "ar": "فِيلٌ"
+        },
+        {
+          "ar": "فَيْلٌ"
+        },
+        {
+          "ar": "فُولٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kasrah + bart ي = lang ii. فَيْلٌ ville være fay lun, og فُولٌ er fuu lun (bønner).",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q021",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "عَلَى"
+      },
+      "options": [
+        {
+          "en": "ʿa laa"
+        },
+        {
+          "en": "ʿa lii"
+        },
+        {
+          "en": "ʿa lay"
+        },
+        {
+          "en": "ʿa la ya"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et ى uden prikker til sidst efter en fatḥah læses som en alif: lang aa. عَلَى betyder på.",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q022",
+      "prompt": {
+        "en": "En alif helt først i et ord er..."
+      },
+      "options": [
+        {
+          "en": "aldrig en lang vokal"
+        },
+        {
+          "en": "altid lang aa"
+        },
+        {
+          "en": "altid stumt"
+        },
+        {
+          "en": "det samme som en alif midt i et ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En lang vokal har brug for et bogstav foran sig, som den kan forlænge. En alif først har sin egen korte vokal, som i اِبْنٌ (ʔib nun).",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q023",
+      "prompt": {
+        "en": "Hvordan læses et ى uden prikker til sidst efter en fatḥah?"
+      },
+      "options": [
+        {
+          "en": "Lang aa"
+        },
+        {
+          "en": "Lang ii"
+        },
+        {
+          "en": "ay"
+        },
+        {
+          "en": "Kort a"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif maqṣuurah lyder som en alif, lang aa, selv om det ligner yaaʔ.",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q024",
+      "prompt": {
+        "en": "Hvilket af disse ender på lyden ii?"
+      },
+      "options": [
+        {
+          "ar": "فِي"
+        },
+        {
+          "ar": "عَلَى"
+        },
+        {
+          "ar": "مَشَى"
+        },
+        {
+          "ar": "مَتَى"
+        }
+      ],
+      "correct": 0,
+      "explanation": "فِي har et ي med prikker efter en kasrah: fii. De tre andre ender på et ى uden prikker efter fatḥah: aa.",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q025",
+      "prompt": {
+        "en": "Hvilket ord betyder 'skønhed' (ja maa lun)?"
+      },
+      "options": [
+        {
+          "ar": "جَمَالٌ"
+        },
+        {
+          "ar": "جَمَلٌ"
+        },
+        {
+          "ar": "جَمِيلٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "جَمَالٌ har lang aa i midten. جَمَلٌ (ja ma lun) er en kamel, og جَمِيلٌ (ja mii lun) betyder smuk.",
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-q026",
+      "prompt": {
+        "en": "Hvilket ord betyder 'flag' (ʿa la mun)?"
+      },
+      "options": [
+        {
+          "ar": "عَلَمٌ"
+        },
+        {
+          "ar": "عَالَمٌ"
+        },
+        {
+          "ar": "عَلَى"
+        }
+      ],
+      "correct": 0,
+      "explanation": "عَلَمٌ har kun korte vokaler. عَالَمٌ (ʿaa la mun) er verden, og عَلَى (ʿa laa) betyder på.",
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-q027",
+      "prompt": {
+        "en": "Hvad er forskellen på جَمَلٌ og جَمَالٌ?"
+      },
+      "options": [
+        {
+          "en": "Et kort a bliver til lang aa, så ordet ændrer sig"
+        },
+        {
+          "en": "Kun stavemåden er forskellig, lyden er den samme"
+        },
+        {
+          "en": "Det første bogstav er forskelligt"
+        },
+        {
+          "en": "Det ene har tanween, og det andet har ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den eneste ændring er alif: ja ma lun (kamel) bliver til ja maa lun (skønhed). Længde ændrer betydningen.",
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-q028",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "حَارٌّ"
+      },
+      "options": [
+        {
+          "en": "ḥaar run"
+        },
+        {
+          "en": "ḥar run"
+        },
+        {
+          "en": "ḥaa run"
+        },
+        {
+          "en": "ḥii run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Først lang aa, så ر fordoblet af shaddah: ḥaar run (varm). Hvis du udelader fordoblingen eller den lange aa, ændrer ordet sig.",
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-q029",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "طَيَّارٌ"
+      },
+      "options": [
+        {
+          "en": "ṭay yaa run"
+        },
+        {
+          "en": "ṭii yaa run"
+        },
+        {
+          "en": "ṭay ya run"
+        },
+        {
+          "en": "ṭa yaa run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ي har fatḥah og shaddah: en fordoblet konsonant y, ikke en lang vokal. Det første y lukker stavelsen ṭay, det andet begynder yaa, og alif gør den til lang aa: ṭay yaa run.",
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-q030",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بَابًا"
+      },
+      "options": [
+        {
+          "en": "baa ban"
+        },
+        {
+          "en": "baa baan"
+        },
+        {
+          "en": "ba baa"
+        },
+        {
+          "en": "baa baa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun den første alif er en lang vokal. Den sidste alif ved siden af tanween fatḥ er stavemåde for 'an': baa ban.",
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-q031",
+      "prompt": {
+        "en": "Hvordan læses denne vending?",
+        "ar": "يَوْمٌ طَوِيلٌ"
+      },
+      "options": [
+        {
+          "en": "yaw mun ṭa wii lun"
+        },
+        {
+          "en": "yuu mun ṭa wii lun"
+        },
+        {
+          "en": "yaw mun ṭuu lun"
+        },
+        {
+          "en": "yaw mun ṭa wi lun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "يَوْمٌ er yaw mun (aw). I طَوِيلٌ er و en konsonant (wi), og ي er lang ii: ṭa wii lun.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q032",
+      "prompt": {
+        "en": "Hvilken vending læses 'wa la dun ṣa ghii run' (en lille dreng)?"
+      },
+      "options": [
+        {
+          "ar": "وَلَدٌ صَغِيرٌ"
+        },
+        {
+          "ar": "وَلَدٌ كَبِيرٌ"
+        },
+        {
+          "ar": "وَاحِدٌ صَغِيرٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "وَلَدٌ er drengen, og صَغِيرٌ er lille. De andre valg ændrer ét ord: stor (كَبِيرٌ) eller én (وَاحِدٌ).",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q033",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "مَكْتُوبٌ"
+      },
+      "options": [
+        {
+          "en": "mak tuu bun"
+        },
+        {
+          "en": "mak tu bun"
+        },
+        {
+          "en": "ma ka tuu bun"
+        },
+        {
+          "en": "ma ktuu bun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك har en sukuun og lukker den første stavelse (mak). Ḍammah + bart و er lang uu: tuu. Altså mak tuu bun (skrevet).",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q034",
+      "prompt": {
+        "en": "Hvordan læses dette?",
+        "ar": "بُيُوتٌ"
+      },
+      "options": [
+        {
+          "en": "bu yuu tun"
+        },
+        {
+          "en": "buu yuu tun"
+        },
+        {
+          "en": "bu yu tun"
+        },
+        {
+          "en": "bay tun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ي har sin egen ḍammah, så det er en konsonant y (yu). Det bare و efter det er lang uu. Sammen: bu yuu tun (huse).",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q035",
+      "prompt": {
+        "en": "Hvilket ord indeholder en diftong (aw eller ay)?"
+      },
+      "options": [
+        {
+          "ar": "نُورٌ"
+        },
+        {
+          "ar": "بَيْتٌ"
+        },
+        {
+          "ar": "تِينٌ"
+        },
+        {
+          "ar": "سُوقٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بَيْتٌ har fatḥah + ي med sukuun: ay. De andre har et bart و eller ي efter en matchende ḍammah eller kasrah: lange vokaler.",
+      "source": "lesson:diphthongs"
+    }
+  ]
+}
