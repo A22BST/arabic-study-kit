@@ -1,4 +1,4 @@
-const CACHE = 'ask-v1-20261120-2';
+const CACHE = 'ask-v1-20261223-1';
 const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 const base = new URL('./',self.location);
 async function cacheContent(root) {

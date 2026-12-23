@@ -1,0 +1,2344 @@
+{
+  "chapter": 5,
+  "title": "Word Endings: Linking and Stopping",
+  "lesson": {
+    "intro": "After this chapter you can read the end of every word two ways: fully sounded when you keep talking, and cleanly stopped when you pause. You will know what happens to short vowels, tanween, ة and long vowels, without learning any grammar.",
+    "sections": [
+      {
+        "id": "two-ways-to-read",
+        "heading": "One word, two endings",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Most Arabic words you will read end in a mark: a short vowel, a tanween or a sukuun. (Others end in a long vowel or in ة, which you will meet below.) How you say that last mark depends on one question: **is another word coming in the same breath, or are you stopping?**"
+          },
+          {
+            "type": "text",
+            "text": "**Waṣl** (say: wasl) means linking. The word flows straight into the next one, so its ending is sounded in full. **Waqf** (say: waqf) means stopping. You finish a phrase or a sentence, or pause for breath, and the ending is cut back so that the word finishes on a consonant."
+          },
+          {
+            "type": "text",
+            "text": "The spelling does not change. The same word, with the same marks, is read one way when you link and another way when you stop. Just notice the difference for now; the next sections explain each change."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "house",
+                "ar": "بَيْتٌ",
+                "translit": "bay tun",
+                "caption": "Linked: **bay tun** · Stopped: **bayt**"
+              },
+              {
+                "title": "school",
+                "ar": "مَدْرَسَةٌ",
+                "translit": "mad ra sa tun",
+                "caption": "Linked: **mad ra sa tun** · Stopped: **mad ra sah**"
+              },
+              {
+                "title": "thanks",
+                "ar": "شُكْرًا",
+                "translit": "shuk ran",
+                "caption": "Linked: **shuk ran** · Stopped: **shuk raa**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "This is a pronunciation habit, not a grammar topic. You never need to ask why a word ends in -un or -in. You read the mark that is written and, at a stop, apply a few simple conversions."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Only the very end changes.",
+            "text": "Everything before the last letter is read exactly the same in both modes. In بَيْتٌ the part \"bay\" never changes; only the last syllable does."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Changing the middle of the word when you stop. Stopping touches only the final vowel or tanween. It never shortens the vowels inside the word."
+          }
+        ]
+      },
+      {
+        "id": "linking-sounds-everything",
+        "heading": "Linking: sound every ending",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "When you link, say the last vowel or tanween in full. A final short vowel stays short: a, u or i. Tanween adds an n sound after its vowel: -un, -in or -an. This is the reading you already know from the earlier chapters."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Last letter carries",
+              "Name",
+              "Linked sound",
+              "Example"
+            ],
+            "rows": [
+              [
+                "ـَ",
+                "fatḥah",
+                "a",
+                "كَتَبَ -> ka ta ba"
+              ],
+              [
+                "ـُ",
+                "ḍammah",
+                "u",
+                "أَحْمَدُ -> ʔaḥ ma du"
+              ],
+              [
+                "ـِ",
+                "kasrah",
+                "i",
+                "أَحْمَدِ -> ʔaḥ ma di"
+              ],
+              [
+                "ـٌ",
+                "tanween ḍammah",
+                "un",
+                "قَلَمٌ -> qa la mun"
+              ],
+              [
+                "ـٍ",
+                "tanween kasrah",
+                "in",
+                "بَيْتٍ -> bay tin"
+              ],
+              [
+                "ـً",
+                "tanween fatḥah",
+                "an (the alif after it is silent)",
+                "بَيْتًا -> bay tan"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "In the last row, the extra alif written after the taa is not pronounced when you link. The tanween alone gives the -an sound. That alif only matters when you stop (see the section on -an)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Leaving off the last vowel while more words follow. When you link, say ka ta ba, not ka tab. The opposite slip is stretching a short ending into a long one: -un is short, never \"uun\"."
+          }
+        ]
+      },
+      {
+        "id": "stopping-short-vowels",
+        "heading": "Stopping: short vowels, -un and -in drop away",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "When you stop, a final **short vowel** (fatḥah, ḍammah or kasrah) is dropped. So are **tanween ḍammah** and **tanween kasrah**, including their n sound. The word now ends on its last consonant, as if that letter carried a sukuun."
+          },
+          {
+            "type": "text",
+            "text": "Here is one name with three different endings. Linked, the endings sound different. Stopped, all three give the same sound:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Aḥmad, ending u",
+                "ar": "أَحْمَدُ",
+                "translit": "ʔaḥ ma du",
+                "caption": "Stopped: **ʔaḥ mad**"
+              },
+              {
+                "title": "Aḥmad, ending a",
+                "ar": "أَحْمَدَ",
+                "translit": "ʔaḥ ma da",
+                "caption": "Stopped: **ʔaḥ mad**"
+              },
+              {
+                "title": "Aḥmad, ending i",
+                "ar": "أَحْمَدِ",
+                "translit": "ʔaḥ ma di",
+                "caption": "Stopped: **ʔaḥ mad**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Stopping removes the difference, so you can read these words correctly without knowing why the ending changes. Now the same idea with tanween:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "pen",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "Linked: **qa la mun** · Stopped: **qa lam**",
+                "note": "Tanween ḍammah: -un is dropped."
+              },
+              {
+                "title": "house",
+                "ar": "بَيْتٍ",
+                "translit": "bay tin",
+                "caption": "Linked: **bay tin** · Stopped: **bayt**",
+                "note": "Tanween kasrah: -in is dropped."
+              },
+              {
+                "title": "water",
+                "ar": "مَاءٌ",
+                "translit": "maa ʔun",
+                "caption": "Linked: **maa ʔun** · Stopped: **maaʔ**",
+                "note": "Same rule when the last letter is hamzah."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Say the last consonant crisply and stop: \"bayt\" ends like the t in the English word \"bat\" when you stop talking. English speakers are tempted to add a little \"uh\" after it. Resist that: no vowel after the final consonant."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Leaving a vowel on the end at a stop (\"bay tu\", \"bay ta\") or keeping the n of the tanween (\"bay tun\"). At a stop the word ends cleanly on the consonant: bayt."
+          }
+        ]
+      },
+      {
+        "id": "stopping-an-becomes-aa",
+        "heading": "Stopping on -an: it becomes long aa",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Tanween fatḥah is the one tanween that does not simply vanish. It is normally written on the last consonant with an extra alif after it, as in بَيْتًا. When you link, it is -an and the alif stays silent: bay tan. When you stop, the tanween turns into a **long aa**, and now the alif is pronounced: bay taa."
+          },
+          {
+            "type": "text",
+            "text": "Remember it as: -an becomes aa. Hold the aa for about two beats, like any long vowel from Chapter 3."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "house",
+                "ar": "بَيْتًا",
+                "translit": "bay tan",
+                "caption": "Linked: **bay tan** · Stopped: **bay taa**"
+              },
+              {
+                "title": "pen",
+                "ar": "قَلَمًا",
+                "translit": "qa la man",
+                "caption": "Linked: **qa la man** · Stopped: **qa la maa**"
+              },
+              {
+                "title": "boy",
+                "ar": "وَلَدًا",
+                "translit": "wa la dan",
+                "caption": "Linked: **wa la dan** · Stopped: **wa la daa**"
+              },
+              {
+                "title": "thanks",
+                "ar": "شُكْرًا",
+                "translit": "shuk ran",
+                "caption": "Linked: **shuk ran** · Stopped: **shuk raa**"
+              },
+              {
+                "title": "welcome",
+                "ar": "أَهْلًا",
+                "translit": "ʔah lan",
+                "caption": "Linked: **ʔah lan** · Stopped: **ʔah laa**"
+              },
+              {
+                "title": "hello",
+                "ar": "مَرْحَبًا",
+                "translit": "mar ḥa ban",
+                "caption": "Linked: **mar ḥa ban** · Stopped: **mar ḥa baa**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Compare the three tanweens on the same word at a stop:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Word",
+              "Ending",
+              "Linked",
+              "Stopped"
+            ],
+            "rows": [
+              [
+                "بَيْتٌ",
+                "tanween ḍammah",
+                "bay tun",
+                "bayt"
+              ],
+              [
+                "بَيْتٍ",
+                "tanween kasrah",
+                "bay tin",
+                "bayt"
+              ],
+              [
+                "بَيْتًا",
+                "tanween fatḥah",
+                "bay tan",
+                "bay taa"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Dropping the ending like the other tanweens (bayt) or stopping on \"bay tan\". Only fatḥah tanween becomes aa. Ḍammah and kasrah tanween just disappear."
+          }
+        ]
+      },
+      {
+        "id": "taa-marbuutah-endings",
+        "heading": "ة at the end: t when linked, h when stopped",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "You met ة (taa marbuuṭah, the \"tied taa\") in Chapter 4. At the end of a word it follows the same two modes. When you link, it is an ordinary **t**, and the vowel or tanween on it is sounded: mad ra sa tun. When you stop, it turns into a **light h**, a soft puff of breath after a short a: mad ra sah."
+          },
+          {
+            "type": "text",
+            "text": "Keep the h gentle, lighter than the h in \"hat\": it is little more than breathing out after the a."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Written",
+              "Linked",
+              "Stopped",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "مَدْرَسَةٌ",
+                "mad ra sa tun",
+                "mad ra sah",
+                "school"
+              ],
+              [
+                "شَجَرَةٌ",
+                "sha ja ra tun",
+                "sha ja rah",
+                "tree"
+              ],
+              [
+                "جَمِيلَةٌ",
+                "ja mii la tun",
+                "ja mii lah",
+                "beautiful"
+              ],
+              [
+                "شَجَرَةِ",
+                "sha ja ra ti",
+                "sha ja rah",
+                "tree (ending i)"
+              ],
+              [
+                "مَدْرَسَةً",
+                "mad ra sa tan",
+                "mad ra sah",
+                "school (with tanween fatḥah)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "ة with tanween fatḥah:",
+            "text": "When ة carries ـً, as in مَدْرَسَةً, no extra alif is written, so there is no long aa. Stop with -ah like every other ة: mad ra sah."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Check the two dots:",
+            "text": "Only ة, which has two dots above it, turns from t into h. A plain ه (haa, from Chapter 1) has no dots and is an h in both modes: وَجْهٌ is waj hun when linked and wajh when stopped. Here the h is a full consonant, and the tanween is dropped as usual."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading ة as t at a stop (\"mad ra sat\"), or keeping the h while a word still follows. Linked is t (mad ra sa tun); stopped is h (mad ra sah)."
+          }
+        ]
+      },
+      {
+        "id": "what-stays-the-same",
+        "heading": "Endings that never change",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Two kinds of ending sound the same in both modes."
+          },
+          {
+            "type": "text",
+            "text": "**Long vowels.** A word that ends in a long vowel (fatḥah + alif, ḍammah + waaw or kasrah + yaaʔ) keeps it long when you stop. Do not shorten it."
+          },
+          {
+            "type": "text",
+            "text": "**Sukuun.** A word whose last letter carries a sukuun already ends on a consonant. It is already in its stopped shape, so stopping adds nothing and removes nothing."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "in",
+                "ar": "فِي",
+                "translit": "fii",
+                "caption": "Linked: **fii** · Stopped: **fii**",
+                "note": "Long ii at the end."
+              },
+              {
+                "title": "no",
+                "ar": "لَا",
+                "translit": "laa",
+                "caption": "Linked: **laa** · Stopped: **laa**",
+                "note": "Long aa at the end."
+              },
+              {
+                "title": "here",
+                "ar": "هُنَا",
+                "translit": "hu naa",
+                "caption": "Linked: **hu naa** · Stopped: **hu naa**",
+                "note": "Long aa at the end."
+              },
+              {
+                "title": "what",
+                "ar": "مَا",
+                "translit": "maa",
+                "caption": "Linked: **maa** · Stopped: **maa**",
+                "note": "Long aa at the end."
+              },
+              {
+                "title": "from",
+                "ar": "مِنْ",
+                "translit": "min",
+                "caption": "Linked: **min** · Stopped: **min**",
+                "note": "Ends in a sukuun."
+              },
+              {
+                "title": "question word (yes/no)",
+                "ar": "هَلْ",
+                "translit": "hal",
+                "caption": "Linked: **hal** · Stopped: **hal**",
+                "note": "Ends in a sukuun."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Shortening a long vowel at a stop (reading فِي as \"fi\") or adding a vowel after a final sukuun (\"mi ni\"). Long vowels keep their two beats, and a final sukuun stays silent."
+          }
+        ]
+      },
+      {
+        "id": "three-step-routine",
+        "heading": "The three-step routine",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "You now have every conversion. Use them in this order whenever you reach the end of a word:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Link or stop?",
+                "text": "Another word in the same breath: link. End of a phrase or sentence, or a pause: stop."
+              },
+              {
+                "title": "Read the last mark",
+                "text": "Look only at the last letter: short vowel, which tanween, ة, long vowel or sukuun."
+              },
+              {
+                "title": "Apply the table",
+                "text": "Linked: say it in full. Stopped: use the conversion below."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Last letter carries",
+              "Linked",
+              "Stopped",
+              "Example (linked -> stopped)"
+            ],
+            "rows": [
+              [
+                "short vowel ـَ ـُ ـِ",
+                "a / u / i",
+                "dropped",
+                "كَتَبَ  ka ta ba -> ka tab"
+              ],
+              [
+                "tanween ḍammah ـٌ",
+                "un",
+                "dropped",
+                "قَلَمٌ  qa la mun -> qa lam"
+              ],
+              [
+                "tanween kasrah ـٍ",
+                "in",
+                "dropped",
+                "بَيْتٍ  bay tin -> bayt"
+              ],
+              [
+                "tanween fatḥah ـً + alif",
+                "an",
+                "long aa",
+                "بَيْتًا  bay tan -> bay taa"
+              ],
+              [
+                "ة",
+                "t + its vowel",
+                "light h",
+                "مَدْرَسَةٌ  mad ra sa tun -> mad ra sah"
+              ],
+              [
+                "long vowel",
+                "long",
+                "long (same)",
+                "فِي  fii -> fii"
+              ],
+              [
+                "sukuun",
+                "same",
+                "same",
+                "مِنْ  min -> min"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Worked example. You reach the end of the sentence شَجَرَةٌ كَبِيرَةٌ. Step 1: the last word is followed by silence, so stop. Step 2: it ends in ة. Step 3: ة becomes h, so the last word is ka bii rah. The first word still has a word after it, so it stays linked. Whole phrase: sha ja ra tun ka bii rah."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Only the last word is stopped.",
+            "text": "In a phrase, every word except the last stays linked to the one after it. Only the final word of the phrase gets the stopped ending."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Put it together: short phrases",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Read each phrase twice. First **linked**, as if the sentence goes on. Then **stopped**, as if it ends here. Words inside the phrase stay linked either way; only the last word changes. Cover the two right-hand columns, read aloud, then uncover to check. You can also tap Listen."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Phrase",
+              "Meaning",
+              "Linked (more words follow)",
+              "Stopped (phrase ends)"
+            ],
+            "rows": [
+              [
+                "بَيْتٌ كَبِيرٌ",
+                "a big house",
+                "bay tun ka bii run",
+                "bay tun ka biir"
+              ],
+              [
+                "قَلَمٌ جَدِيدٌ",
+                "a new pen",
+                "qa la mun ja dii dun",
+                "qa la mun ja diid"
+              ],
+              [
+                "مَدْرَسَةٌ جَمِيلَةٌ",
+                "a beautiful school",
+                "mad ra sa tun ja mii la tun",
+                "mad ra sa tun ja mii lah"
+              ],
+              [
+                "شَجَرَةٌ كَبِيرَةٌ",
+                "a big tree",
+                "sha ja ra tun ka bii ra tun",
+                "sha ja ra tun ka bii rah"
+              ],
+              [
+                "وَلَدٌ صَغِيرٌ",
+                "a small boy",
+                "wa la dun ṣa ghii run",
+                "wa la dun ṣa ghiir"
+              ],
+              [
+                "فِي بَيْتٍ كَبِيرٍ",
+                "in a big house",
+                "fii bay tin ka bii rin",
+                "fii bay tin ka biir"
+              ],
+              [
+                "مَعَ وَلَدٍ صَغِيرٍ",
+                "with a small boy",
+                "ma ʿa wa la din ṣa ghii rin",
+                "ma ʿa wa la din ṣa ghiir"
+              ],
+              [
+                "أَهْلًا وَسَهْلًا",
+                "welcome",
+                "ʔah lan wa sah lan",
+                "ʔah lan wa sah laa"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Look at مَعَ وَلَدٍ صَغِيرٍ. The first word keeps its final a (مَعَ reads \"ma ʿa\") because another word follows. Only the last word, صَغِيرٍ, loses its ending: ma ʿa wa la din ṣa ghiir."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Reading a new word:",
+            "text": "Look at the last mark before you read the word aloud. It tells you what the word does at a stop, and it keeps you from adding sounds that are not there."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Waṣl (linking) sounds every ending in full; waqf (stopping) cuts the ending back. The marks on the page are the same in both.",
+      "At a stop, a final short vowel and tanween ḍammah or kasrah are dropped, and the word ends on its last consonant.",
+      "Tanween fatḥah with an alif becomes a long aa at a stop: bay tan -> bay taa.",
+      "ة is t when linked and a light h when stopped, also with ـً (no aa): mad ra sa tun -> mad ra sah.",
+      "Long vowels and sukuun stay exactly as they are in both modes.",
+      "Routine: link or stop? Read the last mark. Apply the table. Only the last word of a phrase is stopped."
+    ]
+  },
+  "sheet": {
+    "title": "Word endings, made simple.",
+    "subtitle": "Linking (waṣl) and stopping (waqf): how the last sound of a word changes",
+    "coreIdea": "When another word follows, **sound every ending** (waṣl). At the end of a phrase, **stop** (waqf): drop the final short vowel and -un / -in, turn **-an** into **aa**, and turn **ة** into **-ah**. Long vowels and sukuun never change.",
+    "coreIdeaNote": "Only the last sound changes. The marks on the page stay the same.",
+    "sections": [
+      {
+        "heading": "The three-step routine",
+        "note": "Do this at the end of every word",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Link or stop?",
+                "text": "Another word in the same breath: link. End of phrase or pause: stop."
+              },
+              {
+                "title": "Last mark?",
+                "text": "Short vowel, which tanween, ة, long vowel or sukuun."
+              },
+              {
+                "title": "Use the table",
+                "text": "Linked: say it all. Stopped: convert."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What happens at a stop",
+        "note": "Linked -> stopped",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Last letter",
+              "Linked",
+              "Stopped",
+              "Example"
+            ],
+            "rows": [
+              [
+                "ـَ ـُ ـِ",
+                "a / u / i",
+                "dropped",
+                "كَتَبَ  ka ta ba -> ka tab"
+              ],
+              [
+                "ـٌ  ـٍ",
+                "un / in",
+                "dropped",
+                "قَلَمٌ  qa la mun -> qa lam"
+              ],
+              [
+                "ـً + alif",
+                "an",
+                "long aa",
+                "بَيْتًا  bay tan -> bay taa"
+              ],
+              [
+                "ة",
+                "t",
+                "light h",
+                "مَدْرَسَةٌ  mad ra sa tun -> mad ra sah"
+              ],
+              [
+                "long vowel",
+                "long",
+                "long",
+                "فِي  fii -> fii"
+              ],
+              [
+                "sukuun",
+                "same",
+                "same",
+                "مِنْ  min -> min"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Try it on phrases",
+        "note": "Only the last word is stopped",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "a big house",
+                "ar": "بَيْتٌ كَبِيرٌ",
+                "translit": "bay tun ka bii run",
+                "caption": "Linked: bay tun ka bii run · Stopped: **bay tun ka biir**"
+              },
+              {
+                "title": "a beautiful school",
+                "ar": "مَدْرَسَةٌ جَمِيلَةٌ",
+                "translit": "mad ra sa tun ja mii la tun",
+                "caption": "Linked: mad ra sa tun ja mii la tun · Stopped: **mad ra sa tun ja mii lah**"
+              },
+              {
+                "title": "welcome",
+                "ar": "أَهْلًا وَسَهْلًا",
+                "translit": "ʔah lan wa sah lan",
+                "caption": "Linked: ʔah lan wa sah lan · Stopped: **ʔah lan wa sah laa**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Watch out",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Avoid these mistakes:",
+            "text": "No vowel after the last consonant at a stop (bayt, not bay tu). -an becomes aa (bay taa), but ة with ـً stops with -ah (mad ra sah). Long vowels stay long."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Practice drills.",
+    "exerciseIntro": "Six short drills. Use any phrase from the lesson, or any Arabic you can already read.",
+    "exerciseTips": [
+      {
+        "title": "Last mark first",
+        "text": "Find the last mark before you decide anything."
+      },
+      {
+        "title": "Crisp stops",
+        "text": "End on the consonant. Do not add an \"uh\"."
+      },
+      {
+        "title": "Long stays long",
+        "text": "Two beats on a final long vowel in both modes."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Link or stop?",
+        "method": "Read a line of Arabic. After each word ask: does another word follow in the same breath? Link every word except the last word of the phrase, which you stop.",
+        "example": {
+          "ar": "شَجَرَةٌ كَبِيرَةٌ",
+          "translit": "sha ja ra tun ka bii rah",
+          "note": "Only the last word is stopped."
+        },
+        "contrast": {
+          "ar": "شَجَرَةٌ كَبِيرَةٌ",
+          "translit": "sha ja ra tun ka bii ra tun",
+          "note": "Linked: more words follow."
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Name the last mark",
+        "method": "Cover all but the last letter. Name the mark: short vowel, which tanween, ة, long vowel or sukuun. The mark decides the stopped sound.",
+        "example": {
+          "ar": "بَيْتٍ",
+          "translit": "bayt",
+          "note": "Tanween kasrah: dropped at a stop."
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Turn -an into aa",
+        "method": "Find tanween fatḥah followed by an alif. Linked, say -an. Stopped, say a long aa and hold it two beats.",
+        "example": {
+          "ar": "وَلَدًا",
+          "translit": "wa la daa",
+          "note": "Stopped: -an becomes aa."
+        },
+        "contrast": {
+          "ar": "مَدْرَسَةً",
+          "translit": "mad ra sah",
+          "note": "NO aa: ة stops with -ah."
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "t or h?",
+        "method": "Every final ة is t when linked and a light h when stopped. Say a short a before the h.",
+        "example": {
+          "ar": "شَجَرَةٌ",
+          "translit": "sha ja rah",
+          "note": "Stopped: ة becomes h."
+        },
+        "contrast": {
+          "ar": "شَجَرَةٌ",
+          "translit": "sha ja ra tun",
+          "note": "Linked: ة is t."
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Changes or stays?",
+        "method": "Short vowels, -un and -in drop; -an becomes aa; ة becomes h. Long vowels and sukuun stay. Sort each word before you read it.",
+        "example": {
+          "ar": "هُنَا",
+          "translit": "hu naa",
+          "note": "STAYS: long vowel."
+        },
+        "contrast": {
+          "ar": "قَلَمٌ",
+          "translit": "qa lam",
+          "note": "CHANGES: -un dropped."
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Read twice",
+        "method": "Read each phrase aloud linked, then stopped. Tap Listen and compare only the last word.",
+        "example": {
+          "ar": "أَهْلًا وَسَهْلًا",
+          "translit": "ʔah lan wa sah laa",
+          "note": "Stopped: the last -an becomes aa."
+        },
+        "contrast": {
+          "ar": "أَهْلًا وَسَهْلًا",
+          "translit": "ʔah lan wa sah lan",
+          "note": "Linked: every -an sounded."
+        }
+      }
+    ],
+    "exerciseFooter": "Unsure? Find the last mark, then use the table. Never change the middle of the word."
+  },
+  "cards": [
+    {
+      "id": "ch05-c001",
+      "front": {
+        "ar": "",
+        "en": "What is waṣl?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Linking: another word follows in the same breath, so the ending (short vowel or tanween) is sounded in full. Example: bay tun ka bii run."
+      },
+      "translit": "waṣl",
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-c002",
+      "front": {
+        "ar": "",
+        "en": "What is waqf?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stopping: you end a phrase or sentence, or pause, so the ending is cut back and the word finishes on a consonant. Example: bay tun ka biir."
+      },
+      "translit": "waqf",
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-c003",
+      "front": {
+        "ar": "",
+        "en": "You stop on a word that ends in a short vowel (a, u or i). What do you say?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Drop the vowel and end on the last consonant. ka ta ba -> ka tab."
+      },
+      "translit": "ka ta ba / ka tab",
+      "tags": [
+        "rule",
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c004",
+      "front": {
+        "ar": "",
+        "en": "You stop on a word that ends in tanween ḍammah (-un) or tanween kasrah (-in). What do you say?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Drop the whole ending, vowel and n. qa la mun -> qa lam; bay tin -> bayt."
+      },
+      "translit": "qa la mun / qa lam",
+      "tags": [
+        "rule",
+        "tanween"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c005",
+      "front": {
+        "ar": "",
+        "en": "You stop on a word that ends in tanween fatḥah (-an) followed by an alif. What do you say?"
+      },
+      "back": {
+        "ar": "",
+        "en": "-an becomes a long aa. bay tan -> bay taa."
+      },
+      "translit": "bay tan / bay taa",
+      "tags": [
+        "rule",
+        "tanween"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c006",
+      "front": {
+        "ar": "",
+        "en": "How is a final ة read when linked, and when stopped?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: t, with its vowel or tanween (mad ra sa tun). Stopped: a light h (mad ra sah)."
+      },
+      "translit": "mad ra sa tun / mad ra sah",
+      "tags": [
+        "rule",
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c007",
+      "front": {
+        "ar": "",
+        "en": "A word ends in ة with tanween fatḥah (ـً). How do you stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "With -ah, like any ة. No alif is written, so there is no long aa. mad ra sa tan -> mad ra sah."
+      },
+      "translit": "mad ra sa tan / mad ra sah",
+      "tags": [
+        "rule",
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c008",
+      "front": {
+        "ar": "",
+        "en": "Which endings are the same whether you link or stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Long vowels (fii, hu naa) and sukuun (min). Nothing is added or removed."
+      },
+      "translit": "hu naa / hu naa",
+      "tags": [
+        "rule",
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c009",
+      "front": {
+        "ar": "",
+        "en": "What are the three steps for reading a word ending?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. Link or stop? 2. Read the last mark. 3. Apply the table."
+      },
+      "translit": "",
+      "tags": [
+        "routine"
+      ],
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-c010",
+      "front": {
+        "ar": "",
+        "en": "In a phrase, which words are stopped?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Only the last word. Earlier words stay linked: bay tun ka biir."
+      },
+      "translit": "bay tun ka biir",
+      "tags": [
+        "rule",
+        "phrase"
+      ],
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-c011",
+      "front": {
+        "ar": "بَيْتٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: bay tun. Stopped: bayt. Meaning: house. Tanween ḍammah (-un) is dropped at a stop."
+      },
+      "translit": "bay tun / bayt",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c012",
+      "front": {
+        "ar": "قَلَمٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: qa la mun. Stopped: qa lam. Meaning: pen. Tanween ḍammah (-un) is dropped at a stop."
+      },
+      "translit": "qa la mun / qa lam",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c013",
+      "front": {
+        "ar": "بَابٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: baa bun. Stopped: baab. Meaning: door. Tanween ḍammah (-un) is dropped at a stop."
+      },
+      "translit": "baa bun / baab",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c014",
+      "front": {
+        "ar": "وَلَدٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: wa la dun. Stopped: wa lad. Meaning: boy. Tanween ḍammah (-un) is dropped at a stop."
+      },
+      "translit": "wa la dun / wa lad",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c015",
+      "front": {
+        "ar": "كَبِيرٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ka bii run. Stopped: ka biir. Meaning: big. Tanween ḍammah (-un) is dropped at a stop."
+      },
+      "translit": "ka bii run / ka biir",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c016",
+      "front": {
+        "ar": "جَدِيدٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ja dii dun. Stopped: ja diid. Meaning: new. Tanween ḍammah (-un) is dropped at a stop."
+      },
+      "translit": "ja dii dun / ja diid",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c017",
+      "front": {
+        "ar": "مَاءٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: maa ʔun. Stopped: maaʔ. Meaning: water. Tanween ḍammah (-un) is dropped at a stop."
+      },
+      "translit": "maa ʔun / maaʔ",
+      "tags": [
+        "tanween-damma"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c018",
+      "front": {
+        "ar": "بَيْتٍ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: bay tin. Stopped: bayt. Meaning: house. Tanween kasrah (-in) is dropped at a stop."
+      },
+      "translit": "bay tin / bayt",
+      "tags": [
+        "tanween-kasra"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c019",
+      "front": {
+        "ar": "بَابٍ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: baa bin. Stopped: baab. Meaning: door. Tanween kasrah (-in) is dropped at a stop."
+      },
+      "translit": "baa bin / baab",
+      "tags": [
+        "tanween-kasra"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c020",
+      "front": {
+        "ar": "وَلَدٍ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: wa la din. Stopped: wa lad. Meaning: boy. Tanween kasrah (-in) is dropped at a stop."
+      },
+      "translit": "wa la din / wa lad",
+      "tags": [
+        "tanween-kasra"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c021",
+      "front": {
+        "ar": "بَيْتًا",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: bay tan. Stopped: bay taa. Meaning: house. Tanween fatḥah (-an) becomes a long aa at a stop."
+      },
+      "translit": "bay tan / bay taa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c022",
+      "front": {
+        "ar": "قَلَمًا",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: qa la man. Stopped: qa la maa. Meaning: pen. Tanween fatḥah (-an) becomes a long aa at a stop."
+      },
+      "translit": "qa la man / qa la maa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c023",
+      "front": {
+        "ar": "شُكْرًا",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: shuk ran. Stopped: shuk raa. Meaning: thanks. Tanween fatḥah (-an) becomes a long aa at a stop."
+      },
+      "translit": "shuk ran / shuk raa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c024",
+      "front": {
+        "ar": "أَهْلًا",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ʔah lan. Stopped: ʔah laa. Meaning: welcome. Tanween fatḥah (-an) becomes a long aa at a stop."
+      },
+      "translit": "ʔah lan / ʔah laa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c025",
+      "front": {
+        "ar": "مَرْحَبًا",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: mar ḥa ban. Stopped: mar ḥa baa. Meaning: hello. Tanween fatḥah (-an) becomes a long aa at a stop."
+      },
+      "translit": "mar ḥa ban / mar ḥa baa",
+      "tags": [
+        "tanween-fatha"
+      ],
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-c026",
+      "front": {
+        "ar": "مَدْرَسَةٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: mad ra sa tun. Stopped: mad ra sah. Meaning: school. ة is t when linked and a light h when stopped."
+      },
+      "translit": "mad ra sa tun / mad ra sah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c027",
+      "front": {
+        "ar": "شَجَرَةٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: sha ja ra tun. Stopped: sha ja rah. Meaning: tree. ة is t when linked and a light h when stopped."
+      },
+      "translit": "sha ja ra tun / sha ja rah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c028",
+      "front": {
+        "ar": "جَمِيلَةٌ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ja mii la tun. Stopped: ja mii lah. Meaning: beautiful. ة is t when linked and a light h when stopped."
+      },
+      "translit": "ja mii la tun / ja mii lah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c029",
+      "front": {
+        "ar": "مَدْرَسَةً",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: mad ra sa tan. Stopped: mad ra sah. Meaning: school. ة with ـً has no alif, so it stops with -ah (no aa)."
+      },
+      "translit": "mad ra sa tan / mad ra sah",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-c030",
+      "front": {
+        "ar": "كَتَبَ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ka ta ba. Stopped: ka tab. Meaning: he wrote. The final short vowel is dropped at a stop."
+      },
+      "translit": "ka ta ba / ka tab",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c031",
+      "front": {
+        "ar": "ذَهَبَ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: dha ha ba. Stopped: dha hab. Meaning: he went. The final short vowel is dropped at a stop."
+      },
+      "translit": "dha ha ba / dha hab",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c032",
+      "front": {
+        "ar": "فَتَحَ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: fa ta ḥa. Stopped: fa taḥ. Meaning: he opened. The final short vowel is dropped at a stop."
+      },
+      "translit": "fa ta ḥa / fa taḥ",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c033",
+      "front": {
+        "ar": "أَحْمَدُ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ʔaḥ ma du. Stopped: ʔaḥ mad. Meaning: Aḥmad (a name). The final short vowel is dropped at a stop."
+      },
+      "translit": "ʔaḥ ma du / ʔaḥ mad",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c034",
+      "front": {
+        "ar": "أَحْمَدِ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ʔaḥ ma di. Stopped: ʔaḥ mad. Meaning: Aḥmad (a name). The final short vowel is dropped at a stop."
+      },
+      "translit": "ʔaḥ ma di / ʔaḥ mad",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-c035",
+      "front": {
+        "ar": "فِي",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: fii. Stopped: fii. Meaning: in. Long ii stays long."
+      },
+      "translit": "fii / fii",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c036",
+      "front": {
+        "ar": "لَا",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: laa. Stopped: laa. Meaning: no. Long aa stays long."
+      },
+      "translit": "laa / laa",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c037",
+      "front": {
+        "ar": "هُنَا",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: hu naa. Stopped: hu naa. Meaning: here. Long aa stays long."
+      },
+      "translit": "hu naa / hu naa",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c038",
+      "front": {
+        "ar": "مِنْ",
+        "en": "Say it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: min. Stopped: min. Meaning: from. Ends in a sukuun: nothing changes."
+      },
+      "translit": "min / min",
+      "tags": [
+        "unchanged"
+      ],
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-c039",
+      "front": {
+        "ar": "بَيْتٌ كَبِيرٌ",
+        "en": "Read it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: bay tun ka bii run. Stopped: bay tun ka biir. Meaning: a big house. Only the last word is stopped."
+      },
+      "translit": "bay tun ka bii run / bay tun ka biir",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c040",
+      "front": {
+        "ar": "مَدْرَسَةٌ جَمِيلَةٌ",
+        "en": "Read it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: mad ra sa tun ja mii la tun. Stopped: mad ra sa tun ja mii lah. Meaning: a beautiful school. Only the last word is stopped."
+      },
+      "translit": "mad ra sa tun ja mii la tun / mad ra sa tun ja mii lah",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c041",
+      "front": {
+        "ar": "أَهْلًا وَسَهْلًا",
+        "en": "Read it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: ʔah lan wa sah lan. Stopped: ʔah lan wa sah laa. Meaning: welcome. Only the last word is stopped."
+      },
+      "translit": "ʔah lan wa sah lan / ʔah lan wa sah laa",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c042",
+      "front": {
+        "ar": "فِي بَيْتٍ كَبِيرٍ",
+        "en": "Read it linked, then stopped."
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: fii bay tin ka bii rin. Stopped: fii bay tin ka biir. Meaning: in a big house. Only the last word is stopped."
+      },
+      "translit": "fii bay tin ka bii rin / fii bay tin ka biir",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-c043",
+      "front": {
+        "ar": "وَجْهٌ",
+        "en": "Say it linked, then stopped. Does the final letter change?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Linked: waj hun. Stopped: wajh. Meaning: face. This is a plain ه (no dots), so the h stays an h; only the tanween is dropped. ة (two dots) would turn from t to h."
+      },
+      "translit": "waj hun / wajh",
+      "tags": [
+        "taa-marbuutah",
+        "contrast"
+      ],
+      "source": "lesson:taa-marbuutah-endings"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch05-q001",
+      "prompt": {
+        "en": "You link a word to the next one in the same breath. What happens to its ending?"
+      },
+      "options": [
+        {
+          "en": "Every ending is sounded in full"
+        },
+        {
+          "en": "The final vowel is dropped"
+        },
+        {
+          "en": "Only the tanween is sounded"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Linking (waṣl) means every ending is sounded in full; dropping the ending belongs to stopping (waqf).",
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-q002",
+      "prompt": {
+        "en": "You finish a sentence on this word. Which mode do you use?"
+      },
+      "options": [
+        {
+          "en": "Waqf (stopping)"
+        },
+        {
+          "en": "Waṣl (linking)"
+        },
+        {
+          "en": "Neither: endings are always read in full"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At the end of a phrase or sentence you stop (waqf) and cut the ending back.",
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-q003",
+      "prompt": {
+        "en": "The spelling of بَيْتٌ stays the same. What changes between linking and stopping?"
+      },
+      "options": [
+        {
+          "en": "The marks are rewritten"
+        },
+        {
+          "en": "The vowel in the middle is shortened"
+        },
+        {
+          "en": "Only how you say the last syllable"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The written marks never change, and the inside of the word is read the same in both modes. Only the final syllable changes.",
+      "source": "lesson:two-ways-to-read"
+    },
+    {
+      "id": "ch05-q004",
+      "prompt": {
+        "en": "How is this read when another word follows (linked)?",
+        "ar": "بَيْتٌ"
+      },
+      "options": [
+        {
+          "en": "bayt"
+        },
+        {
+          "en": "bay tin"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bay tan"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween ḍammah is sounded in full when linking: -un.",
+      "source": "lesson:linking-sounds-everything"
+    },
+    {
+      "id": "ch05-q005",
+      "prompt": {
+        "en": "How is this read when another word follows (linked)?",
+        "ar": "كَتَبَ"
+      },
+      "options": [
+        {
+          "en": "ka ta ba"
+        },
+        {
+          "en": "ka tab"
+        },
+        {
+          "en": "ka ta bu"
+        },
+        {
+          "en": "ka ta baa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Linked, the final fatḥah is sounded as a short a.",
+      "source": "lesson:linking-sounds-everything"
+    },
+    {
+      "id": "ch05-q006",
+      "prompt": {
+        "en": "How is this read when another word follows (linked)?",
+        "ar": "بَيْتًا"
+      },
+      "options": [
+        {
+          "en": "bay taa"
+        },
+        {
+          "en": "bayt"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bay tan"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Linked, tanween fatḥah is -an and the alif after it is silent.",
+      "source": "lesson:linking-sounds-everything"
+    },
+    {
+      "id": "ch05-q007",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "بَيْتٌ"
+      },
+      "options": [
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bayt"
+        },
+        {
+          "en": "bay taa"
+        },
+        {
+          "en": "bay tu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "At a stop, tanween ḍammah is dropped completely, so the word ends on the consonant: bayt.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q008",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "قَلَمٌ"
+      },
+      "options": [
+        {
+          "en": "qa lam"
+        },
+        {
+          "en": "qa la mun"
+        },
+        {
+          "en": "qa la maa"
+        },
+        {
+          "en": "qa la mu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween ḍammah (-un) is dropped at a stop: qa lam.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q009",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "بَابٍ"
+      },
+      "options": [
+        {
+          "en": "baa bin"
+        },
+        {
+          "en": "baa baa"
+        },
+        {
+          "en": "baab"
+        },
+        {
+          "en": "baa bi"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween kasrah (-in) is dropped at a stop. The long aa inside the word stays long: baab.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q010",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "كَتَبَ"
+      },
+      "options": [
+        {
+          "en": "ka ta ba"
+        },
+        {
+          "en": "ka tab"
+        },
+        {
+          "en": "ka ta baa"
+        },
+        {
+          "en": "ka ta bu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A final short vowel is dropped at a stop: ka tab.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q011",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "أَحْمَدِ"
+      },
+      "options": [
+        {
+          "en": "ʔaḥ mad"
+        },
+        {
+          "en": "ʔaḥ ma di"
+        },
+        {
+          "en": "ʔaḥ maa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The final kasrah is dropped at a stop. Aḥmad with any of the three short endings stops as ʔaḥ mad.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q012",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "مَاءٌ"
+      },
+      "options": [
+        {
+          "en": "maa ʔun"
+        },
+        {
+          "en": "maaʔ"
+        },
+        {
+          "en": "maa ʔaa"
+        },
+        {
+          "en": "maa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween ḍammah is dropped at a stop, so the word ends on the hamzah: maaʔ.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q013",
+      "prompt": {
+        "en": "What happens to tanween ḍammah (-un) when you stop?"
+      },
+      "options": [
+        {
+          "en": "It disappears completely, the n included"
+        },
+        {
+          "en": "It becomes a long uu"
+        },
+        {
+          "en": "Only the n goes, so you say -u"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Both the vowel and the n are dropped, and the word ends on its last consonant.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q014",
+      "prompt": {
+        "en": "Someone stops on وَلَدٌ and says \"wa la du\". What is wrong?"
+      },
+      "options": [
+        {
+          "en": "A vowel is left on the end; it should be wa lad"
+        },
+        {
+          "en": "The tanween should have become aa"
+        },
+        {
+          "en": "Nothing is wrong"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At a stop no vowel is left after the last consonant. Tanween ḍammah does not turn into aa; only fatḥah tanween does.",
+      "source": "lesson:stopping-short-vowels"
+    },
+    {
+      "id": "ch05-q015",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "وَلَدًا"
+      },
+      "options": [
+        {
+          "en": "wa la dan"
+        },
+        {
+          "en": "wa lad"
+        },
+        {
+          "en": "wa la daa"
+        },
+        {
+          "en": "wa la dah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween fatḥah with an alif becomes a long aa at a stop: wa la daa.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q016",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "شُكْرًا"
+      },
+      "options": [
+        {
+          "en": "shuk ran"
+        },
+        {
+          "en": "shukr"
+        },
+        {
+          "en": "shuk raa"
+        },
+        {
+          "en": "shuk rah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween fatḥah becomes a long aa at a stop. It is not dropped like the other tanweens.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q017",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "مَرْحَبًا"
+      },
+      "options": [
+        {
+          "en": "mar ḥa baa"
+        },
+        {
+          "en": "mar ḥa ban"
+        },
+        {
+          "en": "mar ḥab"
+        },
+        {
+          "en": "mar ḥa bah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "-an becomes aa at a stop: mar ḥa baa.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q018",
+      "prompt": {
+        "en": "Which tanween turns into a long vowel when you stop?"
+      },
+      "options": [
+        {
+          "en": "Tanween fatḥah (-an)"
+        },
+        {
+          "en": "Tanween ḍammah (-un)"
+        },
+        {
+          "en": "Tanween kasrah (-in)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only tanween fatḥah becomes aa. Tanween ḍammah and kasrah are simply dropped.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q019",
+      "prompt": {
+        "en": "Which alif is silent when linking but sounded as aa when stopping?"
+      },
+      "options": [
+        {
+          "ar": "بَابٌ"
+        },
+        {
+          "ar": "بَيْتًا"
+        },
+        {
+          "ar": "هُنَا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "In بَيْتًا the alif only carries the tanween: silent linked (bay tan), aa stopped (bay taa). In the other words the alif is part of a long vowel and is always sounded.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q020",
+      "prompt": {
+        "en": "Which written word is read \"qa la maa\" when stopped?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمًا"
+        },
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "قَلَمٍ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only tanween fatḥah with an alif turns into aa. The other two stop as qa lam.",
+      "source": "lesson:stopping-an-becomes-aa"
+    },
+    {
+      "id": "ch05-q021",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "مَدْرَسَةٌ"
+      },
+      "options": [
+        {
+          "en": "mad ra sat"
+        },
+        {
+          "en": "mad ra sa tun"
+        },
+        {
+          "en": "mad ra sah"
+        },
+        {
+          "en": "mad ra saa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "A final ة becomes a light h when you stop: mad ra sah.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q022",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "مَدْرَسَةً"
+      },
+      "options": [
+        {
+          "en": "mad ra saa"
+        },
+        {
+          "en": "mad ra sah"
+        },
+        {
+          "en": "mad ra sa tan"
+        },
+        {
+          "en": "mad ra sat"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ة with ـً has no alif, so there is no long aa. It stops with -ah like every other ة.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q023",
+      "prompt": {
+        "en": "This word is followed by another word. How is it read?",
+        "ar": "شَجَرَةٌ"
+      },
+      "options": [
+        {
+          "en": "sha ja rah"
+        },
+        {
+          "en": "sha ja run"
+        },
+        {
+          "en": "sha ja raa"
+        },
+        {
+          "en": "sha ja ra tun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Linked, ة is an ordinary t and keeps its vowel or tanween: sha ja ra tun.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q024",
+      "prompt": {
+        "en": "Which word ends in -ah when you stop?"
+      },
+      "options": [
+        {
+          "ar": "شَجَرٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "شَجَرًا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only the word with ة gives -ah. شَجَرٌ stops as sha jar and شَجَرًا stops as sha ja raa.",
+      "source": "lesson:taa-marbuutah-endings"
+    },
+    {
+      "id": "ch05-q025",
+      "prompt": {
+        "en": "How is this read when you stop (end of phrase)?",
+        "ar": "فِي"
+      },
+      "options": [
+        {
+          "en": "fii"
+        },
+        {
+          "en": "fi"
+        },
+        {
+          "en": "fi yaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A final long vowel stays long when you stop.",
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-q026",
+      "prompt": {
+        "en": "Which word sounds different when you stop?"
+      },
+      "options": [
+        {
+          "ar": "بَيْتٌ"
+        },
+        {
+          "ar": "مِنْ"
+        },
+        {
+          "ar": "هَلْ"
+        },
+        {
+          "ar": "لَا"
+        }
+      ],
+      "correct": 0,
+      "explanation": "مِنْ, هَلْ and لَا already end in a sukuun or a long vowel, so they do not change. بَيْتٌ loses its -un.",
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-q027",
+      "prompt": {
+        "en": "Which word is read the same linked and stopped?"
+      },
+      "options": [
+        {
+          "ar": "كَبِيرٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "مَا"
+        },
+        {
+          "ar": "بَيْتًا"
+        }
+      ],
+      "correct": 2,
+      "explanation": "مَا ends in a long vowel, which never changes. The other three change their endings at a stop.",
+      "source": "lesson:what-stays-the-same"
+    },
+    {
+      "id": "ch05-q028",
+      "prompt": {
+        "en": "You read the sentence بَيْتٌ كَبِيرٌ and stop at its end. Which words are stopped?"
+      },
+      "options": [
+        {
+          "en": "Both words"
+        },
+        {
+          "en": "Only the first word"
+        },
+        {
+          "en": "Only the last word"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Only the last word of a phrase is stopped. The first word stays linked: bay tun ka biir.",
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-q029",
+      "prompt": {
+        "en": "What is the first question in the three-step routine?"
+      },
+      "options": [
+        {
+          "en": "Am I linking to another word or stopping?"
+        },
+        {
+          "en": "Which grammar case does the ending show?"
+        },
+        {
+          "en": "How many letters does the word have?"
+        }
+      ],
+      "correct": 0,
+      "explanation": "First decide link or stop. Then read the last mark, then apply the table. You never need grammar.",
+      "source": "lesson:three-step-routine"
+    },
+    {
+      "id": "ch05-q030",
+      "prompt": {
+        "en": "Read this phrase linked (more words follow).",
+        "ar": "فِي بَيْتٍ كَبِيرٍ"
+      },
+      "options": [
+        {
+          "en": "fii bay tin ka biir"
+        },
+        {
+          "en": "fii bayt ka biir"
+        },
+        {
+          "en": "fii bay tan ka bii ran"
+        },
+        {
+          "en": "fii bay tin ka bii rin"
+        }
+      ],
+      "correct": 3,
+      "explanation": "When linking, every ending is sounded in full.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q031",
+      "prompt": {
+        "en": "Read this phrase stopped (it ends here).",
+        "ar": "فِي بَيْتٍ كَبِيرٍ"
+      },
+      "options": [
+        {
+          "en": "fii bay tin ka bii rin"
+        },
+        {
+          "en": "fii bay tin ka biir"
+        },
+        {
+          "en": "fii bayt ka biir"
+        },
+        {
+          "en": "fii bay tin ka bii raa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only the last word is stopped: kasrah tanween is dropped on it. Earlier words stay linked.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q032",
+      "prompt": {
+        "en": "Read this phrase stopped (it ends here).",
+        "ar": "أَهْلًا وَسَهْلًا"
+      },
+      "options": [
+        {
+          "en": "ʔah lan wa sah laa"
+        },
+        {
+          "en": "ʔah laa wa sah laa"
+        },
+        {
+          "en": "ʔah lan wa sah lan"
+        },
+        {
+          "en": "ʔah lan wa sahl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only the last -an becomes aa. The first word stays linked.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q033",
+      "prompt": {
+        "en": "Read this phrase stopped (it ends here).",
+        "ar": "مَدْرَسَةٌ جَمِيلَةٌ"
+      },
+      "options": [
+        {
+          "en": "mad ra sah ja mii lah"
+        },
+        {
+          "en": "mad ra sa tun ja mii lat"
+        },
+        {
+          "en": "mad ra sa tun ja mii lah"
+        },
+        {
+          "en": "mad ra sa tun ja mii la tun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The first ة stays t because a word follows. Only the final ة becomes h.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q034",
+      "prompt": {
+        "en": "Read this phrase stopped (it ends here).",
+        "ar": "مَعَ وَلَدٍ صَغِيرٍ"
+      },
+      "options": [
+        {
+          "en": "maʿ wa lad ṣa ghiir"
+        },
+        {
+          "en": "ma ʿa wa la din ṣa ghiir"
+        },
+        {
+          "en": "ma ʿa wa la din ṣa ghii rin"
+        },
+        {
+          "en": "ma ʿa wa la din ṣa ghii raa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only the last word is stopped. مَعَ keeps its final a and وَلَدٍ keeps its -in because other words follow.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch05-q035",
+      "prompt": {
+        "en": "Which word changes a letter from t to h when you stop?"
+      },
+      "options": [
+        {
+          "ar": "وَجْهٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "مِنْ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only ة (two dots) is t when linked and h when stopped. In وَجْهٌ the ه is already an h in both modes, and مِنْ ends in a sukuun.",
+      "source": "lesson:taa-marbuutah-endings"
+    }
+  ]
+}

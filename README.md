@@ -1,3 +1,3 @@
 # Arabic Study Kit
 
-Flashcards and quizzes for *Beginner's Guide to Arabic Literacy*. Open the app: `app/`.
+Arabic reading lessons, flashcards and quizzes (course 1 follows a textbook; course 2, Arabic Reading Basics, needs no book). Open the app: `app/`.

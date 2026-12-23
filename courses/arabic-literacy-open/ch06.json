@@ -1,0 +1,2683 @@
+{
+  "chapter": 6,
+  "title": "Letter Combinations and the Article",
+  "sheet": {
+    "title": "Letter combinations and the article, made simple.",
+    "subtitle": "Lam-alif, the word 'the', sun and moon letters, and the connecting alif",
+    "coreIdea": "The word for 'the' is **ال**. Check the next letter: a **moon letter** keeps the laam (**ʔal qa ma ru**), a **sun letter** swallows the laam and doubles (**ʔash sham su**).",
+    "coreIdeaNote": "After another word the alif of ال is silent: **wal qa ma ru**.",
+    "sections": [
+      {
+        "heading": "Lam-alif: one shape",
+        "note": "ل + ا, read laa",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALONE",
+                "ar": "لَا",
+                "translit": "laa",
+                "caption": "no"
+              },
+              {
+                "title": "MIDDLE",
+                "ar": "سَلَامٌ",
+                "translit": "sa laa mun",
+                "caption": "peace"
+              },
+              {
+                "title": "END",
+                "ar": "أَهْلًا",
+                "translit": "ʔah lan",
+                "caption": "welcome"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The article ال",
+        "note": "attached to the noun, no space",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MOON WORD",
+                "arFrom": "قَمَرٌ",
+                "ar": "اَلْقَمَرُ",
+                "translit": "ʔal qa ma ru",
+                "caption": "the moon"
+              },
+              {
+                "title": "SUN WORD",
+                "arFrom": "شَمْسٌ",
+                "ar": "اَلشَّمْسُ",
+                "translit": "ʔash sham su",
+                "caption": "the sun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sun or moon?",
+        "note": "14 + 14 letters",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Team",
+              "Letters",
+              "How it sounds",
+              "Sign in vowelled text"
+            ],
+            "rows": [
+              [
+                "Moon",
+                "ء ب ج ح خ ع غ ف ق ك م ه و ي",
+                "laam heard: ʔal",
+                "sukuun on the laam"
+              ],
+              [
+                "Sun",
+                "ت ث د ذ ر ز س ش ص ض ط ظ ل ن",
+                "laam silent, letter doubled",
+                "shaddah on the next letter"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      },
+      {
+        "heading": "The connecting alif",
+        "note": "silent after another word",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Start",
+                "text": "اَلْقَمَرُ -> **ʔal qa ma ru**"
+              },
+              {
+                "title": "After a word",
+                "text": "وَالْقَمَرُ -> **wal qa ma ru**. Drop the alif."
+              },
+              {
+                "title": "Sun letter",
+                "text": "وَالشَّمْسُ -> **wash sham su**. Drop the alif, double the letter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Three alifs to tell apart",
+        "note": "check for a hamzah sign",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Job",
+              "Clue",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Long aa",
+                "inside a word, after fatḥah",
+                "بَابٌ · baa bun"
+              ],
+              [
+                "Hamzah seat",
+                "carries أ or إ, always pronounced",
+                "وَأَسَدٌ · wa ʔa sa dun"
+              ],
+              [
+                "Connecting alif",
+                "starts the word, no hamzah sign",
+                "وَابْنٌ · wab nun"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Practice drills.",
+    "exerciseIntro": "Seven short drills. Use the words from the lesson, or any fully vowelled text you can find.",
+    "exerciseTips": [
+      {
+        "title": "Read right to left",
+        "text": "Take one word at a time and decide moon or sun before you speak."
+      },
+      {
+        "title": "Look for the shaddah",
+        "text": "A shaddah on the first letter after ال is your sun-letter signal."
+      },
+      {
+        "title": "Add وَ",
+        "text": "Putting وَ in front of a word shows at once whether an alif is silent."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Lam-alif or alif-laam?",
+        "method": "Read right to left. If a laam comes first and leans across the alif, it is لا (laa). If an upright alif comes first and the laam stands beside it, it is the article ال.",
+        "example": {
+          "ar": "لَا",
+          "translit": "laa",
+          "note": "Lam-alif · laam first"
+        },
+        "contrast": {
+          "ar": "اَلْبَيْتُ",
+          "translit": "ʔal bay tu",
+          "note": "Article · alif first"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Sort ال words into sun and moon",
+        "method": "Take the first letter after ال and check the lists. Sun letter: skip the laam and double that letter. Moon letter: say ʔal. With marks, a shaddah means sun and a sukuun on the laam means moon.",
+        "example": {
+          "ar": "اَلنَّجْمُ",
+          "translit": "ʔan naj mu",
+          "note": "SUN · ن is a sun letter, doubled"
+        },
+        "contrast": {
+          "ar": "اَلْجَمَلُ",
+          "translit": "ʔal ja ma lu",
+          "note": "MOON · ج is a moon letter"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Read ال words aloud",
+        "method": "Say ʔal for a moon word. For a sun word, say ʔa, then the sun letter twice, then the rest of the word. Tap Listen to check each one.",
+        "example": {
+          "ar": "اَلصَّبَاحُ",
+          "translit": "ʔaṣ ṣa baa ḥu",
+          "note": "the morning · ṣ doubled"
+        },
+        "contrast": {
+          "ar": "اَلْعَيْنُ",
+          "translit": "ʔal ʿay nu",
+          "note": "the eye · laam heard"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Add وَ, بِ or فِي in front",
+        "method": "Put the small word before an ال word. Drop the alif of ال and join the sound before it straight onto the laam. For a sun word, the laam is still silent and the letter is doubled.",
+        "example": {
+          "ar": "وَالْبَيْتُ",
+          "translit": "wal bay tu",
+          "note": "and the house · alif silent"
+        },
+        "contrast": {
+          "ar": "وَالرَّجُلُ",
+          "translit": "war ra ju lu",
+          "note": "and the man · sun letter, doubled"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Name each alif",
+        "method": "Label every alif in a vowelled word as long aa, hamzah seat, or connecting alif. Ask: inside the word after fatḥah? Hamzah sign on it? Neither sign nor fatḥah before it? Then it is connecting.",
+        "example": {
+          "ar": "اَلْأَسَدُ",
+          "translit": "ʔal ʔa sa du",
+          "note": "first alif connecting · second carries hamzah"
+        },
+        "contrast": {
+          "ar": "بَابٌ",
+          "translit": "baa bun",
+          "note": "the alif is a long aa"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Does the first sound survive وَ?",
+        "method": "Put وَ before words that begin with an alif and say them. A hamzah sign means you still hear ʔ. No hamzah sign means the alif vanishes and the next consonant attaches to the waaw.",
+        "example": {
+          "ar": "وَأُمٌّ",
+          "translit": "wa ʔum mun",
+          "note": "hamzah stays"
+        },
+        "contrast": {
+          "ar": "وَاسْمٌ",
+          "translit": "was mun",
+          "note": "connecting alif, silent"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Read short phrases",
+        "method": "Go word by word from right to left. Mark each ال as moon or sun, drop any alif that follows another word, and spot lam-alif shapes. Then read the whole phrase smoothly.",
+        "example": {
+          "ar": "اَللَّيْلُ وَالنَّهَارُ",
+          "translit": "ʔal lay lu wan na haa ru",
+          "note": "the night and the day"
+        }
+      }
+    ]
+  },
+  "lesson": {
+    "intro": "After this chapter you can read the lam-alif shape, recognise the word for 'the' (ال) and read it correctly with sun and moon letters, and know when an alif is pronounced and when it is silent.",
+    "sections": [
+      {
+        "id": "lam-alif",
+        "heading": "Laam + alif: one shape for two letters",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabic has one place where two neighbouring letters are fused into a single shape. When a **laam** (ل) is directly followed by an **alif** (ا), the two strokes cross like a narrow X and are written as **لا**. This shape is called the **lam-alif**."
+          },
+          {
+            "type": "text",
+            "text": "The sound does not change. You still read the laam first and then the alif, which here is a long **aa**: **laa**. Arabic is written right to left, so the laam is the stroke on the right. Remember that an alif never joins the letter after it, so the lam-alif always ends a connection: whatever comes next starts a new shape."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ALONE",
+                "kicker": "meaning: no",
+                "ar": "لَا",
+                "translit": "laa",
+                "caption": "ل + ا = **laa**"
+              },
+              {
+                "title": "IN THE MIDDLE",
+                "kicker": "meaning: peace",
+                "ar": "سَلَامٌ",
+                "translit": "sa laa mun",
+                "caption": "The siin joins to the laam; the miim starts a new shape"
+              },
+              {
+                "title": "AFTER A JOINING LETTER",
+                "kicker": "meaning: without",
+                "ar": "بِلَا",
+                "translit": "bi laa",
+                "caption": "The baaʔ joins to the lam-alif"
+              },
+              {
+                "title": "AFTER WAAW",
+                "kicker": "meaning: and not",
+                "ar": "وَلَا",
+                "translit": "wa laa",
+                "note": "Waaw never joins the next letter, so the lam-alif stands on its own."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "WITH TANWEEN AT THE END",
+                "kicker": "meaning: welcome",
+                "ar": "أَهْلًا",
+                "translit": "ʔah lan",
+                "note": "The tanween sits on the laam. The alif after it is only a carrier and adds no long aa."
+              },
+              {
+                "title": "ANOTHER IN THE MIDDLE",
+                "kicker": "meaning: three",
+                "ar": "ثَلَاثَةٌ",
+                "translit": "tha laa tha tun",
+                "note": "One lam-alif. The thaaʔ after it starts a new shape."
+              },
+              {
+                "title": "ENDING IN ة",
+                "kicker": "meaning: prayer",
+                "ar": "صَلَاةٌ",
+                "translit": "ṣa laa tun"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The same crossed shape also appears when the alif carries a **hamzah**. Then it is a laam followed by a hamzah alif (لأ or لإ), and you read the laam with its vowel and then the hamzah: **laʔ**. The hamzah stays pronounced, and it carries its own vowel."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LAAM + HAMZAH",
+                "kicker": "meaning: because",
+                "ar": "لِأَنَّ",
+                "translit": "li ʔan na",
+                "note": "The laam has a kasrah, then the hamzah starts the next syllable."
+              },
+              {
+                "title": "IN THE MIDDLE",
+                "kicker": "meaning: he filled",
+                "ar": "مَلَأَ",
+                "translit": "ma la ʔa",
+                "note": "Laam, then a hamzah on alif: no long aa here."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Do not confuse **لا** (laam first) with **ال** (alif first), which you meet in the next sections as the word 'the'. In لا the laam is on the right and leans across the alif. In ال the alif stands upright on the right and the laam is beside it."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading لَا as **ʔal**. Always check which letter comes first. Laam first means **laa**, alif first means the start of **ʔal**."
+          }
+        ]
+      },
+      {
+        "id": "laam-neighbours",
+        "heading": "Laam next to jiim, ḥaa and khaa",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Some letter pairs are drawn very close together. In handwriting and in many fonts, a laam followed by **jiim** (ج), **ḥaa** (ح) or **khaa** (خ) leans in and meets the head of the next letter on a slant, so the pair looks like one slightly new shape. It is still two letters, in the normal order, and they keep their own sounds."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LAAM + JIIM",
+                "kicker": "meaning: ice, snow",
+                "ar": "ثَلْجٌ",
+                "translit": "thal jun"
+              },
+              {
+                "title": "LAAM + ḤAA",
+                "kicker": "meaning: meat",
+                "ar": "لَحْمٌ",
+                "translit": "laḥ mun"
+              },
+              {
+                "title": "LAAM + ḤAA, SECOND EXAMPLE",
+                "kicker": "meaning: salt",
+                "ar": "مِلْحٌ",
+                "translit": "mil ḥun"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "When a joined shape looks unfamiliar, break it into letters from right to left. The head of jiim has a dot below, ḥaa has no dot, and khaa has a dot above, so you can tell the three apart even when the laam leans on them."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Thinking a changed shape means a changed sound. Joining only changes how the letters are drawn, never how they are read."
+          }
+        ]
+      },
+      {
+        "id": "the-article",
+        "heading": "The word 'the': ال",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabic has no separate word for 'the'. Instead the two letters **alif + laam** (ال) are written at the start of a noun, joined to it with no space. This is called the **definite article**. Because an alif never joins forward, it is the laam that joins to the first letter of the noun."
+          },
+          {
+            "type": "text",
+            "text": "When you start speaking with such a word, ال is read **ʔal**: a light catch in the throat (the break in 'uh-oh'), then a short a, then l. In this course we write it اَلْ, with a fatḥah on the alif and a sukuun on the laam, so you can see how it sounds at the start. Printed books often leave that alif bare, with no mark on it."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "A MOON -> THE MOON",
+                "arFrom": "قَمَرٌ",
+                "ar": "اَلْقَمَرُ",
+                "translit": "ʔal qa ma ru",
+                "caption": "qa ma run (a moon) -> **ʔal qa ma ru (the moon)**"
+              },
+              {
+                "title": "A HOUSE -> THE HOUSE",
+                "arFrom": "بَيْتٌ",
+                "ar": "اَلْبَيْتُ",
+                "translit": "ʔal bay tu",
+                "caption": "bay tun (a house) -> **ʔal bay tu (the house)**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Look at the ending:",
+            "text": "قَمَرٌ ends in tanween, but اَلْقَمَرُ ends in a single ḍammah. A word with ال does not keep its tanween. This course only asks you to read the endings you see, not to choose them."
+          },
+          {
+            "type": "text",
+            "text": "Now the catch. In اَلْقَمَرُ the laam is pronounced, but in اَلشَّمْسُ (the sun) it is not. Which one happens depends only on the first letter of the noun. The next two sections give you the two lists."
+          }
+        ]
+      },
+      {
+        "id": "moon-letters",
+        "heading": "Moon letters: the laam is heard",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The 28 letters split into two teams of 14, named after two key words: **اَلْقَمَرُ** (the moon) and **اَلشَّمْسُ** (the sun). If the noun starts with a **moon letter**, the laam of ال is pronounced clearly, like the l in 'light', and it wears a sukuun. You say ʔal and then the noun exactly as it is."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Letter",
+              "Name",
+              "With ال",
+              "Read as",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "أ",
+                "hamzah (on alif)",
+                "اَلْأَسَدُ",
+                "ʔal ʔa sa du",
+                "the lion"
+              ],
+              [
+                "ب",
+                "baaʔ",
+                "اَلْبَابُ",
+                "ʔal baa bu",
+                "the door"
+              ],
+              [
+                "ج",
+                "jiim",
+                "اَلْجَمَلُ",
+                "ʔal ja ma lu",
+                "the camel"
+              ],
+              [
+                "ح",
+                "ḥaaʔ",
+                "اَلْحَلِيبُ",
+                "ʔal ḥa lii bu",
+                "the milk"
+              ],
+              [
+                "خ",
+                "khaaʔ",
+                "اَلْخُبْزُ",
+                "ʔal khub zu",
+                "the bread"
+              ],
+              [
+                "ع",
+                "ʿayn",
+                "اَلْعَيْنُ",
+                "ʔal ʿay nu",
+                "the eye"
+              ],
+              [
+                "غ",
+                "ghayn",
+                "اَلْغَابَةُ",
+                "ʔal ghaa ba tu",
+                "the forest"
+              ],
+              [
+                "ف",
+                "faaʔ",
+                "اَلْفِيلُ",
+                "ʔal fii lu",
+                "the elephant"
+              ],
+              [
+                "ق",
+                "qaaf",
+                "اَلْقَلَمُ",
+                "ʔal qa la mu",
+                "the pen"
+              ],
+              [
+                "ك",
+                "kaaf",
+                "اَلْكَلْبُ",
+                "ʔal kal bu",
+                "the dog"
+              ],
+              [
+                "م",
+                "miim",
+                "اَلْمَاءُ",
+                "ʔal maa ʔu",
+                "the water"
+              ],
+              [
+                "ه",
+                "haaʔ",
+                "اَلْهَاتِفُ",
+                "ʔal haa ti fu",
+                "the phone"
+              ],
+              [
+                "و",
+                "waaw",
+                "اَلْوَلَدُ",
+                "ʔal wa la du",
+                "the boy"
+              ],
+              [
+                "ي",
+                "yaaʔ",
+                "اَلْيَدُ",
+                "ʔal ya du",
+                "the hand"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Remember:",
+            "text": "The 14 moon letters are: ء ب ج ح خ ع غ ف ق ك م ه و ي. The letter hamzah (ء) counts as a moon letter, whether its seat is an alif (أ) or not. Nothing special happens: say ʔal, then the word."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Skipping the laam in a moon word. Say **ʔal qa ma ru** with a clear l, never 'ʔa qa ma ru'."
+          }
+        ]
+      },
+      {
+        "id": "sun-letters",
+        "heading": "Sun letters: the laam disappears",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "If the noun starts with a **sun letter**, the laam of ال is still written, but it is **not pronounced**. Instead the sun letter is doubled, which a **shaddah** shows. So the sun is not 'ʔal shamsu' but **ʔash sham su**: the sh is held twice as long. Say it smoothly, the way the n of 'ten names' or the t of 'hot tea' lasts a little longer."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Letter",
+              "Name",
+              "With ال",
+              "Read as",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "ت",
+                "taaʔ",
+                "اَلتُّفَّاحُ",
+                "ʔat tuf faa ḥu",
+                "the apple"
+              ],
+              [
+                "ث",
+                "thaaʔ",
+                "اَلثَّلْجُ",
+                "ʔath thal ju",
+                "the ice"
+              ],
+              [
+                "د",
+                "daal",
+                "اَلدَّرْسُ",
+                "ʔad dar su",
+                "the lesson"
+              ],
+              [
+                "ذ",
+                "dhaal",
+                "اَلذَّهَبُ",
+                "ʔadh dha ha bu",
+                "the gold"
+              ],
+              [
+                "ر",
+                "raaʔ",
+                "اَلرَّجُلُ",
+                "ʔar ra ju lu",
+                "the man"
+              ],
+              [
+                "ز",
+                "zaay",
+                "اَلزَّهْرَةُ",
+                "ʔaz zah ra tu",
+                "the flower"
+              ],
+              [
+                "س",
+                "siin",
+                "اَلسَّمَاءُ",
+                "ʔas sa maa ʔu",
+                "the sky"
+              ],
+              [
+                "ش",
+                "shiin",
+                "اَلشَّمْسُ",
+                "ʔash sham su",
+                "the sun"
+              ],
+              [
+                "ص",
+                "ṣaad",
+                "اَلصَّبَاحُ",
+                "ʔaṣ ṣa baa ḥu",
+                "the morning"
+              ],
+              [
+                "ض",
+                "ḍaad",
+                "اَلضَّوْءُ",
+                "ʔaḍ ḍaw ʔu",
+                "the light"
+              ],
+              [
+                "ط",
+                "ṭaaʔ",
+                "اَلطَّالِبُ",
+                "ʔaṭ ṭaa li bu",
+                "the student"
+              ],
+              [
+                "ظ",
+                "ẓaaʔ",
+                "اَلظُّهْرُ",
+                "ʔaẓ ẓuh ru",
+                "the noon"
+              ],
+              [
+                "ل",
+                "laam",
+                "اَللَّيْلُ",
+                "ʔal lay lu",
+                "the night"
+              ],
+              [
+                "ن",
+                "nuun",
+                "اَلنَّهْرُ",
+                "ʔan nah ru",
+                "the river"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "All the sun letters are made with the tip or front of the tongue, close to where the laam is made, so the laam melts into them. Note that **laam itself is a sun letter**: اَللَّيْلُ is ʔal lay lu, with a doubled l."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Look",
+                "text": "Find the first letter after ال."
+              },
+              {
+                "title": "Sort",
+                "text": "Is it in the sun list? Then skip the laam and double that letter."
+              },
+              {
+                "title": "Read",
+                "text": "If it is a moon letter instead, say ʔal and read on."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "The shortcut:",
+            "text": "In fully vowelled text, a **shaddah on the first letter after ال** tells you it is a sun letter, and the laam has no sukuun. A **sukuun on the laam** tells you it is a moon letter. In text without marks you must know the two lists."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistakes:",
+            "text": "Saying the laam anyway (ʔal sham su), or leaving the laam out when you write. The laam is always written, even when it is silent."
+          }
+        ]
+      },
+      {
+        "id": "connecting-alif",
+        "heading": "The connecting alif",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The alif of ال is a special alif called the **connecting alif** (alif waṣl). It follows one rule: it is pronounced only when it **starts what you are saying**. When another word comes right before it, the alif is silent and the laam attaches to the sound before it."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "AND + THE MOON",
+                "ar": "وَالْقَمَرُ",
+                "translit": "wal qa ma ru",
+                "caption": "wa + ʔal qa ma ru -> **wal qa ma ru**",
+                "note": "The alif is silent. Waaw with fatḥah flows into the laam."
+              },
+              {
+                "title": "WITH + THE PEN",
+                "ar": "بِالْقَلَمِ",
+                "translit": "bil qa la mi",
+                "caption": "bi + ʔal qa la mu -> **bil qa la mi**"
+              },
+              {
+                "title": "IN + THE HOUSE",
+                "ar": "فِي الْبَيْتِ",
+                "translit": "fil bay ti",
+                "caption": "fii + ʔal bay tu -> **fil bay ti**",
+                "note": "The alif of ال is silent. The long ii of فِي is cut short before it, so fii + l becomes fil."
+              },
+              {
+                "title": "AND + THE SUN",
+                "ar": "وَالشَّمْسُ",
+                "translit": "wash sham su",
+                "caption": "wa + ʔash sham su -> **wash sham su**",
+                "note": "Sun letter: the laam is silent and the sh is doubled."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "A few common words also start with a connecting alif. It has no hamzah sign, and it is silent after another word:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "NAME",
+                "ar": "اِسْمٌ",
+                "translit": "ʔis mun",
+                "rows": [
+                  {
+                    "label": "with 'and' in front",
+                    "ar": "وَاسْمٌ",
+                    "translit": "was mun"
+                  }
+                ]
+              },
+              {
+                "title": "SON",
+                "ar": "اِبْنٌ",
+                "translit": "ʔib nun",
+                "rows": [
+                  {
+                    "label": "with 'and' in front",
+                    "ar": "وَابْنٌ",
+                    "translit": "wab nun"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Saying the alif after وَ, بِ or فِي, as in 'wa ʔal qa ma ru'. After another word, the alif of ال vanishes: **wal qa ma ru**."
+          }
+        ]
+      },
+      {
+        "id": "hamzah-or-connecting",
+        "heading": "Hamzah alif or connecting alif?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "An alif that carries a **hamzah sign** (أ above, إ below) is a different animal. It is called hamzat qaṭʿ, the 'cutting' hamzah, and it is **always pronounced**, even after another word. Test it by putting وَ in front of the word and listening."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LION",
+                "ar": "أَسَدٌ",
+                "translit": "ʔa sa dun",
+                "rows": [
+                  {
+                    "label": "with 'and' in front",
+                    "ar": "وَأَسَدٌ",
+                    "translit": "wa ʔa sa dun"
+                  }
+                ]
+              },
+              {
+                "title": "NEEDLE",
+                "ar": "إِبْرَةٌ",
+                "translit": "ʔib ra tun",
+                "rows": [
+                  {
+                    "label": "with 'and' in front",
+                    "ar": "وَإِبْرَةٌ",
+                    "translit": "wa ʔib ra tun"
+                  }
+                ]
+              },
+              {
+                "title": "CONTRAST: SON",
+                "ar": "اِبْنٌ",
+                "translit": "ʔib nun",
+                "note": "No hamzah sign, so the alif is silent after وَ.",
+                "rows": [
+                  {
+                    "label": "with 'and' in front",
+                    "ar": "وَابْنٌ",
+                    "translit": "wab nun"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "A word that starts with a hamzah can also take ال. In **وَالْأَسَدُ** (and the lion), the alif of ال vanishes, but the hamzah of أَسَدٌ stays: **wal ʔa sa du**."
+          },
+          {
+            "type": "text",
+            "text": "Here are three kinds of alif you must be able to tell apart in this chapter:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Job",
+              "Clue",
+              "Example",
+              "Read as"
+            ],
+            "rows": [
+              [
+                "Long aa",
+                "Inside a word, after a fatḥah, no hamzah sign",
+                "بَابٌ",
+                "baa bun (door)"
+              ],
+              [
+                "Seat for hamzah",
+                "Carries أ or إ. Always pronounced",
+                "أُمٌّ",
+                "ʔum mun (mother)"
+              ],
+              [
+                "Connecting alif",
+                "Starts the word, no hamzah sign. Silent after another word",
+                "اَلْقَمَرُ، اِسْمٌ",
+                "ʔal qa ma ru, ʔis mun"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Position",
+                "text": "Is the alif inside the word, after a fatḥah? Then it is a long aa."
+              },
+              {
+                "title": "Sign",
+                "text": "Does it start the word and carry a hamzah sign? Then it is pronounced every time."
+              },
+              {
+                "title": "No sign",
+                "text": "Starts the word, no hamzah sign: connecting alif. Pronounced only at the start of speech."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Dropping a hamzah. وَأَسَدٌ is **wa ʔa sa dun**, never 'wa sa dun'. Only the plain alif without a hamzah sign can disappear."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Put it together",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Read these from right to left, one word at a time. For each word with ال, decide moon or sun first. For each word that follows another word, drop the alif of ال."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MOON AND SUN",
+                "ar": "اَلْقَمَرُ وَالشَّمْسُ",
+                "translit": "ʔal qa ma ru wash sham su",
+                "caption": "the moon and the sun"
+              },
+              {
+                "title": "NIGHT AND DAY",
+                "ar": "اَللَّيْلُ وَالنَّهَارُ",
+                "translit": "ʔal lay lu wan na haa ru",
+                "caption": "the night and the day"
+              },
+              {
+                "title": "A SHORT SENTENCE",
+                "ar": "اَلْوَلَدُ فِي الْبَيْتِ",
+                "translit": "ʔal wa la du fil bay ti",
+                "caption": "the boy is in the house"
+              },
+              {
+                "title": "A GREETING",
+                "ar": "أَهْلًا وَسَهْلًا",
+                "translit": "ʔah lan wa sah lan",
+                "caption": "welcome"
+              },
+              {
+                "title": "POLITE NO",
+                "ar": "لَا شُكْرًا",
+                "translit": "laa shuk ran",
+                "caption": "no, thank you"
+              },
+              {
+                "title": "GOODBYE",
+                "ar": "مَعَ السَّلَامَةِ",
+                "translit": "ma ʿas sa laa ma ti",
+                "caption": "goodbye (literally: with safety)",
+                "note": "Silent alif, sun letter, and a lam-alif in one phrase."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Check yourself on the last one: مَعَ ends in a fatḥah, the alif of ال is silent, the laam is silent because س is a sun letter, the siin is doubled, and the lam-alif gives a long aa. All these readings are linked (waṣl). If you stop at the very end of a phrase, use Chapter 5: مَعَ السَّلَامَةِ is read ma ʿas sa laa mah, with ة turning into h."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Laam followed by alif is written as one shape, لا, and read **laa**. The lam-alif ends a connection.",
+      "Letters like laam + jiim, ḥaa or khaa may be drawn as a new shape, but they keep their normal sounds.",
+      "ال is the word 'the'. It is attached to the noun and read **ʔal** at the start of speech.",
+      "Moon letters (14): the laam is heard, as in **ʔal qa ma ru**. Sun letters (14): the laam is silent and the sun letter is doubled, as in **ʔash sham su**.",
+      "Shortcut: a shaddah on the first letter after ال means a sun letter; a sukuun on the laam means a moon letter.",
+      "The alif of ال is a connecting alif: silent after another word (**wal qa ma ru**), pronounced at the start of speech.",
+      "An alif with a hamzah sign (أ, إ) is always pronounced: **wa ʔa sa dun**. Tell three alifs apart: long aa, hamzah seat, connecting alif."
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch06-c001",
+      "front": {
+        "ar": "لَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "laa -- no. Laam first, then alif (long aa), written as one crossed shape."
+      },
+      "translit": "laa",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c002",
+      "front": {
+        "ar": "سَلَامٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sa laa mun -- peace. Lam-alif in the middle of a word."
+      },
+      "translit": "sa laa mun",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c003",
+      "front": {
+        "ar": "ثَلَاثَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "tha laa tha tun -- three."
+      },
+      "translit": "tha laa tha tun",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c004",
+      "front": {
+        "ar": "صَلَاةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṣa laa tun -- prayer."
+      },
+      "translit": "ṣa laa tun",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c005",
+      "front": {
+        "ar": "بِلَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bi laa -- without. The baaʔ joins to the lam-alif."
+      },
+      "translit": "bi laa",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c006",
+      "front": {
+        "ar": "وَلَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa laa -- and not. Waaw does not join, so the lam-alif stands alone."
+      },
+      "translit": "wa laa",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c007",
+      "front": {
+        "ar": "أَهْلًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔah lan -- welcome. The alif after the tanween is only a carrier: no long aa."
+      },
+      "translit": "ʔah lan",
+      "tags": [
+        "lam-alif"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c008",
+      "front": {
+        "ar": "",
+        "en": "How do you tell لا (lam-alif) from ال (the article)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "In لا the laam comes first (on the right) and leans across the alif: laa. In ال the alif comes first and the laam stands beside it: ʔal."
+      },
+      "tags": [
+        "lam-alif",
+        "rule"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c009",
+      "front": {
+        "ar": "",
+        "en": "Does the crossed lam-alif shape change the sound?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No. It is just laam + alif drawn together, read laa. The alif never joins the next letter, so a new shape starts after it."
+      },
+      "tags": [
+        "lam-alif",
+        "rule"
+      ],
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-c010",
+      "front": {
+        "ar": "ثَلْجٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "thal jun -- ice, snow. Laam leans into the head of jiim."
+      },
+      "translit": "thal jun",
+      "tags": [
+        "laam-neighbours"
+      ],
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-c011",
+      "front": {
+        "ar": "لَحْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "laḥ mun -- meat. Laam + ḥaa."
+      },
+      "translit": "laḥ mun",
+      "tags": [
+        "laam-neighbours"
+      ],
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-c012",
+      "front": {
+        "ar": "",
+        "en": "What does ال at the start of a noun mean, and how is it written?"
+      },
+      "back": {
+        "ar": "",
+        "en": "'The'. Alif + laam are attached to the noun with no space, and read ʔal at the start of speech."
+      },
+      "tags": [
+        "article",
+        "rule"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c013",
+      "front": {
+        "ar": "اَلْقَمَرُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal qa ma ru -- the moon. Moon letter qaaf: the laam is heard."
+      },
+      "translit": "ʔal qa ma ru",
+      "tags": [
+        "article",
+        "moon"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c014",
+      "front": {
+        "ar": "اَلْبَيْتُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal bay tu -- the house. Moon letter baaʔ."
+      },
+      "translit": "ʔal bay tu",
+      "tags": [
+        "article",
+        "moon"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c015",
+      "front": {
+        "ar": "اَلشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔash sham su -- the sun. Sun letter shiin: the laam is silent, sh is doubled."
+      },
+      "translit": "ʔash sham su",
+      "tags": [
+        "article",
+        "sun"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c016",
+      "front": {
+        "ar": "اَلنَّجْمُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔan naj mu -- the star. Sun letter nuun, doubled."
+      },
+      "translit": "ʔan naj mu",
+      "tags": [
+        "article",
+        "sun"
+      ],
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-c017",
+      "front": {
+        "ar": "اَلْجَمَلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ja ma lu -- the camel. Moon letter jiim."
+      },
+      "translit": "ʔal ja ma lu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c018",
+      "front": {
+        "ar": "اَلْحَلِيبُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ḥa lii bu -- the milk. Moon letter ḥaa."
+      },
+      "translit": "ʔal ḥa lii bu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c019",
+      "front": {
+        "ar": "اَلْعَيْنُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ʿay nu -- the eye. Moon letter ʿayn."
+      },
+      "translit": "ʔal ʿay nu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c020",
+      "front": {
+        "ar": "اَلْفِيلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal fii lu -- the elephant. Moon letter faaʔ."
+      },
+      "translit": "ʔal fii lu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c021",
+      "front": {
+        "ar": "اَلْمَاءُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal maa ʔu -- the water. Moon letter miim."
+      },
+      "translit": "ʔal maa ʔu",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c022",
+      "front": {
+        "ar": "اَلْأَسَدُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ʔa sa du -- the lion. Hamzah is a moon letter."
+      },
+      "translit": "ʔal ʔa sa du",
+      "tags": [
+        "moon"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c023",
+      "front": {
+        "ar": "",
+        "en": "Which 14 letters are moon letters (the laam of ال is heard)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ء ب ج ح خ ع غ ف ق ك م ه و ي. Example: ʔal qa ma ru. In vowelled text the laam wears a sukuun."
+      },
+      "tags": [
+        "moon",
+        "list"
+      ],
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-c024",
+      "front": {
+        "ar": "اَلدَّرْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔad dar su -- the lesson. Sun letter daal, doubled."
+      },
+      "translit": "ʔad dar su",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c025",
+      "front": {
+        "ar": "اَلرَّجُلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔar ra ju lu -- the man. Sun letter raaʔ, doubled."
+      },
+      "translit": "ʔar ra ju lu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c026",
+      "front": {
+        "ar": "اَلسَّمَاءُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔas sa maa ʔu -- the sky. Sun letter siin, doubled."
+      },
+      "translit": "ʔas sa maa ʔu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c027",
+      "front": {
+        "ar": "اَللَّيْلُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal lay lu -- the night. Laam is itself a sun letter, so the l is doubled."
+      },
+      "translit": "ʔal lay lu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c028",
+      "front": {
+        "ar": "اَلنَّهْرُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔan nah ru -- the river. Sun letter nuun, doubled."
+      },
+      "translit": "ʔan nah ru",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c029",
+      "front": {
+        "ar": "اَلتُّفَّاحُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔat tuf faa ḥu -- the apple. Sun letter taaʔ, doubled."
+      },
+      "translit": "ʔat tuf faa ḥu",
+      "tags": [
+        "sun"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c030",
+      "front": {
+        "ar": "",
+        "en": "Which 14 letters are sun letters (the laam of ال is silent)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ت ث د ذ ر ز س ش ص ض ط ظ ل ن. The laam is written but not said, and the sun letter is doubled."
+      },
+      "tags": [
+        "sun",
+        "list"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c031",
+      "front": {
+        "ar": "",
+        "en": "What is the quick sign in vowelled text that a noun starts with a sun letter?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A shaddah on the first letter after ال (and no sukuun on the laam). A sukuun on the laam means a moon letter."
+      },
+      "tags": [
+        "sun",
+        "rule"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c032",
+      "front": {
+        "ar": "",
+        "en": "How do you say the sun letter in ʔash sham su?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The sh is held twice as long, like the n of 'ten names' said smoothly. You do not say the l of ال."
+      },
+      "tags": [
+        "sun",
+        "rule"
+      ],
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-c033",
+      "front": {
+        "ar": "وَالْقَمَرُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wal qa ma ru -- and the moon. The alif of ال is silent after وَ."
+      },
+      "translit": "wal qa ma ru",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c034",
+      "front": {
+        "ar": "بِالْقَلَمِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bil qa la mi -- with the pen. Alif silent after بِ."
+      },
+      "translit": "bil qa la mi",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c035",
+      "front": {
+        "ar": "فِي الْبَيْتِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fil bay ti -- in the house. The alif of ال is silent, and the long ii of فِي is cut short before the laam."
+      },
+      "translit": "fil bay ti",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c036",
+      "front": {
+        "ar": "وَالشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wash sham su -- and the sun. Alif and laam are both silent; sh is doubled."
+      },
+      "translit": "wash sham su",
+      "tags": [
+        "connecting-alif",
+        "sun"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c037",
+      "front": {
+        "ar": "اِسْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔis mun -- name. Starts with a connecting alif (no hamzah sign)."
+      },
+      "translit": "ʔis mun",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c038",
+      "front": {
+        "ar": "وَاسْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "was mun -- and a name. The connecting alif disappears after وَ."
+      },
+      "translit": "was mun",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c039",
+      "front": {
+        "ar": "",
+        "en": "When is the connecting alif of ال pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Only when it starts what you are saying (ʔal). After another word it is silent."
+      },
+      "tags": [
+        "connecting-alif",
+        "rule"
+      ],
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-c040",
+      "front": {
+        "ar": "وَأَسَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa ʔa sa dun -- and a lion. A hamzah alif is always pronounced."
+      },
+      "translit": "wa ʔa sa dun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c041",
+      "front": {
+        "ar": "وَإِبْرَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa ʔib ra tun -- and a needle. The hamzah stays after وَ."
+      },
+      "translit": "wa ʔib ra tun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c042",
+      "front": {
+        "ar": "وَابْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wab nun -- and a son. No hamzah sign, so the alif vanishes."
+      },
+      "translit": "wab nun",
+      "tags": [
+        "connecting-alif"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c043",
+      "front": {
+        "ar": "",
+        "en": "Which sign tells you an alif is always pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A hamzah sign: أ (above) or إ (below). It is pronounced even after another word."
+      },
+      "tags": [
+        "hamzah",
+        "rule"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c044",
+      "front": {
+        "ar": "بَابٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa bun -- door. The alif is a long aa (after a fatḥah, inside the word)."
+      },
+      "translit": "baa bun",
+      "tags": [
+        "alif-jobs"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c045",
+      "front": {
+        "ar": "أُمٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔum mun -- mother. The alif is the seat of the hamzah: pronounced."
+      },
+      "translit": "ʔum mun",
+      "tags": [
+        "alif-jobs"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c046",
+      "front": {
+        "ar": "",
+        "en": "Name the three kinds of alif you must tell apart."
+      },
+      "back": {
+        "ar": "",
+        "en": "1) long aa after fatḥah; 2) seat for hamzah (أ إ), always pronounced; 3) connecting alif at the start of a word, silent after another word."
+      },
+      "tags": [
+        "alif-jobs",
+        "rule"
+      ],
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-c047",
+      "front": {
+        "ar": "اَلْقَمَرُ وَالشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal qa ma ru wash sham su -- the moon and the sun."
+      },
+      "translit": "ʔal qa ma ru wash sham su",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c048",
+      "front": {
+        "ar": "اَللَّيْلُ وَالنَّهَارُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal lay lu wan na haa ru -- the night and the day."
+      },
+      "translit": "ʔal lay lu wan na haa ru",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c049",
+      "front": {
+        "ar": "مَعَ السَّلَامَةِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ma ʿas sa laa ma ti -- goodbye. Silent alif, sun letter, lam-alif."
+      },
+      "translit": "ma ʿas sa laa ma ti",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c050",
+      "front": {
+        "ar": "أَهْلًا وَسَهْلًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔah lan wa sah lan -- welcome."
+      },
+      "translit": "ʔah lan wa sah lan",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-c051",
+      "front": {
+        "ar": "لِأَنَّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "li ʔan na -- because. Laam followed by a hamzah alif: the hamzah is pronounced, and there is no long aa."
+      },
+      "translit": "li ʔan na",
+      "tags": [
+        "lam-alif",
+        "hamzah"
+      ],
+      "source": "lesson:lam-alif"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch06-q001",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "لَا"
+      },
+      "options": [
+        {
+          "en": "laa"
+        },
+        {
+          "en": "ʔal"
+        },
+        {
+          "en": "lal"
+        },
+        {
+          "en": "ʔaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laam comes first, then the alif gives a long aa: laa (no). ʔal would need an alif first.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q002",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "سَلَامٌ"
+      },
+      "options": [
+        {
+          "en": "sa la mun"
+        },
+        {
+          "en": "sa laa mun"
+        },
+        {
+          "en": "saa la mun"
+        },
+        {
+          "en": "sa lal mun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The crossed shape after siin is laam + alif, so the laam is followed by a long aa: sa laa mun.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q003",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "ثَلَاثَةٌ"
+      },
+      "options": [
+        {
+          "en": "tha la tha tun"
+        },
+        {
+          "en": "thaa la tha tun"
+        },
+        {
+          "en": "tha laa tha tun"
+        },
+        {
+          "en": "tha laa thaa tun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The lam-alif is in the second syllable, so the long aa comes after the laam: tha laa tha tun.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q004",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "أَهْلًا"
+      },
+      "options": [
+        {
+          "en": "ʔah lan"
+        },
+        {
+          "en": "ʔah laa"
+        },
+        {
+          "en": "ʔah lun"
+        },
+        {
+          "en": "ʔal lan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The tanween fatḥah on the laam gives -an (lan). The alif after it is only a carrier, not a long aa.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q005",
+      "prompt": {
+        "en": "Which one is 'bi laa' (without)?"
+      },
+      "options": [
+        {
+          "ar": "بِالْ"
+        },
+        {
+          "ar": "بِلَا"
+        },
+        {
+          "ar": "بُلَا"
+        },
+        {
+          "ar": "بَلَا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laam first, then alif: بِلَا. The option with alif first is the article (bil), and the others have the wrong vowel on the baaʔ.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q006",
+      "prompt": {
+        "en": "Which word contains a lam-alif (laam followed by alif)?"
+      },
+      "options": [
+        {
+          "ar": "اَلْقَمَرُ"
+        },
+        {
+          "ar": "لَحْمٌ"
+        },
+        {
+          "ar": "سَلَامٌ"
+        },
+        {
+          "ar": "قَلَمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سَلَامٌ has laam followed by alif. اَلْقَمَرُ has alif then laam (the article), and the other two have no alif after the laam.",
+      "source": "lesson:lam-alif"
+    },
+    {
+      "id": "ch06-q007",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "لَحْمٌ"
+      },
+      "options": [
+        {
+          "en": "laḥ mun"
+        },
+        {
+          "en": "lakh mun"
+        },
+        {
+          "en": "laj mun"
+        },
+        {
+          "en": "lah mun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The letter after the laam has no dot: ḥaa. Jiim has a dot below, khaa a dot above, haaʔ looks different.",
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-q008",
+      "prompt": {
+        "en": "Joining laam to jiim, ḥaa or khaa changes what?"
+      },
+      "options": [
+        {
+          "en": "How the letters are drawn"
+        },
+        {
+          "en": "How the letters sound"
+        },
+        {
+          "en": "The order of the letters"
+        },
+        {
+          "en": "Which letters are silent"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only the shape. The letters keep their normal sounds and their normal order.",
+      "source": "lesson:laam-neighbours"
+    },
+    {
+      "id": "ch06-q009",
+      "prompt": {
+        "en": "What does ال at the start of a noun mean?"
+      },
+      "options": [
+        {
+          "en": "the"
+        },
+        {
+          "en": "and"
+        },
+        {
+          "en": "not"
+        },
+        {
+          "en": "in"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif + laam attached to a noun is the word 'the'. 'And' is وَ, 'not' is لَا, 'in' is فِي.",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q010",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "اَلْقَمَرُ"
+      },
+      "options": [
+        {
+          "en": "ʔal qa ma ru"
+        },
+        {
+          "en": "ʔaq qa ma ru"
+        },
+        {
+          "en": "ʔal ka ma ru"
+        },
+        {
+          "en": "ʔal qa ma ra"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qaaf is a moon letter, so the laam is pronounced: ʔal qa ma ru. The laam wears a sukuun.",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q011",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "اَلشَّمْسُ"
+      },
+      "options": [
+        {
+          "en": "ʔal sham su"
+        },
+        {
+          "en": "ʔash sham su"
+        },
+        {
+          "en": "ʔas sham su"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Shiin is a sun letter: the laam is silent and the sh is doubled (the shaddah shows it).",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q012",
+      "prompt": {
+        "en": "Which one is 'ʔan naj mu' (the star)?"
+      },
+      "options": [
+        {
+          "ar": "اَلْنَجْمُ"
+        },
+        {
+          "ar": "اَلنَّجْمُ"
+        },
+        {
+          "ar": "اَلنَجْمُ"
+        },
+        {
+          "ar": "اَلنَّحْمُ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Nuun is a sun letter, so it carries the shaddah and the laam has no sukuun. The last option swaps jiim for ḥaa.",
+      "source": "lesson:the-article"
+    },
+    {
+      "id": "ch06-q013",
+      "prompt": {
+        "en": "Which of these is a moon letter?"
+      },
+      "options": [
+        {
+          "ar": "د",
+          "en": "daal"
+        },
+        {
+          "ar": "ش",
+          "en": "shiin"
+        },
+        {
+          "ar": "ف",
+          "en": "faaʔ"
+        },
+        {
+          "ar": "ن",
+          "en": "nuun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Faaʔ is a moon letter (اَلْفِيلُ). Daal, shiin and nuun are all sun letters.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q014",
+      "prompt": {
+        "en": "Which word starts with a moon letter after ال?"
+      },
+      "options": [
+        {
+          "ar": "اَلصَّبَاحُ"
+        },
+        {
+          "ar": "اَلْعَيْنُ"
+        },
+        {
+          "ar": "اَلزَّهْرَةُ"
+        },
+        {
+          "ar": "اَلدَّرْسُ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ʿayn is a moon letter, so the laam is heard: ʔal ʿay nu. Ṣaad, zaay and daal are sun letters.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q015",
+      "prompt": {
+        "en": "How many moon letters are there?"
+      },
+      "options": [
+        {
+          "en": "10"
+        },
+        {
+          "en": "12"
+        },
+        {
+          "en": "14"
+        },
+        {
+          "en": "18"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The 28 letters split into 14 moon letters and 14 sun letters.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q016",
+      "prompt": {
+        "en": "Which pair is sorted correctly?"
+      },
+      "options": [
+        {
+          "en": "كَلْبٌ (dog) is a moon word, نَهْرٌ (river) is a sun word"
+        },
+        {
+          "en": "كَلْبٌ is a sun word, نَهْرٌ is a moon word"
+        },
+        {
+          "en": "Both are moon words"
+        },
+        {
+          "en": "Both are sun words"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kaaf is a moon letter: ʔal kal bu. Nuun is a sun letter: ʔan nah ru.",
+      "source": "lesson:moon-letters"
+    },
+    {
+      "id": "ch06-q017",
+      "prompt": {
+        "en": "Which of these is a sun letter?"
+      },
+      "options": [
+        {
+          "ar": "ج",
+          "en": "jiim"
+        },
+        {
+          "ar": "ك",
+          "en": "kaaf"
+        },
+        {
+          "ar": "ر",
+          "en": "raaʔ"
+        },
+        {
+          "ar": "ع",
+          "en": "ʿayn"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Raaʔ is a sun letter (اَلرَّجُلُ). Jiim, kaaf and ʿayn are moon letters.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q018",
+      "prompt": {
+        "en": "Three of these are sun letters. Which one is the odd one out?"
+      },
+      "options": [
+        {
+          "ar": "ت",
+          "en": "taaʔ"
+        },
+        {
+          "ar": "ث",
+          "en": "thaaʔ"
+        },
+        {
+          "ar": "ج",
+          "en": "jiim"
+        },
+        {
+          "ar": "ذ",
+          "en": "dhaal"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Jiim is a moon letter. Taaʔ, thaaʔ and dhaal are sun letters.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q019",
+      "prompt": {
+        "en": "Which word starts with a sun letter after ال?"
+      },
+      "options": [
+        {
+          "ar": "اَلْفِيلُ"
+        },
+        {
+          "ar": "اَلْيَدُ"
+        },
+        {
+          "ar": "اَلنَّهْرُ"
+        },
+        {
+          "ar": "اَلْكَلْبُ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun is a sun letter: ʔan nah ru. Faaʔ, yaaʔ and kaaf are moon letters.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q020",
+      "prompt": {
+        "en": "Which word does NOT start with a sun letter?"
+      },
+      "options": [
+        {
+          "ar": "اَلتُّفَّاحُ"
+        },
+        {
+          "ar": "اَلدَّرْسُ"
+        },
+        {
+          "ar": "اَلْمَاءُ"
+        },
+        {
+          "ar": "اَلنَّهْرُ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Miim is a moon letter: ʔal maa ʔu. The other three start with taaʔ, daal and nuun, all sun letters.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q021",
+      "prompt": {
+        "en": "In vowelled text, what is the quickest sign that a noun starts with a sun letter?"
+      },
+      "options": [
+        {
+          "en": "A shaddah on the first letter after ال"
+        },
+        {
+          "en": "A sukuun on the laam"
+        },
+        {
+          "en": "A fatḥah on the alif"
+        },
+        {
+          "en": "Tanween at the end"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A shaddah on the first letter after ال means the laam melts into it. A sukuun on the laam means a moon letter.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q022",
+      "prompt": {
+        "en": "What happens to the laam of ال in اَلشَّمْسُ?"
+      },
+      "options": [
+        {
+          "en": "Written, but not pronounced"
+        },
+        {
+          "en": "Pronounced and written"
+        },
+        {
+          "en": "Neither written nor pronounced"
+        },
+        {
+          "en": "Pronounced, but not written"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The laam is always written. With a sun letter it is silent, and the sun letter is doubled instead.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q023",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "اَللَّيْلُ"
+      },
+      "options": [
+        {
+          "en": "ʔal ay lu"
+        },
+        {
+          "en": "ʔal lay lu"
+        },
+        {
+          "en": "ʔal lay yu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laam is a sun letter, so the l is doubled: ʔal lay lu. A single l would be missing the double sound.",
+      "source": "lesson:sun-letters"
+    },
+    {
+      "id": "ch06-q024",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وَالْقَمَرُ"
+      },
+      "options": [
+        {
+          "en": "wal qa ma ru"
+        },
+        {
+          "en": "wa ʔal qa ma ru"
+        },
+        {
+          "en": "waa qa ma ru"
+        },
+        {
+          "en": "wal ka ma ru"
+        }
+      ],
+      "correct": 0,
+      "explanation": "After وَ the alif of ال is silent and the laam joins the waaw: wal qa ma ru.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q025",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وَالشَّمْسُ"
+      },
+      "options": [
+        {
+          "en": "wal sham su"
+        },
+        {
+          "en": "wash sham su"
+        },
+        {
+          "en": "wa ʔash sham su"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif is silent after وَ, the laam is silent because shiin is a sun letter, and the sh is doubled.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q026",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "فِي الْبَيْتِ"
+      },
+      "options": [
+        {
+          "en": "fii ʔal bay ti"
+        },
+        {
+          "en": "fil bay ti"
+        },
+        {
+          "en": "fiib bay ti"
+        },
+        {
+          "en": "fii bay ti"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Baaʔ is a moon letter, so the laam is heard. The alif is silent after فِي, and the long ii is cut short before the laam: fil bay ti.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q027",
+      "prompt": {
+        "en": "When is the alif of ال pronounced?"
+      },
+      "options": [
+        {
+          "en": "Only when ال starts what you are saying"
+        },
+        {
+          "en": "Always"
+        },
+        {
+          "en": "Never"
+        },
+        {
+          "en": "Only before sun letters"
+        }
+      ],
+      "correct": 0,
+      "explanation": "It is a connecting alif: sounded at the start of speech and silent after another word.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q028",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وَابْنٌ"
+      },
+      "options": [
+        {
+          "en": "wa ʔib nun"
+        },
+        {
+          "en": "wab nun"
+        },
+        {
+          "en": "waa ib nun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "اِبْنٌ has no hamzah sign, so its alif is a connecting alif and vanishes after وَ.",
+      "source": "lesson:connecting-alif"
+    },
+    {
+      "id": "ch06-q029",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وَأُمٌّ"
+      },
+      "options": [
+        {
+          "en": "wa ʔum mun"
+        },
+        {
+          "en": "wum mun"
+        },
+        {
+          "en": "waa um mun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The alif carries a hamzah sign, so it is always pronounced: wa ʔum mun.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q030",
+      "prompt": {
+        "en": "Which word's alif is silent after وَ?"
+      },
+      "options": [
+        {
+          "ar": "أَخٌ"
+        },
+        {
+          "ar": "اِسْمٌ"
+        },
+        {
+          "ar": "أُمٌّ"
+        },
+        {
+          "ar": "إِبْرَةٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only اِسْمٌ has no hamzah sign (connecting alif): was mun. The others have a hamzah sign and stay pronounced.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q031",
+      "prompt": {
+        "en": "Which alif is a connecting alif?"
+      },
+      "options": [
+        {
+          "ar": "بَابٌ"
+        },
+        {
+          "ar": "أَسَدٌ"
+        },
+        {
+          "ar": "اِسْمٌ"
+        },
+        {
+          "ar": "إِبْرَةٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The connecting alif starts the word with no hamzah sign. The alif in بَابٌ is a long aa, and the other two carry a hamzah.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q032",
+      "prompt": {
+        "en": "What job does the alif do in this word?",
+        "ar": "نَارٌ"
+      },
+      "options": [
+        {
+          "en": "Long aa"
+        },
+        {
+          "en": "Seat for hamzah"
+        },
+        {
+          "en": "Connecting alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "It sits inside the word right after a fatḥah, so it lengthens the vowel: naa run.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q033",
+      "prompt": {
+        "en": "What job does the alif do in this word?",
+        "ar": "أُمٌّ"
+      },
+      "options": [
+        {
+          "en": "Connecting alif"
+        },
+        {
+          "en": "Long aa"
+        },
+        {
+          "en": "Seat for hamzah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "It starts the word and carries a hamzah sign, so it is the seat of the hamzah and is always pronounced: ʔum mun.",
+      "source": "lesson:hamzah-or-connecting"
+    },
+    {
+      "id": "ch06-q034",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مَعَ السَّلَامَةِ"
+      },
+      "options": [
+        {
+          "en": "ma ʿas sa laa ma ti"
+        },
+        {
+          "en": "ma ʿal sa laa ma ti"
+        },
+        {
+          "en": "ma ʿa ʔas sa laa ma ti"
+        },
+        {
+          "en": "ma ʿas sa la ma ti"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The alif is silent after مَعَ, siin is a sun letter (doubled, laam silent), and the lam-alif gives a long aa.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-q035",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "أَهْلًا وَسَهْلًا"
+      },
+      "options": [
+        {
+          "en": "ʔah lan wa sah lan"
+        },
+        {
+          "en": "ʔah laa wa sah laa"
+        },
+        {
+          "en": "ʔal lan wa sah lan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The tanween makes lan, not laa. The word starts with a hamzah alif, not the article.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch06-q036",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مَلَأَ"
+      },
+      "options": [
+        {
+          "en": "ma laa"
+        },
+        {
+          "en": "ma la ʔa"
+        },
+        {
+          "en": "ma laa ʔa"
+        },
+        {
+          "en": "ma la"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif carries a hamzah sign, so it is a hamzah that is always pronounced, not a long aa: ma la ʔa.",
+      "source": "lesson:lam-alif"
+    }
+  ]
+}

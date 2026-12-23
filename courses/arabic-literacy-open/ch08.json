@@ -1,0 +1,2408 @@
+{
+  "chapter": 8,
+  "title": "Reading Quranic Marks",
+  "sheet": {
+    "title": "Quranic marks, made simple.",
+    "subtitle": "A visual guide to the small marks in a Quranic print, and what each tells you to do",
+    "coreIdea": "Every small mark is an **instruction**: **add** a sound, **hold** a sound, **skip** a letter, **change** a sound, or **stop**. Learn the shape first, then the job.",
+    "coreIdeaNote": "Reciting the Quran is learned with a qualified teacher; this sheet is for recognising the marks.",
+    "sections": [
+      {
+        "heading": "Add or hold a sound",
+        "note": "Look above the letter",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "DAGGER ALIF",
+                "kicker": "upright stroke",
+                "ar": "هَٰذَا",
+                "translit": "haa dhaa",
+                "caption": "letter + fatḥah + ـٰ = long **aa**"
+              },
+              {
+                "title": "SMALL WAAW",
+                "kicker": "after هُ",
+                "ar": "لَهُۥ",
+                "translit": "la huu",
+                "caption": "long **uu** when you link on"
+              },
+              {
+                "title": "SMALL YAAʔ",
+                "kicker": "after هِ",
+                "ar": "بِهِۦ",
+                "translit": "bi hii",
+                "caption": "long **ii** when you link on"
+              },
+              {
+                "title": "MADDAH",
+                "kicker": "wavy line",
+                "ar": "جَآءَ",
+                "translit": "jaa ʔa",
+                "caption": "hold the long vowel **longer**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Skip a letter: two zeros, two jobs",
+        "note": "Round = never. Flat = only at a stop",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Mark",
+              "Shape",
+              "Linking on",
+              "Stopping"
+            ],
+            "rows": [
+              [
+                "ءَامَنُوا۟",
+                "round zero (circle)",
+                "not read",
+                "not read"
+              ],
+              [
+                "أَنَا۠",
+                "elongated zero (flat)",
+                "not read: ʔa na",
+                "**read**: ʔa naa"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Do not mix them up:",
+            "text": "Round zero = **never** read. Flat zero = read **only when you stop**."
+          }
+        ]
+      },
+      {
+        "heading": "Link and change a sound",
+        "note": "Silent alif, small meem",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALIF WAṢL",
+                "kicker": "small head on alif",
+                "ar": "بِسْمِ ٱللَّهِ",
+                "translit": "bis mil laa hi",
+                "caption": "read at the **start**, silent when **linking**"
+              },
+              {
+                "title": "SMALL MEEM",
+                "kicker": "nuun before baaʔ",
+                "ar": "مِنۢ بَعْدِ",
+                "translit": "mim baʿ di",
+                "caption": "nuun sounds like **m**"
+              },
+              {
+                "title": "QURANIC SUKUUN",
+                "kicker": "open-headed mark",
+                "ar": "مِنۡ",
+                "translit": "min",
+                "caption": "same as everyday sukuun: **no vowel**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Stop signs and verse end",
+        "note": "Must / must not / choice",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Sign",
+              "Looks like",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "قَالَ ۘ",
+                "tiny miim (م)",
+                "**Must stop**"
+              ],
+              [
+                "قَالَ ۙ",
+                "tiny laam-alif (لا)",
+                "**Do not stop**"
+              ],
+              [
+                "قَالَ ۚ",
+                "tiny jiim (ج)",
+                "Stop **or** go on"
+              ],
+              [
+                "قَالَ ۖ",
+                "ligature like ṣaad",
+                "Going on **preferred**"
+              ],
+              [
+                "قَالَ ۗ",
+                "ligature like qaaf",
+                "Stopping **preferred**"
+              ],
+              [
+                "۝٣",
+                "round ornament with number",
+                "End of verse 3"
+              ]
+            ],
+            "compact": false,
+            "bigFirst": true
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Practice drills.",
+    "exerciseIntro": "Seven short drills. Say the answer aloud before you check it.",
+    "exerciseTips": [
+      {
+        "title": "Shape first",
+        "text": "Find the small mark before you read the word."
+      },
+      {
+        "title": "Name the job",
+        "text": "Add, hold, skip, change or stop? Then read."
+      },
+      {
+        "title": "Link last",
+        "text": "Read word by word, then join them and drop the silent alifs."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Name the mark and its job",
+        "method": "Cover the answer. Say the name of the mark, then its job: add, hold, skip, change or stop. Check against the cards.",
+        "example": {
+          "ar": "هَـٰذَا",
+          "translit": "",
+          "note": "Dagger alif -> ADD a long aa"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Read words with a dagger alif or maddah",
+        "method": "Spot the upright stroke or wavy line first, then read the whole word and stretch that vowel. Say it twice, slower the second time.",
+        "example": {
+          "ar": "هَٰذَا",
+          "translit": "haa dhaa",
+          "note": "dagger alif = long aa"
+        },
+        "contrast": {
+          "ar": "جَآءَ",
+          "translit": "jaa ʔa",
+          "note": "maddah = hold the aa longer"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Long or short -hu / -hi?",
+        "method": "Look for a small waaw or small yaaʔ after the pronoun ending. If it is printed, stretch the vowel when you link on. If not, keep it short.",
+        "example": {
+          "ar": "بِهِۦ",
+          "translit": "bi hii",
+          "note": "small yaaʔ printed: long ii"
+        },
+        "contrast": {
+          "ar": "فِيهِ",
+          "translit": "fii hi",
+          "note": "nothing printed: short"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Which zero is it?",
+        "method": "Look at the shape. A round circle: never read. A flat, boxy zero: skipped when linking, read when you stop. Say the word both ways.",
+        "example": {
+          "ar": "ءَامَنُوا۟",
+          "translit": "ʔaa ma nuu",
+          "note": "round zero: alif never read"
+        },
+        "contrast": {
+          "ar": "أَنَا۠",
+          "translit": "ʔa na / ʔa naa",
+          "note": "flat zero: read only at a stop"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Link the words and drop the silent alifs",
+        "method": "Find every alif waṣl. Read the first word, then let its ending run straight into the next letter without saying the alif.",
+        "example": {
+          "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ",
+          "translit": "bis mil laa hir raḥ maa ni",
+          "note": "two silent alifs, one dagger alif"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Stop or go on?",
+        "method": "Sort each sign into a pile: must stop, must not stop, or choice. Then say what you would do at that spot.",
+        "example": {
+          "ar": "قَالَ ۘ",
+          "translit": "",
+          "note": "tiny miim: must stop"
+        },
+        "contrast": {
+          "ar": "قَالَ ۙ",
+          "translit": "",
+          "note": "tiny laam-alif: do not stop"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Read a whole phrase with the marks",
+        "method": "Mark each small sign with your finger, name its job, then read the phrase slowly and once again at a steady pace.",
+        "example": {
+          "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "translit": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na",
+          "note": "one read alif waṣl, one silent, one dagger alif"
+        }
+      }
+    ],
+    "exerciseFooter": "Do not rush. Name the mark, do its job, and take any questions about recitation to a qualified teacher."
+  },
+  "lesson": {
+    "intro": "After this chapter you can recognise the small extra marks in a Quranic (Uthmani-style) print, say what each one tells you to add, skip, hold or stop, and read a few short, very well-known phrases aloud. This is reading practice for letters and marks, not a course in recitation.",
+    "sections": [
+      {
+        "id": "same-letters-extra-marks",
+        "heading": "Same letters, a few extra marks",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The Quran is written with the same 28 letters and the same vowel signs you already know. Its print, called the **Uthmani style**, adds a small set of extra marks above and below the letters. These marks are not letters. Each one is a tiny instruction to the reader, and every instruction is one of five jobs:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Job",
+              "Marks you will meet"
+            ],
+            "rows": [
+              [
+                "Add a sound the spelling leaves out",
+                "dagger alif, small waaw, small yaaʔ"
+              ],
+              [
+                "Hold a sound longer",
+                "maddah"
+              ],
+              [
+                "Skip a letter that is written",
+                "alif waṣl, round zero, elongated zero"
+              ],
+              [
+                "Change a sound",
+                "small meem"
+              ],
+              [
+                "Stop, or keep going",
+                "stop signs (waqf), verse-end sign"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Prints differ a little in how they draw and place the marks. The examples here follow the widely used Madinah style, and the opening pages of your own copy will explain any difference. One shape change is worth knowing at once: many Quranic prints draw the **sukuun** (the \"no vowel\" sign) as a small open-headed mark, like the top of the letter ḥaa, instead of the small closed circle you know. It means exactly the same. In this course the examples use the sukuun you already know, to keep the page simple. Be careful in a real Madinah-style print: a small round circle there is not a sukuun but the round zero (covered below), which marks a letter that is not read."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SUKUUN, EVERYDAY SHAPE",
+                "ar": "مِنْ",
+                "translit": "min",
+                "caption": "nuun has **no vowel**"
+              },
+              {
+                "title": "SUKUUN, QURANIC SHAPE",
+                "ar": "مِنۡ",
+                "translit": "min",
+                "caption": "same sound, different **drawing**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Be clear about what this chapter is:",
+            "text": "It teaches you to recognise the marks and what they do to pronunciation. Reciting the Quran well, with the right lengths, nasal sounds and pauses, is called **tajwiid**, and it is learned by listening to a qualified teacher and repeating after them. The Listen button uses an ordinary Arabic voice: it is not a reciter and may ignore some Quranic marks. Use this chapter to prepare, so that a teacher's lessons make sense faster."
+          }
+        ]
+      },
+      {
+        "id": "dagger-alif",
+        "heading": "The dagger alif: a long aa without an alif",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "In the Uthmani spelling of many very common words, the full alif is left out and a tiny upright stroke is put above the letter instead. This stroke, ـٰ, is the **dagger alif** (also called the small alif). It means: read a long **aa** here, exactly as if a full alif were written. The letter usually also carries a fatḥah, so the pattern is **letter + fatḥah + dagger alif = the letter, then long aa** (about two beats)."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "THIS",
+                "ar": "هَٰذَا",
+                "translit": "haa dhaa",
+                "caption": "the dagger alif sits on **haa**",
+                "note": "Not \"ha dha\"."
+              },
+              {
+                "title": "THAT",
+                "ar": "ذَٰلِكَ",
+                "translit": "dhaa li ka",
+                "caption": "long **aa** on the first letter"
+              },
+              {
+                "title": "A NAME OF GOD",
+                "ar": "ٱلرَّحْمَٰنِ",
+                "translit": "ʔar raḥ maa ni",
+                "caption": "\"the All-Merciful\"; long **aa** after **m**"
+              },
+              {
+                "title": "THE WORLDS",
+                "ar": "ٱلْعَٰلَمِينَ",
+                "translit": "ʔal ʿaa la mii na",
+                "caption": "long **aa** after **ʿayn**"
+              },
+              {
+                "title": "MASTER, OWNER",
+                "ar": "مَٰلِكِ",
+                "translit": "maa li ki",
+                "caption": "long **aa** after **m**"
+              },
+              {
+                "title": "THE PRAYER",
+                "ar": "ٱلصَّلَوٰةَ",
+                "translit": "ʔaṣ ṣa laa ta",
+                "caption": "the dagger alif sits on a **waaw**",
+                "note": "The waaw is not read as w here: it only carries the long aa."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Think of this as a special spelling of the same sound. The everyday spelling of the prayer is الصَّلَاةَ and the Quranic spelling is ٱلصَّلَوٰةَ; both are read aṣ ṣa laa ta."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading these words with a short vowel (ha dha instead of haa dhaa). The dagger alif is small and easy to miss. Do not confuse it with the fatḥah, which is a short **slanted** stroke; the dagger alif is **upright**, like a tiny alif. Often both sit on the same letter: the fatḥah gives the short a, and the dagger alif makes it long."
+          }
+        ]
+      },
+      {
+        "id": "small-waaw-yaa",
+        "heading": "Small waaw and small yaaʔ after hu and hi",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The ending **-hu** or **-hi** means \"his\", \"him\" or \"it\", as in لَهُ (to him) or بِهِ (with it). When the letter before it carries a short vowel and you read straight on into the next word, the ending is often stretched: **-hu becomes -huu** and **-hi becomes -hii**. You do not need to work out when: the print tells you. The print shows this with a tiny waaw (ـۥ) after هُ, or a tiny yaaʔ (ـۦ) after هِ. Read them as the long vowels **uu** and **ii**, not as the consonants w and y."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SMALL WAAW",
+                "ar": "لَهُۥ",
+                "translit": "la huu",
+                "caption": "\"to him\"; hu -> **huu**"
+              },
+              {
+                "title": "SMALL WAAW",
+                "ar": "إِنَّهُۥ",
+                "translit": "in na huu",
+                "caption": "\"indeed he / it\"; hu -> **huu**"
+              },
+              {
+                "title": "SMALL YAAʔ",
+                "ar": "بِهِۦ",
+                "translit": "bi hii",
+                "caption": "\"with it\"; hi -> **hii**"
+              },
+              {
+                "title": "SMALL YAAʔ",
+                "ar": "رَبِّهِۦ",
+                "translit": "rab bi hii",
+                "caption": "\"his Lord\"; hi -> **hii**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Now compare فِيهِ (in it). No small yaaʔ is printed, so the ending stays short: **fii hi**. For you as a reader the rule is simple: **small waaw or small yaaʔ printed = long; nothing printed = short.** The extra length belongs to reading on; if you stop right on the word, you do not use it. It stays short here because the ending follows a long vowel (ii)."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "NOTHING PRINTED",
+                "ar": "فِيهِ",
+                "translit": "fii hi",
+                "caption": "\"in it\"; hi stays **short**"
+              },
+              {
+                "title": "SMALL YAAʔ PRINTED",
+                "ar": "بِهِۦ",
+                "translit": "bi hii",
+                "caption": "\"with it\"; hi is **long**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "One more place to meet them: **inside** a word, a small waaw or small yaaʔ is always read long, even if you stop on that word. The name دَاوُۥدُ is read **daa wuu du**."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Pronouncing the small waaw as a w (la hu-w) or the small yaaʔ as a y (bi hi-y). They are only the long vowels uu and ii. The other mistake is ignoring them and reading a short hu / hi."
+          }
+        ]
+      },
+      {
+        "id": "maddah",
+        "heading": "The maddah: hold the long vowel",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The **maddah** is a small wavy line above a letter: ـٓ. You may know it from آ, where in everyday Arabic it means hamzah followed by a long aa. In a Quranic print the same sign also appears in the middle of words, usually above an alif, and then it means: **hold this long vowel longer** than the normal two beats."
+          },
+          {
+            "type": "text",
+            "text": "How much longer depends on the word and on what follows. Teachers commonly give lengths of about four to six beats, depending on the case, and the exact count is one of the first things a tajwiid teacher will show you. For now, learn to spot the sign and stretch the vowel clearly before moving on."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "HE CAME",
+                "ar": "جَآءَ",
+                "translit": "jaa ʔa",
+                "caption": "stretch **aa**, then ʔa"
+              },
+              {
+                "title": "THE SKY",
+                "ar": "ٱلسَّمَآءِ",
+                "translit": "ʔas sa maa ʔi",
+                "caption": "stretch **aa**, then ʔi"
+              },
+              {
+                "title": "THOSE WHO GO ASTRAY",
+                "ar": "ٱلضَّآلِّينَ",
+                "translit": "ʔaḍ ḍaal lii na",
+                "caption": "stretch **aa**, then the doubled l"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "Say the stretched vowel first, slowly, and only then add the next sound: jaaaa-ʔa, not ja-ʔa. A clear stretch is better than a rushed word."
+          }
+        ]
+      },
+      {
+        "id": "alif-wasl",
+        "heading": "Alif waṣl: the alif that is not always read",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The **alif waṣl** (\"linking alif\") is the alif at the start of the article ٱلْ and of a few other words. In a Quranic print it is drawn as an alif with a small head on top: ٱ. Rule: if you **start** speaking with this word, say the alif with a short vowel (for the article this is a short a, so ٱلْ is read **ʔal**, with the catch you know from chapter 4). If you are **linking** from the word before, the alif is **silent**, and the end of the previous word flows straight into the next letter."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AT THE START",
+                "ar": "ٱلْحَمْدُ",
+                "translit": "ʔal ḥam du",
+                "caption": "the alif is **read**: ʔal",
+                "note": "\"the praise\""
+              },
+              {
+                "title": "AFTER ANOTHER WORD",
+                "ar": "بِسْمِ ٱللَّهِ",
+                "translit": "bis mil laa hi",
+                "caption": "the alif is **silent**: mil",
+                "note": "\"in the name of God\""
+              },
+              {
+                "title": "AFTER ANOTHER WORD, AGAIN",
+                "ar": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+                "translit": "ʔar raḥ maa nir ra ḥii mi",
+                "caption": "first alif read (**ʔar**), second silent (**nir**)",
+                "note": "the end of one word joins the next"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "You already know the sun and moon letters from chapter 6, and the rule still applies. Before a moon letter the laam of ٱلْ keeps its sukuun and is heard: ٱلْقَمَرُ (ʔal qa ma ru). Before a sun letter the laam has no sukuun and the next letter carries a shaddah: ٱلشَّمْسُ (ʔash sham su)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Saying a hamzah in the middle of a phrase (bismi ʔallaah). When you link, the alif waṣl is not heard at all: bis-mil-laa-hi."
+          }
+        ]
+      },
+      {
+        "id": "two-zeros",
+        "heading": "Two zeros: do not mix them up",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Two tiny zero-like marks sit above a letter. They look alike, and they mean **different** things. Mixing them up is the most common mistake in this chapter. Both tell you the letter underneath is written but may not be read."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Mark",
+              "Name and shape",
+              "When you link on",
+              "When you stop on the word"
+            ],
+            "rows": [
+              [
+                "ءَامَنُوا۟",
+                "**Round zero**: a tiny circle",
+                "letter is **not** read",
+                "letter is **still not** read"
+              ],
+              [
+                "أَنَا۠",
+                "**Elongated zero**: a tiny flat, boxy zero",
+                "letter is **not** read",
+                "letter **is** read"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "A helpful way to remember: **round = never read, always.** The **flat** one is skipped only while you link on; you **do** read the letter when you stop. In some fonts the two shapes look almost the same, so also learn them by word: the round zero is the common one. It often sits above the extra alif that is written after a waaw at the end of a word:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ROUND ZERO",
+                "ar": "ءَامَنُوا۟",
+                "translit": "ʔaa ma nuu",
+                "caption": "\"they believed\"; the last alif is **never** read"
+              },
+              {
+                "title": "ROUND ZERO",
+                "ar": "قَالُوا۟",
+                "translit": "qaa luu",
+                "caption": "\"they said\"; the last alif is **never** read"
+              },
+              {
+                "title": "ELONGATED ZERO",
+                "ar": "أَنَا۠",
+                "translit": "ʔa na / ʔa naa",
+                "caption": "\"I\"; linking: **ʔa na**; stopping: **ʔa naa**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading the alif in ءَامَنُوا۟ (ʔaa ma nuu-waa). The round zero says: never. And the opposite mistake: skipping the alif of أَنَا۠ when you stop. Do not confuse either mark with the digit zero ٠ from the chapter on numbers: that is a full-size symbol in a number, while these are tiny marks above a letter."
+          }
+        ]
+      },
+      {
+        "id": "small-meem",
+        "heading": "The small meem: a nuun that sounds like m",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "When a **nuun** sound (a nuun with no vowel, or tanween) is followed by the letter **baaʔ** (ب), the nuun is pronounced as an **m**, with a gentle hum through the nose. The print warns you by putting a **small meem** above the letter that carries the nuun sound: ـۢ. Read the m, not the n."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "NUUN + BAAʔ",
+                "ar": "مِنۢ بَعْدِ",
+                "translit": "mim baʿ di",
+                "caption": "\"from after\"; **min** is read **mim**"
+              },
+              {
+                "title": "TANWEEN + BAAʔ",
+                "ar": "سَمِيعٌۢ بَصِيرٌ",
+                "translit": "sa mii ʿum ba ṣii run",
+                "caption": "\"hearing, seeing\"; **-un** is read **-um**"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading the nuun as n (min baʿ di). When you see the small meem, say m. The length and quality of the hum is one more thing to learn from a teacher."
+          }
+        ]
+      },
+      {
+        "id": "stop-signs",
+        "heading": "Stop signs and the verse-end sign",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Between words you will see tiny signs above the line. They are not letters to read; they tell you whether you may **stop** (take a breath, called **waqf**) at that spot. They matter because stopping in the wrong place can break the meaning of a sentence. Most signs are a tiny letter or ligature, so learn each one by its shape."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Sign",
+              "Looks like",
+              "Some prints use",
+              "What it tells you"
+            ],
+            "rows": [
+              [
+                "قَالَ ۘ",
+                "a tiny miim",
+                "م",
+                "**Must stop** here."
+              ],
+              [
+                "قَالَ ۙ",
+                "a tiny laam with alif",
+                "لا",
+                "**Do not stop** here; read on."
+              ],
+              [
+                "قَالَ ۚ",
+                "a tiny jiim",
+                "ج",
+                "You **may stop or go on**; both are fine."
+              ],
+              [
+                "قَالَ ۖ",
+                "a small ligature that starts like ṣaad",
+                "-",
+                "**Going on is preferred**; stopping is allowed."
+              ],
+              [
+                "قَالَ ۗ",
+                "a small ligature that starts like qaaf",
+                "-",
+                "**Stopping is preferred**; going on is allowed."
+              ],
+              [
+                "قَالَ ۛ",
+                "three dots, shown **twice** in one stretch of text",
+                "-",
+                "Stop at **one** of the two places, **not both**."
+              ]
+            ],
+            "compact": false,
+            "bigFirst": true
+          },
+          {
+            "type": "text",
+            "text": "Some prints write the first three as the plain letters م, لا and ج instead of the small marks. The meaning is the same. Other prints add further letters; check the key at the front of your copy."
+          },
+          {
+            "type": "text",
+            "text": "The **verse-end sign** is a small round ornament, ۝, usually with the **verse number** inside it, written with the Arabic-Indic digits from the chapter on numbers: ۝٣ is the end of verse 3. A verse end is normally a good place to pause; if a stop sign sits right at the verse end, follow that sign. How you stop on a word (the ending you drop or keep) works as in the chapter on word endings."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "Sort the signs into three piles: **must** (miim), **must not** (laam-alif), and **choice** (jiim, the two preferences, and the three-dot pair where you pick one place). That is enough to read with the marks in mind."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Put it together: reading with the marks",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Use this routine whenever a Quranic word looks strange."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Spot",
+                "text": "Look above and below each letter for a small mark before reading the word."
+              },
+              {
+                "title": "Decide the job",
+                "text": "Add a sound, hold it, skip a letter, change a sound, or stop?"
+              },
+              {
+                "title": "Read slowly, then link",
+                "text": "First word by word, then join the words, remembering which alifs fall silent."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Now read these three very well-known phrases from the opening of the Quran. They are given here only as pronunciation practice. Tap Listen on each one, then read it yourself. Look for the dagger alifs and the silent alifs waṣl."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "IN THE NAME OF GOD, THE ALL-MERCIFUL, THE MERCIFUL",
+                "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+                "translit": "bis mil laa hir raḥ maa nir ra ḥii mi",
+                "caption": "three alifs waṣl are silent; one dagger alif gives **maa**"
+              },
+              {
+                "title": "PRAISE BE TO GOD, LORD OF THE WORLDS",
+                "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+                "translit": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na",
+                "caption": "the first alif waṣl is read (**ʔal**), the second is silent (**bil**); the dagger alif gives **ʿaa**"
+              },
+              {
+                "title": "MASTER OF THE DAY OF JUDGEMENT",
+                "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+                "translit": "maa li ki yaw mid dii ni",
+                "caption": "dagger alif gives **maa**; the alif waṣl is silent (**mid**)"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "A last reminder:",
+            "text": "You can now recognise the marks and say what they ask for. Reciting the Quran with the correct lengths, nasal sounds and pauses is learned with a qualified teacher. Take the shapes and meanings from this chapter to that lesson."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "The Quranic print uses the same letters; the small marks are instructions to add, hold, skip, change or stop.",
+      "A dagger alif (small upright stroke) means a long aa without a written alif: هَٰذَا is haa dhaa.",
+      "A small waaw after هُ or a small yaaʔ after هِ means long uu or ii when you link on; nothing printed means short.",
+      "The maddah (small wavy line) means hold the long vowel longer than two beats.",
+      "Alif waṣl is read at the start (ʔal) and silent when you link (bis mil laa hi).",
+      "Round zero: the letter is never read. Elongated zero: skipped when linking, read when you stop.",
+      "A small meem above a letter means the nuun sound is read as m before baaʔ.",
+      "Stop signs: miim must stop, laam-alif do not stop, jiim either, two signs show a preference, and the three dots mean stop at one place of two. Quran recitation itself is learned with a qualified teacher."
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch08-c001",
+      "front": {
+        "ar": "ـٰ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Dagger alif (small alif). Read a long **aa** after this letter, as if a full alif were written. Example: هَٰذَا is haa dhaa."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif",
+      "plain": true
+    },
+    {
+      "id": "ch08-c002",
+      "front": {
+        "ar": "ـۥ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Small waaw after هُ. Read the ending as a long **uu** (huu) when you link on to the next word. Example: لَهُۥ is la huu."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa",
+      "plain": true
+    },
+    {
+      "id": "ch08-c003",
+      "front": {
+        "ar": "ـۦ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Small yaaʔ after هِ. Read the ending as a long **ii** (hii) when you link on to the next word. Example: بِهِۦ is bi hii."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa",
+      "plain": true
+    },
+    {
+      "id": "ch08-c004",
+      "front": {
+        "ar": "ـٓ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Maddah (small wavy line). Hold the long vowel **longer** than the usual two beats. Example: جَآءَ is jaa ʔa."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "maddah"
+      ],
+      "source": "lesson:maddah",
+      "plain": true
+    },
+    {
+      "id": "ch08-c005",
+      "front": {
+        "ar": "ٱ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif waṣl (linking alif). **Read** when you start speaking with this word (ٱلْ is ʔal); **silent** when you link from the word before."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl",
+      "plain": true
+    },
+    {
+      "id": "ch08-c006",
+      "front": {
+        "ar": "ـ۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Round zero (tiny circle). The letter is written but **never** read, whether you link or stop. Example: قَالُوا۟ is qaa luu."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c007",
+      "front": {
+        "ar": "ـ۠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Elongated zero (tiny flat, boxy zero). The letter is **skipped when you link** on, and **read when you stop**. Example: أَنَا۠ is ʔa na (linking) or ʔa naa (stopping)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c008",
+      "front": {
+        "ar": "ـۢ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Small meem. The nuun sound before baaʔ is read as **m**. Example: مِنۢ بَعْدِ is mim baʿ di."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "small-meem"
+      ],
+      "source": "lesson:small-meem",
+      "plain": true
+    },
+    {
+      "id": "ch08-c009",
+      "front": {
+        "ar": "ـۡ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Quranic shape of the sukuun (small open-headed mark, like the top of ḥaa). Same meaning as the everyday sukuun: **no vowel** on this letter."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "sukuun"
+      ],
+      "source": "lesson:same-letters-extra-marks",
+      "plain": true
+    },
+    {
+      "id": "ch08-c010",
+      "front": {
+        "ar": "ـۘ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Tiny miim (some prints write م). **Must stop** here."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c011",
+      "front": {
+        "ar": "ـۙ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Tiny laam with alif (some prints write لا). **Do not stop** here; read on."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c012",
+      "front": {
+        "ar": "ـۚ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Tiny jiim (some prints write ج). You **may stop or go on**; both are fine."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c013",
+      "front": {
+        "ar": "ـۖ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Small ligature that starts like ṣaad. **Going on is preferred**; stopping is allowed."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c014",
+      "front": {
+        "ar": "ـۗ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Small ligature that starts like qaaf. **Stopping is preferred**; going on is allowed."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c015",
+      "front": {
+        "ar": "ـۛ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Three dots, shown twice in one stretch of text. Stop at **one** of the two places, **not both**."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c016",
+      "front": {
+        "ar": "۝٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "Verse-end sign with the verse number inside it: the end of verse **3**. Normally a good place to pause."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "verse-end"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c017",
+      "front": {
+        "ar": "هَٰذَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "haa dhaa: \"this\". The dagger alif gives the long aa after haa."
+      },
+      "translit": "haa dhaa",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c018",
+      "front": {
+        "ar": "ذَٰلِكَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dhaa li ka: \"that\". The dagger alif gives the long aa after dhaal."
+      },
+      "translit": "dhaa li ka",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c019",
+      "front": {
+        "ar": "ٱلرَّحْمَٰنِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔar raḥ maa ni: \"the All-Merciful\", a name of God. The dagger alif gives the long aa after miim."
+      },
+      "translit": "ʔar raḥ maa ni",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c020",
+      "front": {
+        "ar": "ٱلْعَٰلَمِينَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ʿaa la mii na: \"the worlds\". The dagger alif gives the long aa after ʿayn."
+      },
+      "translit": "ʔal ʿaa la mii na",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c021",
+      "front": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔaṣ ṣa laa ta: \"the prayer\". The dagger alif sits on a waaw, which only carries the long aa here."
+      },
+      "translit": "ʔaṣ ṣa laa ta",
+      "tags": [
+        "word",
+        "dagger-alif"
+      ],
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-c022",
+      "front": {
+        "ar": "لَهُۥ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "la huu: \"to him\". The small waaw makes the ending a long uu when you link on."
+      },
+      "translit": "la huu",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c023",
+      "front": {
+        "ar": "بِهِۦ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bi hii: \"with it\". The small yaaʔ makes the ending a long ii when you link on."
+      },
+      "translit": "bi hii",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c024",
+      "front": {
+        "ar": "فِيهِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fii hi: \"in it\". No small yaaʔ is printed, so the ending hi stays short."
+      },
+      "translit": "fii hi",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c025",
+      "front": {
+        "ar": "جَآءَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "jaa ʔa: \"he came\". The maddah says to hold the aa longer."
+      },
+      "translit": "jaa ʔa",
+      "tags": [
+        "word",
+        "maddah"
+      ],
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-c026",
+      "front": {
+        "ar": "ٱلسَّمَآءِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔas sa maa ʔi: \"the sky\". Hold the aa longer, then ʔi. The first alif waṣl is read at the start."
+      },
+      "translit": "ʔas sa maa ʔi",
+      "tags": [
+        "word",
+        "maddah"
+      ],
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-c027",
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔaḍ ḍaal lii na: \"those who go astray\". Hold the aa longer, then the doubled laam."
+      },
+      "translit": "ʔaḍ ḍaal lii na",
+      "tags": [
+        "word",
+        "maddah"
+      ],
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-c028",
+      "front": {
+        "ar": "ءَامَنُوا۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔaa ma nuu: \"they believed\". The final alif has a round zero, so it is never read."
+      },
+      "translit": "ʔaa ma nuu",
+      "tags": [
+        "word",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-c029",
+      "front": {
+        "ar": "قَالُوا۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qaa luu: \"they said\". The final alif has a round zero, so it is never read."
+      },
+      "translit": "qaa luu",
+      "tags": [
+        "word",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-c030",
+      "front": {
+        "ar": "أَنَا۠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "\"I\". The final alif has an elongated zero: skipped when linking (ʔa na), read when stopping (ʔa naa)."
+      },
+      "translit": "ʔa na / ʔa naa",
+      "tags": [
+        "word",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-c031",
+      "front": {
+        "ar": "ٱلْحَمْدُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ḥam du: \"the praise\". At the start of speaking the alif waṣl is read: ʔal."
+      },
+      "translit": "ʔal ḥam du",
+      "tags": [
+        "word",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-c032",
+      "front": {
+        "ar": "بِسْمِ ٱللَّهِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bis mil laa hi: \"in the name of God\". The alif waṣl is silent because you link from bismi."
+      },
+      "translit": "bis mil laa hi",
+      "tags": [
+        "word",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-c033",
+      "front": {
+        "ar": "مِنۢ بَعْدِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mim baʿ di: \"from after\". The small meem turns the nuun sound into m before baaʔ."
+      },
+      "translit": "mim baʿ di",
+      "tags": [
+        "word",
+        "small-meem"
+      ],
+      "source": "lesson:small-meem"
+    },
+    {
+      "id": "ch08-c034",
+      "front": {
+        "ar": "سَمِيعٌۢ بَصِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sa mii ʿum ba ṣii run: \"hearing, seeing\". The small meem turns the tanween -un into -um before baaʔ."
+      },
+      "translit": "sa mii ʿum ba ṣii run",
+      "tags": [
+        "word",
+        "small-meem"
+      ],
+      "source": "lesson:small-meem"
+    },
+    {
+      "id": "ch08-c035",
+      "front": {
+        "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bis mil laa hir raḥ maa nir ra ḥii mi: \"In the name of God, the All-Merciful, the Merciful.\" Three silent alifs waṣl and one dagger alif."
+      },
+      "translit": "bis mil laa hir raḥ maa nir ra ḥii mi",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-c036",
+      "front": {
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na: \"Praise be to God, Lord of the worlds.\" First alif waṣl read, second silent; one dagger alif."
+      },
+      "translit": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-c037",
+      "front": {
+        "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "maa li ki yaw mid dii ni: \"Master of the Day of Judgement.\" One dagger alif and one silent alif waṣl."
+      },
+      "translit": "maa li ki yaw mid dii ni",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-c038",
+      "front": {
+        "ar": "",
+        "en": "Which small mark is written above a letter that is **never** read, link or stop?"
+      },
+      "back": {
+        "ar": "ـ۟",
+        "en": "The round zero (tiny circle)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c039",
+      "front": {
+        "ar": "",
+        "en": "Which small mark is skipped when you link but **read** when you stop?"
+      },
+      "back": {
+        "ar": "ـ۠",
+        "en": "The elongated zero (tiny flat, boxy zero)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "zeros"
+      ],
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-c040",
+      "front": {
+        "ar": "",
+        "en": "Which stop sign means **do not stop here**?"
+      },
+      "back": {
+        "ar": "ـۙ",
+        "en": "The tiny laam with alif (some prints write لا)."
+      },
+      "translit": "",
+      "tags": [
+        "sign",
+        "waqf"
+      ],
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-c041",
+      "front": {
+        "ar": "دَاوُۥدُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "daa wuu du: the name Dawud. A small waaw inside a word is always read as a long uu, even when you stop."
+      },
+      "translit": "daa wuu du",
+      "tags": [
+        "word",
+        "silah"
+      ],
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-c042",
+      "front": {
+        "ar": "ٱلشَّمْسُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔash sham su: \"the sun\". Sun letter: the laam has no sukuun and is not heard, and the shin is doubled."
+      },
+      "translit": "ʔash sham su",
+      "tags": [
+        "word",
+        "alif-wasl"
+      ],
+      "source": "lesson:alif-wasl"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch08-q001",
+      "prompt": {
+        "en": "What does this small upright stroke above a letter mean?",
+        "ar": "ـٰ"
+      },
+      "options": [
+        {
+          "en": "A short a, like a fatḥah"
+        },
+        {
+          "en": "A long aa, as if an alif were written"
+        },
+        {
+          "en": "The letter is silent"
+        },
+        {
+          "en": "Stop here"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The dagger alif stands for a long aa without a full alif written. The fatḥah is the short slanted stroke.",
+      "source": "lesson:dagger-alif",
+      "plain": true
+    },
+    {
+      "id": "ch08-q002",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "هَٰذَا"
+      },
+      "options": [
+        {
+          "en": "haa dhaa"
+        },
+        {
+          "en": "ha dha"
+        },
+        {
+          "en": "ha dhaa"
+        },
+        {
+          "en": "haa dha"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The dagger alif on haa gives a long aa; the final alif after dhaal is also long: haa dhaa.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q003",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "ذَٰلِكَ"
+      },
+      "options": [
+        {
+          "en": "dhaal ka"
+        },
+        {
+          "en": "dha li ka"
+        },
+        {
+          "en": "dha lii ka"
+        },
+        {
+          "en": "dhaa li ka"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The dagger alif after dhaal makes it long: dhaa. The laam has a kasrah, which is short: li.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q004",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "ٱلرَّحْمَٰنِ"
+      },
+      "options": [
+        {
+          "en": "ʔar raḥ ma ni"
+        },
+        {
+          "en": "ʔar ra ḥaa ni"
+        },
+        {
+          "en": "ʔar raḥ maa ni"
+        },
+        {
+          "en": "ʔar raḥ mii ni"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The dagger alif above miim gives a long aa: maa. The alif waṣl is read here because the word starts the phrase: ʔar.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q005",
+      "prompt": {
+        "en": "In which word does the waaw only carry a long aa and is not read as w?"
+      },
+      "options": [
+        {
+          "en": "ʔal ʿaa la mii na",
+          "ar": "ٱلْعَٰلَمِينَ"
+        },
+        {
+          "en": "ʔaṣ ṣa laa ta",
+          "ar": "ٱلصَّلَوٰةَ"
+        },
+        {
+          "en": "in na huu",
+          "ar": "إِنَّهُۥ"
+        },
+        {
+          "en": "jaa ʔa",
+          "ar": "جَآءَ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "In الصَّلَوٰةَ the dagger alif sits on a waaw, which does not sound as w; it is read laa.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q006",
+      "prompt": {
+        "en": "Which word has NO dagger alif?"
+      },
+      "options": [
+        {
+          "ar": "ٱلسَّمَآءِ"
+        },
+        {
+          "ar": "ذَٰلِكَ"
+        },
+        {
+          "ar": "هَٰذَا"
+        },
+        {
+          "ar": "ٱلرَّحْمَٰنِ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱلسَّمَآءِ has a maddah (the wavy line), not a dagger alif. The other three each have an upright small alif.",
+      "source": "lesson:dagger-alif"
+    },
+    {
+      "id": "ch08-q007",
+      "prompt": {
+        "en": "How is this word read when you link on to the next word?",
+        "ar": "لَهُۥ"
+      },
+      "options": [
+        {
+          "en": "la hii"
+        },
+        {
+          "en": "la hu"
+        },
+        {
+          "en": "lah"
+        },
+        {
+          "en": "la huu"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The small waaw after هُ means the ending is stretched to a long uu.",
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-q008",
+      "prompt": {
+        "en": "How is this word read when you link on to the next word?",
+        "ar": "بِهِۦ"
+      },
+      "options": [
+        {
+          "en": "bi hi"
+        },
+        {
+          "en": "bi huu"
+        },
+        {
+          "en": "bi hii"
+        },
+        {
+          "en": "bih"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The small yaaʔ after هِ means the ending is stretched to a long ii.",
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-q009",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "فِيهِ"
+      },
+      "options": [
+        {
+          "en": "fii hii"
+        },
+        {
+          "en": "fii hi"
+        },
+        {
+          "en": "fii hu"
+        },
+        {
+          "en": "fiy hi"
+        }
+      ],
+      "correct": 1,
+      "explanation": "No small yaaʔ is printed after هِ here, so the ending stays short: fii hi.",
+      "source": "lesson:small-waaw-yaa"
+    },
+    {
+      "id": "ch08-q010",
+      "prompt": {
+        "en": "What does the maddah ask you to do?",
+        "ar": "ـٓ"
+      },
+      "options": [
+        {
+          "en": "Hold the long vowel longer"
+        },
+        {
+          "en": "Make the letter silent"
+        },
+        {
+          "en": "Stop here"
+        },
+        {
+          "en": "Shorten the vowel"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The maddah (small wavy line) tells you to stretch the long vowel beyond its usual two beats.",
+      "source": "lesson:maddah",
+      "plain": true
+    },
+    {
+      "id": "ch08-q011",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "ٱلسَّمَآءِ"
+      },
+      "options": [
+        {
+          "en": "ʔas sa ma ʔi"
+        },
+        {
+          "en": "ʔas sa maaʔ"
+        },
+        {
+          "en": "ʔas sa maa ʔa"
+        },
+        {
+          "en": "ʔas sa maa ʔi"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The alif with the maddah is a long aa, held longer, followed by ʔi (hamzah with kasrah).",
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-q012",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "جَآءَ"
+      },
+      "options": [
+        {
+          "en": "jaa ʔi"
+        },
+        {
+          "en": "ja ʔa"
+        },
+        {
+          "en": "jaa ʔa"
+        },
+        {
+          "en": "jaa wa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The maddah stretches the aa; the hamzah then carries a fatḥah: ʔa.",
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-q013",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "options": [
+        {
+          "en": "ʔaḍ ḍa lii na"
+        },
+        {
+          "en": "ʔaḍ ḍaal lii na"
+        },
+        {
+          "en": "ʔaḍ ḍaa lii na"
+        },
+        {
+          "en": "ʔaḍ ḍaal li na"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hold the aa (maddah), then the laam is doubled (shaddah) and the next vowel is the long ii: ʔaḍ ḍaal lii na.",
+      "source": "lesson:maddah"
+    },
+    {
+      "id": "ch08-q014",
+      "prompt": {
+        "en": "When you START speaking with this word, how do you read the first part?",
+        "ar": "ٱلْحَمْدُ"
+      },
+      "options": [
+        {
+          "en": "ʔal"
+        },
+        {
+          "en": "ʔil"
+        },
+        {
+          "en": "laa"
+        },
+        {
+          "en": "ʔaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At the start the alif waṣl is read with a short a, so ٱلْ is ʔal.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q015",
+      "prompt": {
+        "en": "How is this phrase read?",
+        "ar": "بِسْمِ ٱللَّهِ"
+      },
+      "options": [
+        {
+          "en": "bis mi ʔal laa hi"
+        },
+        {
+          "en": "bis mi ʔil laa hi"
+        },
+        {
+          "en": "bis mil la hi"
+        },
+        {
+          "en": "bis mil laa hi"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The alif waṣl of ٱللَّهِ is silent after bismi, so the miim joins the laam: bis mil laa hi.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q016",
+      "prompt": {
+        "en": "What does the alif waṣl do when you link from the word before?",
+        "ar": "ٱ"
+      },
+      "options": [
+        {
+          "en": "It is read as ʔa"
+        },
+        {
+          "en": "It is read as a long aa"
+        },
+        {
+          "en": "It is silent"
+        },
+        {
+          "en": "It changes to waaw"
+        }
+      ],
+      "correct": 2,
+      "explanation": "When you link, the alif waṣl is not heard; the end of the previous word flows into the next letter.",
+      "source": "lesson:alif-wasl",
+      "plain": true
+    },
+    {
+      "id": "ch08-q017",
+      "prompt": {
+        "en": "How many silent alifs waṣl are there when you read this whole phrase in one breath?",
+        "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      },
+      "options": [
+        {
+          "en": "One"
+        },
+        {
+          "en": "Three"
+        },
+        {
+          "en": "Two"
+        },
+        {
+          "en": "Four"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱللَّهِ, ٱلرَّحْمَٰنِ and ٱلرَّحِيمِ each start with an alif waṣl, and each follows another word, so all three are silent.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q018",
+      "prompt": {
+        "en": "What does the round zero mean?",
+        "ar": "ـ۟"
+      },
+      "options": [
+        {
+          "en": "The letter is written but never read"
+        },
+        {
+          "en": "The letter is read only when you stop"
+        },
+        {
+          "en": "Hold the vowel longer"
+        },
+        {
+          "en": "Stop here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The round zero marks a letter that is never pronounced, whether you link or stop.",
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-q019",
+      "prompt": {
+        "en": "What does the elongated zero mean?",
+        "ar": "ـ۠"
+      },
+      "options": [
+        {
+          "en": "Never read"
+        },
+        {
+          "en": "A long uu"
+        },
+        {
+          "en": "Read only when you link"
+        },
+        {
+          "en": "Skipped when linking, read when you stop"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The elongated zero is the \"stop only\" zero: the letter is skipped when linking and read when you stop.",
+      "source": "lesson:two-zeros",
+      "plain": true
+    },
+    {
+      "id": "ch08-q020",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "ءَامَنُوا۟"
+      },
+      "options": [
+        {
+          "en": "ʔaa ma nuu waa"
+        },
+        {
+          "en": "ʔa ma nuu"
+        },
+        {
+          "en": "ʔaa ma nuu"
+        },
+        {
+          "en": "ʔaa ma nu waa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The final alif has a round zero, so it is never read: ʔaa ma nuu.",
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-q021",
+      "prompt": {
+        "en": "You stop on this word. How is it read?",
+        "ar": "أَنَا۠"
+      },
+      "options": [
+        {
+          "en": "ʔa na"
+        },
+        {
+          "en": "ʔa naa"
+        },
+        {
+          "en": "ʔan na"
+        },
+        {
+          "en": "ʔa nuu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The elongated zero is read when you stop, so the final alif is heard: ʔa naa.",
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-q022",
+      "prompt": {
+        "en": "You link this word to the next one. How is it read?",
+        "ar": "أَنَا۠"
+      },
+      "options": [
+        {
+          "en": "ʔa na"
+        },
+        {
+          "en": "ʔa naa"
+        },
+        {
+          "en": "ʔan naa"
+        },
+        {
+          "en": "ʔa nii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "When you link on, the alif with an elongated zero is skipped: ʔa na.",
+      "source": "lesson:two-zeros"
+    },
+    {
+      "id": "ch08-q023",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مِنۢ بَعْدِ"
+      },
+      "options": [
+        {
+          "en": "min baʿ di"
+        },
+        {
+          "en": "mim ba di"
+        },
+        {
+          "en": "mi baʿ di"
+        },
+        {
+          "en": "mim baʿ di"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The small meem tells you the nuun sound before baaʔ is read as m: mim baʿ di.",
+      "source": "lesson:small-meem"
+    },
+    {
+      "id": "ch08-q024",
+      "prompt": {
+        "en": "What does a small meem above a letter tell you?",
+        "ar": "ـۢ"
+      },
+      "options": [
+        {
+          "en": "The letter is silent"
+        },
+        {
+          "en": "Hold the vowel longer"
+        },
+        {
+          "en": "The nuun sound before baaʔ is read as m"
+        },
+        {
+          "en": "You must stop"
+        }
+      ],
+      "correct": 2,
+      "explanation": "It signals that a nuun sound (nuun with no vowel, or tanween) is read as m before baaʔ.",
+      "source": "lesson:small-meem",
+      "plain": true
+    },
+    {
+      "id": "ch08-q025",
+      "prompt": {
+        "en": "What does this sign tell you?",
+        "ar": "ـۘ"
+      },
+      "options": [
+        {
+          "en": "Do not stop"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Stop or go on, both fine"
+        },
+        {
+          "en": "Going on is preferred"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The tiny miim (م in some prints) marks a place where you must stop.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q026",
+      "prompt": {
+        "en": "Which sign tells you NOT to stop?"
+      },
+      "options": [
+        {
+          "ar": "ـۙ"
+        },
+        {
+          "ar": "ـۚ"
+        },
+        {
+          "ar": "ـۗ"
+        },
+        {
+          "ar": "ـۘ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The tiny laam with alif (لا) means do not stop. The miim means must stop; the jiim and the qaaf-ligature both allow stopping.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q027",
+      "prompt": {
+        "en": "What does this sign tell you?",
+        "ar": "ـۖ"
+      },
+      "options": [
+        {
+          "en": "Stopping is preferred"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Do not stop"
+        },
+        {
+          "en": "Going on is preferred"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The ligature starting like ṣaad means going on (linking) is preferred, though stopping is allowed.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q028",
+      "prompt": {
+        "en": "Which sign means stopping is preferred?"
+      },
+      "options": [
+        {
+          "ar": "ـۖ"
+        },
+        {
+          "ar": "ـۙ"
+        },
+        {
+          "ar": "ـۗ"
+        },
+        {
+          "ar": "ـۘ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The ligature starting like qaaf means stopping is preferred. Do not mix it up with the ṣaad-like one, which prefers going on.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q029",
+      "prompt": {
+        "en": "Which sign means you may stop or go on, both are fine?"
+      },
+      "options": [
+        {
+          "ar": "ـۙ"
+        },
+        {
+          "ar": "ـۚ"
+        },
+        {
+          "ar": "ـۘ"
+        },
+        {
+          "ar": "ـۗ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The tiny jiim (ج in some prints) marks a place where stopping and continuing are both fine.",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q030",
+      "prompt": {
+        "en": "What is this sign?",
+        "ar": "۝٣"
+      },
+      "options": [
+        {
+          "en": "The end of a verse, with its number"
+        },
+        {
+          "en": "A stop-preferred sign"
+        },
+        {
+          "en": "A maddah"
+        },
+        {
+          "en": "A small meem"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The round ornament is the verse-end sign; the number inside it gives the verse number (here 3).",
+      "source": "lesson:stop-signs",
+      "plain": true
+    },
+    {
+      "id": "ch08-q031",
+      "prompt": {
+        "en": "How is this phrase read?",
+        "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      },
+      "options": [
+        {
+          "en": "bis mil laa hir raḥ maa ni ʔar ra ḥii mi"
+        },
+        {
+          "en": "bis mi ʔal laa hi ʔar raḥ maa ni ʔar ra ḥii mi"
+        },
+        {
+          "en": "bis mil la hir raḥ ma nir ra ḥi mi"
+        },
+        {
+          "en": "bis mil laa hir raḥ maa nir ra ḥii mi"
+        }
+      ],
+      "correct": 3,
+      "explanation": "All three alifs waṣl are silent, and the dagger alif gives maa: bis mil laa hir raḥ maa nir ra ḥii mi.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-q032",
+      "prompt": {
+        "en": "How is this phrase read?",
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+      },
+      "options": [
+        {
+          "en": "ʔal ḥam du lil la hi rab bil ʿaa la mii na"
+        },
+        {
+          "en": "ʔal ḥam du lil laa hi rab bi ʔal ʿa la mii na"
+        },
+        {
+          "en": "ʔal ḥam du lil laa hi rab bil ʿaa la mii na"
+        },
+        {
+          "en": "ʔal ḥam du lil laa hi rab bil ʿa la mii na"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The second alif waṣl is silent (bil), and the dagger alif gives ʿaa.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch08-q033",
+      "prompt": {
+        "en": "In many Quranic prints the sukuun looks like this. What does it mean?",
+        "ar": "ـۡ"
+      },
+      "options": [
+        {
+          "en": "A long aa"
+        },
+        {
+          "en": "No vowel on this letter"
+        },
+        {
+          "en": "Hold the vowel longer"
+        },
+        {
+          "en": "Must stop"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only the drawing changes: the open-headed mark still means no vowel.",
+      "source": "lesson:same-letters-extra-marks",
+      "plain": true
+    },
+    {
+      "id": "ch08-q034",
+      "prompt": {
+        "en": "How is this word read when you start speaking with it?",
+        "ar": "ٱلشَّمْسُ"
+      },
+      "options": [
+        {
+          "en": "ʔash sham su"
+        },
+        {
+          "en": "ʔal sham su"
+        },
+        {
+          "en": "ʔash shaam su"
+        },
+        {
+          "en": "ʔas sham su"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Shin is a sun letter: the laam is not heard and the shin is doubled (shaddah). The alif waṣl is read because you start with it.",
+      "source": "lesson:alif-wasl"
+    },
+    {
+      "id": "ch08-q035",
+      "prompt": {
+        "en": "How is this name read?",
+        "ar": "دَاوُۥدُ"
+      },
+      "options": [
+        {
+          "en": "daa wu du"
+        },
+        {
+          "en": "daa wuu du"
+        },
+        {
+          "en": "daa wuw du"
+        },
+        {
+          "en": "daa wud"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A small waaw inside a word is always a long uu, even when you stop: daa wuu du.",
+      "source": "lesson:small-waaw-yaa"
+    }
+  ]
+}

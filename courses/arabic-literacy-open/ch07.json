@@ -1,0 +1,2682 @@
+{
+  "chapter": 7,
+  "title": "Arabic Numbers",
+  "lesson": {
+    "intro": "After this chapter you can recognise the ten Arabic digits, read numbers such as ٣٥ and ٢٠٢٥ in the right order, and say any digit aloud as an Arabic counting word. You will also meet the words for ten, the teens, the tens, a hundred and a thousand.",
+    "sections": [
+      {
+        "id": "eastern-digits",
+        "heading": "The ten Arabic digits",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabic has its own set of ten digit symbols. A **digit** is one symbol; a **number** is one or more digits written together. You will see the Arabic digits on signs, receipts, calendars and screens in many countries of the Middle East. The digits you know from English (0 1 2 3 4 5 6 7 8 9) are also used in Arabic writing, and in much of North Africa (Morocco, Algeria, Tunisia) they are the usual choice. So an Arabic reader meets both sets. This chapter teaches the Arabic set, because it is the one you cannot guess."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Arabic digit",
+              "Value",
+              "Shape hint"
+            ],
+            "rows": [
+              [
+                "٠",
+                "0",
+                "a single dot"
+              ],
+              [
+                "١",
+                "1",
+                "one upright stroke"
+              ],
+              [
+                "٢",
+                "2",
+                "a hooked stroke, like a 2 tipped on its side"
+              ],
+              [
+                "٣",
+                "3",
+                "three small teeth along the top, a little like an m"
+              ],
+              [
+                "٤",
+                "4",
+                "a curly shape, like a backwards 3"
+              ],
+              [
+                "٥",
+                "5",
+                "round, like a small loop or a Western 0"
+              ],
+              [
+                "٦",
+                "6",
+                "looks like a Western 7"
+              ],
+              [
+                "٧",
+                "7",
+                "a V"
+              ],
+              [
+                "٨",
+                "8",
+                "an upside-down V"
+              ],
+              [
+                "٩",
+                "9",
+                "looks like a Western 9"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Notice that nothing here needs a vowel mark: digits are symbols, not letters. Fonts differ slightly, so a digit may look a little thicker or rounder on your phone than in this table. The shape hints are your anchor."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Other scripts:",
+            "text": "Persian and Urdu write 4, 5 and 6 with different shapes (۴, ۵, ۶). If you ever see those, they are not mistakes; they are a neighbouring language's habit. This course uses only the standard Arabic shapes above."
+          }
+        ]
+      },
+      {
+        "id": "look-alikes",
+        "heading": "Look-alikes: which shape is which",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Most reading mistakes come from a few digits that look like Western digits with a different value. Learn these as groups, not one by one."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ZERO OR FIVE?",
+                "kicker": "٠ is a dot, ٥ is a loop",
+                "ar": "٠ · ٥",
+                "caption": "The dot ٠ is **zero**. The round loop ٥ is **five**. It looks like a Western 0, but it is not zero.",
+                "note": "Zero is the 'empty' digit, so it is the small, empty-looking one."
+              },
+              {
+                "title": "SIX, SEVEN, EIGHT, NINE",
+                "kicker": "a 7-shape, a V, an upside-down V, a 9-shape",
+                "ar": "٦ · ٧ · ٨ · ٩",
+                "caption": "٦ looks like a Western 7 but is **six**. ٧ is a V: **seven**. ٨ is an upside-down V: **eight**. ٩ looks like a 9: **nine**."
+              },
+              {
+                "title": "THREE OR FOUR?",
+                "kicker": "teeth or curl",
+                "ar": "٣ · ٤",
+                "caption": "٣ has **three** little teeth along the top. ٤ is a rounded, curly shape like a backwards 3: **four**."
+              },
+              {
+                "title": "ONE OR ALIF?",
+                "kicker": "digit or letter",
+                "ar": "١",
+                "caption": "The digit one is a plain upright stroke, very close to the letter alif ا.",
+                "note": "Context decides: a digit sits among other digits; alif sits inside a word."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The last digit to place is ٢ (**two**). It is a hooked stroke, a little like a Western 2 tipped onto its side. Fonts draw it a bit differently, so match it by elimination: once you know ٠, ١, ٣, ٤, ٥, ٦, ٧, ٨, ٩, the hooked one left over is two."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading ٦ as 7 and ٥ as 0 because they look like Western digits. The resemblance is a trap. When in doubt, return to the shape hint: V is seven, upside-down V is eight, the loop is five, the dot is zero."
+          }
+        ]
+      },
+      {
+        "id": "left-to-right",
+        "heading": "Letters go right to left, digits go left to right",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Arabic letters run from right to left. Numbers do not follow that rule. The digits of a number are written and read from **left to right**, exactly as in English, with the biggest place on the left. So you may see a line of Arabic words running leftwards with a number in the middle that is read rightwards. Do not let the direction of the sentence flip the number."
+          },
+          {
+            "type": "text",
+            "text": "A **place** is the position of a digit: ones, tens, hundreds, thousands. Read a long number place by place, starting at the left."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Start at the left",
+                "text": "The first digit is the biggest place."
+              },
+              {
+                "title": "Name each place",
+                "text": "Going right, the places shrink: thousands, hundreds, tens, ones."
+              },
+              {
+                "title": "Keep every dot",
+                "text": "A ٠ is an empty place. It still counts."
+              },
+              {
+                "title": "Copy in order",
+                "text": "Write each digit's Western twin in the same order."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TWO DIGITS",
+                "ar": "٣٥",
+                "caption": "3 tens + 5 ones = **35**",
+                "note": "Not 53: the 3 is on the left, so it is the tens digit."
+              },
+              {
+                "title": "A ZERO IN THE MIDDLE",
+                "ar": "٤٠٧",
+                "caption": "4 hundreds, 0 tens, 7 ones = **407**",
+                "note": "The ٠ keeps the tens place empty."
+              },
+              {
+                "title": "A YEAR",
+                "ar": "٢٠٢٥",
+                "caption": "2 thousands, 0 hundreds, 2 tens, 5 ones = **2025**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "More dots mean a bigger number: ١٠ is 10, ١٠٠ is 100, ١٠٠٠ is 1000. Count the dots as carefully as you count the other digits."
+          },
+          {
+            "type": "text",
+            "text": "**Comparing numbers.** A number with more digits is bigger: ١٠٥ (105) beats ٩٩ (99). With the same number of digits, compare from the left: ٧٤ (74) is bigger than ٤٧ (47), because 7 tens beat 4 tens. Never compare from the right."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading ٣٥ as 53 because the surrounding text runs right to left. The number itself runs left to right: the first digit you meet on the left is the biggest place."
+          }
+        ]
+      },
+      {
+        "id": "zero-to-ten",
+        "heading": "Zero to ten as counting words",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Each digit has a name, and the name is an ordinary Arabic word. In this chapter you read them as **counting words**: the way you say the numbers when you count out loud, one word at a time."
+          },
+          {
+            "type": "text",
+            "text": "When you count aloud you **stop** after each word. From chapter 5 you know what stopping does to the ending of a word: the final short vowel and the tanween are not pronounced, and the round ة at the end is said as a soft **h**. So the Arabic word keeps its ending in writing (the tanween is there on the page), but your mouth stops before it. In the table the last column shows what you actually say."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Digit",
+              "Number",
+              "Word",
+              "Counting aloud"
+            ],
+            "rows": [
+              [
+                "٠",
+                "0",
+                "صِفْرٌ",
+                "ṣifr"
+              ],
+              [
+                "١",
+                "1",
+                "وَاحِدٌ",
+                "waa ḥid"
+              ],
+              [
+                "٢",
+                "2",
+                "اثْنَانِ",
+                "ʔith naan"
+              ],
+              [
+                "٣",
+                "3",
+                "ثَلَاثَةٌ",
+                "tha laa thah"
+              ],
+              [
+                "٤",
+                "4",
+                "أَرْبَعَةٌ",
+                "ʔar ba ʿah"
+              ],
+              [
+                "٥",
+                "5",
+                "خَمْسَةٌ",
+                "kham sah"
+              ],
+              [
+                "٦",
+                "6",
+                "سِتَّةٌ",
+                "sit tah"
+              ],
+              [
+                "٧",
+                "7",
+                "سَبْعَةٌ",
+                "sab ʿah"
+              ],
+              [
+                "٨",
+                "8",
+                "ثَمَانِيَةٌ",
+                "tha maa ni yah"
+              ],
+              [
+                "٩",
+                "9",
+                "تِسْعَةٌ",
+                "tis ʿah"
+              ],
+              [
+                "١٠",
+                "10",
+                "عَشَرَةٌ",
+                "ʿa sha rah"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Three words need a little extra care:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SIX",
+                "ar": "سِتَّةٌ",
+                "translit": "sit tah",
+                "caption": "six",
+                "note": "The shaddah doubles the ت: say the t twice, sit-tah."
+              },
+              {
+                "title": "TWO",
+                "ar": "اثْنَانِ",
+                "translit": "ʔith naan",
+                "caption": "two",
+                "note": "The first alif has no hamzah sign: it is the linking alif. Starting to speak, you begin with a short i and the catch: ʔith naan."
+              },
+              {
+                "title": "THREE",
+                "ar": "ثَلَاثَةٌ",
+                "translit": "tha laa thah",
+                "caption": "three",
+                "note": "Counted aloud, it ends in h, not t: tha laa thah."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "You may also meet two written as اثْنَيْنِ (ʔith nayn). It is the same number in another form that real sentences use; in this course the counting form for two is ʔith naan."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "A word you already know:",
+            "text": "The word for zero, ṣifr, travelled into other languages. The English words zero and cipher both come from it. It means 'empty', which fits the dot ٠."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Saying the tanween out loud (waa ḥidun, sab ʿatun) while counting. Counting stops on each word, so say waa ḥid and sab ʿah. Also keep the two ʿayn words apart: sab ʿah (seven) and tis ʿah (nine) differ in their first part, not in the ending."
+          }
+        ]
+      },
+      {
+        "id": "tens-hundred-thousand",
+        "heading": "Ten, the teens, the tens, a hundred, a thousand",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Ten has its own word: عَشَرَةٌ (ʿa sha rah). Counting aloud, it ends in h like the other words that end in ة."
+          },
+          {
+            "type": "text",
+            "text": "**Eleven to nineteen** follow one pattern: the unit word first, then the word **عَشَرَ** (ʿa shar, 'ten'). The unit word loses its tanween and ends in fatḥah. Because a vowel follows, the ة of the unit word is pronounced t (chapter 5: when you read on, ة becomes t). Only the very last sound of the whole phrase stops. Eleven and twelve start with their own forms; from thirteen on you simply attach ʿashar to the unit word you already know."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Number",
+              "Arabic",
+              "Counting aloud"
+            ],
+            "rows": [
+              [
+                "11",
+                "أَحَدَ عَشَرَ",
+                "ʔa ḥa da ʿa shar"
+              ],
+              [
+                "12",
+                "اثْنَا عَشَرَ",
+                "ʔith naa ʿa shar"
+              ],
+              [
+                "13",
+                "ثَلَاثَةَ عَشَرَ",
+                "tha laa tha ta ʿa shar"
+              ],
+              [
+                "14",
+                "أَرْبَعَةَ عَشَرَ",
+                "ʔar ba ʿa ta ʿa shar"
+              ],
+              [
+                "15",
+                "خَمْسَةَ عَشَرَ",
+                "kham sa ta ʿa shar"
+              ],
+              [
+                "16",
+                "سِتَّةَ عَشَرَ",
+                "sit ta ta ʿa shar"
+              ],
+              [
+                "17",
+                "سَبْعَةَ عَشَرَ",
+                "sab ʿa ta ʿa shar"
+              ],
+              [
+                "18",
+                "ثَمَانِيَةَ عَشَرَ",
+                "tha maa ni ya ta ʿa shar"
+              ],
+              [
+                "19",
+                "تِسْعَةَ عَشَرَ",
+                "tis ʿa ta ʿa shar"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "The **tens** from thirty on are built from the unit word, with its ending changed to **ـُونَ** (uun); watch the vowel before it, as in سِتَّةٌ to سِتُّونَ. Twenty is its own word. Counting aloud, the final fatḥah on the nuun is dropped, so every tens word ends in -uun."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Number",
+              "Arabic",
+              "Counting aloud"
+            ],
+            "rows": [
+              [
+                "20",
+                "عِشْرُونَ",
+                "ʿish ruun"
+              ],
+              [
+                "30",
+                "ثَلَاثُونَ",
+                "tha laa thuun"
+              ],
+              [
+                "40",
+                "أَرْبَعُونَ",
+                "ʔar ba ʿuun"
+              ],
+              [
+                "50",
+                "خَمْسُونَ",
+                "kham suun"
+              ],
+              [
+                "60",
+                "سِتُّونَ",
+                "sit tuun"
+              ],
+              [
+                "70",
+                "سَبْعُونَ",
+                "sab ʿuun"
+              ],
+              [
+                "80",
+                "ثَمَانُونَ",
+                "tha maa nuun"
+              ],
+              [
+                "90",
+                "تِسْعُونَ",
+                "tis ʿuun"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "You will also see the tens ending in **ـِينَ** instead of ـُونَ, as in عِشْرِينَ (ʿish riin) and ثَلَاثِينَ (tha laa thiin). It is the same number in the form that real sentences use after some words; choosing between the two is grammar. For now, read -iin and -uun as the same tens word."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ONE HUNDRED",
+                "ar": "مِائَةٌ",
+                "translit": "mi ʔah",
+                "caption": "100 = ١٠٠",
+                "note": "Spelling quirk: the alif after the mim is silent. You say mi-ʔah, not maa-ʔah."
+              },
+              {
+                "title": "ONE THOUSAND",
+                "ar": "أَلْفٌ",
+                "translit": "ʔalf",
+                "caption": "1000 = ١٠٠٠",
+                "note": "The lam carries a sukuun, so the word is a single syllable: ʔalf."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Numbers between the tens are said with the units first: twenty-five is **خَمْسَةٌ وَعِشْرُونَ** (kham sa tun wa ʿish ruun), literally 'five and twenty'. Here the words are joined, so the tanween of خَمْسَةٌ is pronounced as -tun. The word وَ (wa) means 'and'. Thirty-five works the same way: خَمْسَةٌ وَثَلَاثُونَ (kham sa tun wa tha laa thuun). With bigger numbers, say the biggest part first and join the parts with وَ: 105 is مِائَةٌ وَخَمْسَةٌ (mi ʔa tun wa kham sah), literally 'a hundred and five'."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What this course does not teach:",
+            "text": "In real sentences a number word changes its ending, and sometimes its whole form, depending on what is being counted (a boy or a girl, for example). That is grammar, and it comes later in a full course. Here you learn the plain counting forms, which is what you use when you count aloud, read a list or give a digit."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Mixing up thirteen and thirty. ثَلَاثَةَ عَشَرَ (tha laa tha ta ʿa shar) is two words and means 13. ثَلَاثُونَ (tha laa thuun) is one word ending in -uun and means 30. The same goes for 14 and 40, 15 and 50, and so on."
+          }
+        ]
+      },
+      {
+        "id": "digit-by-digit",
+        "heading": "Phone numbers and codes: digit by digit",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Long numbers such as phone numbers, room numbers and PINs are usually said **digit by digit**: you say the counting word for each digit in turn, left to right, with a tiny pause between them. This is the easiest way to read a long number, because you only need the ten words from the zero-to-ten section. A year can be read this way too, as practice; in everyday speech, though, a year is said as one full number, which needs forms this course leaves out."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Go left to right",
+                "text": "Start at the leftmost digit."
+              },
+              {
+                "title": "One word per digit",
+                "text": "Say its counting word, stopping on it."
+              },
+              {
+                "title": "Do not skip ٠",
+                "text": "A dot is ṣifr. Every dot gets its word."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "A SHORT CODE",
+                "ar": "٠٧٩",
+                "translit": "ṣifr, sab ʿah, tis ʿah",
+                "caption": "0, 7, 9: صِفْرٌ سَبْعَةٌ تِسْعَةٌ"
+              },
+              {
+                "title": "A YEAR, AS PRACTICE",
+                "ar": "٢٠٢٥",
+                "translit": "ʔith naan, ṣifr, ʔith naan, kham sah",
+                "caption": "2, 0, 2, 5: اثْنَانِ صِفْرٌ اثْنَانِ خَمْسَةٌ"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Compare this with reading a number by value. ٢٠٢٥ by value is the whole number 2025, said as one long phrase with forms this course leaves out. Digit by digit needs nothing beyond zero to nine."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Practice habit:",
+            "text": "Tap Listen on the word, then look at the digit and say it. Seeing a digit and saying its word instantly is the whole skill of this chapter."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Skipping the first ٠ in a phone number or reading the digits right to left. Say them in the order they sit on the screen, from the left."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Put it together",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Now combine everything: words you know from earlier chapters with digits. On signs and doors you often find a word followed by a digit. Read the word first (it is Arabic, so right to left), then say the digit as a counting word."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ROOM 7",
+                "ar": "غُرْفَةٌ ٧",
+                "translit": "ghur fah, sab ʿah",
+                "caption": "room, seven"
+              },
+              {
+                "title": "DOOR 3",
+                "ar": "بَابٌ ٣",
+                "translit": "baab, tha laa thah",
+                "caption": "door, three"
+              },
+              {
+                "title": "HOUSE 9",
+                "ar": "بَيْتٌ ٩",
+                "translit": "bayt, tis ʿah",
+                "caption": "house, nine"
+              },
+              {
+                "title": "TREE 5",
+                "ar": "شَجَرَةٌ ٥",
+                "translit": "sha ja rah, kham sah",
+                "caption": "tree, five"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "These are labels, not full sentences: you read the noun, stop, then say the number. Here is a mixed check. Cover the right-hand column and work out each answer before you look."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "You see",
+              "Task",
+              "Answer"
+            ],
+            "rows": [
+              [
+                "٤٨",
+                "Value as a Western number",
+                "48"
+              ],
+              [
+                "١٠٥",
+                "Value as a Western number",
+                "105 (the ٠ keeps the tens place)"
+              ],
+              [
+                "٠٥٦",
+                "Digit by digit",
+                "صِفْرٌ خَمْسَةٌ سِتَّةٌ (ṣifr, kham sah, sit tah)"
+              ],
+              [
+                "٧٠",
+                "Tens word",
+                "سَبْعُونَ (sab ʿuun)"
+              ],
+              [
+                "ثَمَانِيَةٌ",
+                "Word to digit",
+                "٨ (8)"
+              ],
+              [
+                "خَمْسَةَ عَشَرَ",
+                "Teen to digit",
+                "١٥ (15)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Self-test:",
+            "text": "Pick any number on a screen or label around you, say it digit by digit in Arabic, then check it with Listen. A few of these a day makes the digits automatic."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Arabic has its own ten digits: ٠, ١, ٢, ٣, ٤, ٥, ٦, ٧, ٨, ٩. Zero is a dot; the loop ٥ is five, not zero.",
+      "٦ looks like a Western 7 (six), ٧ is a V (seven), ٨ is an upside-down V (eight), ٩ looks like 9.",
+      "Letters run right to left, but the digits of a number run left to right: ٣٥ is 35.",
+      "Counting aloud, you stop on each word: tanween drops and ة is said as h (tha laa thah).",
+      "Ten is عَشَرَةٌ. Eleven to nineteen are unit + ʿashar; the tens end in -uun; a hundred is مِائَةٌ and a thousand is أَلْفٌ.",
+      "Phone numbers and codes are read digit by digit, and every ٠ is ṣifr.",
+      "Real sentences change number forms by what is counted. This course teaches only the plain counting forms."
+    ]
+  },
+  "sheet": {
+    "title": "Arabic numbers, made simple.",
+    "subtitle": "The ten digits, their counting words, and how to read a number",
+    "coreIdea": "Arabic digits run **left to right**, even though letters run right to left. Learn the ten shapes, then say each one as a **counting word**: stop on the word, so ثَلَاثَةٌ ends in h.",
+    "coreIdeaNote": "Real sentences change number forms by what is counted. This sheet covers only the plain counting forms.",
+    "sections": [
+      {
+        "heading": "The ten digits",
+        "note": "digit · word · counting aloud",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Digit",
+              "Word",
+              "Say",
+              "Digit",
+              "Word",
+              "Say"
+            ],
+            "rows": [
+              [
+                "٠",
+                "صِفْرٌ",
+                "ṣifr",
+                "٥",
+                "خَمْسَةٌ",
+                "kham sah"
+              ],
+              [
+                "١",
+                "وَاحِدٌ",
+                "waa ḥid",
+                "٦",
+                "سِتَّةٌ",
+                "sit tah"
+              ],
+              [
+                "٢",
+                "اثْنَانِ",
+                "ʔith naan",
+                "٧",
+                "سَبْعَةٌ",
+                "sab ʿah"
+              ],
+              [
+                "٣",
+                "ثَلَاثَةٌ",
+                "tha laa thah",
+                "٨",
+                "ثَمَانِيَةٌ",
+                "tha maa ni yah"
+              ],
+              [
+                "٤",
+                "أَرْبَعَةٌ",
+                "ʔar ba ʿah",
+                "٩",
+                "تِسْعَةٌ",
+                "tis ʿah"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Shapes that trick you",
+        "note": "do not trust the Western look",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ZERO OR FIVE?",
+                "ar": "٠ · ٥",
+                "caption": "Dot = **zero**. Loop = **five**, not 0."
+              },
+              {
+                "title": "6 7 8 9",
+                "ar": "٦ · ٧ · ٨ · ٩",
+                "caption": "٦ looks like 7 = **six**. V = **seven**. Upside-down V = **eight**."
+              },
+              {
+                "title": "THREE OR FOUR?",
+                "ar": "٣ · ٤",
+                "caption": "Three teeth = **three**. Curly backwards 3 = **four**."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Read a number by place",
+        "note": "left to right",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Start at the left",
+                "text": "The first digit is the biggest place."
+              },
+              {
+                "title": "Keep every ٠",
+                "text": "A dot is an empty place: ١٠٠ is 100."
+              },
+              {
+                "title": "Copy in order",
+                "text": "٣٥ = **35**, not 53. ٢٠٢٥ = **2025**."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ten and bigger",
+        "note": "teens = unit + ʿashar; tens end in -uun",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "TEN",
+                "ar": "عَشَرَةٌ",
+                "translit": "ʿa sha rah",
+                "caption": "10 = ١٠"
+              },
+              {
+                "title": "TWENTY",
+                "ar": "عِشْرُونَ",
+                "translit": "ʿish ruun",
+                "caption": "20 · thirty: ثَلَاثُونَ"
+              },
+              {
+                "title": "HUNDRED",
+                "ar": "مِائَةٌ",
+                "translit": "mi ʔah",
+                "caption": "100 = ١٠٠"
+              },
+              {
+                "title": "THOUSAND",
+                "ar": "أَلْفٌ",
+                "translit": "ʔalf",
+                "caption": "1000 = ١٠٠٠"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Say it aloud",
+        "note": "stop on every word",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Counting aloud:",
+            "text": "drop the tanween and say ة as h (**tha laa thah**). Phone numbers and codes are said **digit by digit**; every ٠ is ṣifr."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Mix-up:",
+            "text": "13 is two words (ثَلَاثَةَ عَشَرَ); 30 is one word ending in -uun (ثَلَاثُونَ)."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Practice drills.",
+    "exerciseIntro": "Seven short drills. Say each answer aloud, then check it with Listen and the lesson.",
+    "exerciseTips": [
+      {
+        "title": "Say it aloud",
+        "text": "Digits and words stick when you hear yourself say them."
+      },
+      {
+        "title": "Cover and check",
+        "text": "Hide the answer column, answer, then compare."
+      },
+      {
+        "title": "Left to right",
+        "text": "However the nearby text runs, a number starts at its left."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Name each digit",
+        "method": "Read a row of digits, say the Western value of each, then say its counting word. Go slowly the first time, then time yourself.",
+        "example": {
+          "ar": "٧",
+          "translit": "",
+          "note": "7 -- سَبْعَةٌ (sab ʿah)"
+        },
+        "contrast": {
+          "ar": "٦",
+          "translit": "",
+          "note": "6, not 7 -- it only looks like a 7"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Sort the look-alikes",
+        "method": "Take the group ٠, ٥, then ٦, ٧, ٨, ٩, then ٣, ٤. Say aloud which shape-hint belongs to each: dot, loop, V, upside-down V, teeth, curl.",
+        "example": {
+          "ar": "٥",
+          "translit": "",
+          "note": "loop = five"
+        },
+        "contrast": {
+          "ar": "٠",
+          "translit": "",
+          "note": "dot = zero"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Digits to a Western number",
+        "method": "Start at the left, name each place (thousands, hundreds, tens, ones), keep every ٠, and write the Western digits in the same order.",
+        "example": {
+          "ar": "٤٠٧",
+          "translit": "",
+          "note": "407 -- 4 hundreds, 0 tens, 7 ones"
+        },
+        "contrast": {
+          "ar": "٤٠٧",
+          "translit": "",
+          "note": "NOT 47 -- the dot keeps the tens place"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Digit to word",
+        "method": "Look at one digit, say its counting word aloud, stopping on it. Check the ending: tanween off, ة as h.",
+        "example": {
+          "ar": "ثَلَاثَةٌ",
+          "translit": "tha laa thah",
+          "note": "٣ = 3"
+        },
+        "contrast": {
+          "ar": "ثَلَاثَةٌ",
+          "translit": "tha laa thatun",
+          "note": "NO -- do not say the tanween while counting"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Word to digit",
+        "method": "Read the word, find the first syllable, and match it to a digit. Pairs to watch: sab ʿah and tis ʿah, tha laa thah and tha maa ni yah.",
+        "example": {
+          "ar": "تِسْعَةٌ",
+          "translit": "tis ʿah",
+          "note": "٩ = 9"
+        },
+        "contrast": {
+          "ar": "سَبْعَةٌ",
+          "translit": "sab ʿah",
+          "note": "٧ = 7"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Digit by digit",
+        "method": "Read a code left to right, one counting word per digit, with a tiny pause. Do not skip any ٠.",
+        "example": {
+          "ar": "٠٧٩",
+          "translit": "ṣifr, sab ʿah, tis ʿah",
+          "note": "0, 7, 9"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Tens, teens, hundred, thousand",
+        "method": "Match word to number. -uun means a tens word; a unit word followed by ʿa shar means 11 to 19.",
+        "example": {
+          "ar": "ثَلَاثُونَ",
+          "translit": "tha laa thuun",
+          "note": "30"
+        },
+        "contrast": {
+          "ar": "ثَلَاثَةَ عَشَرَ",
+          "translit": "tha laa tha ta ʿa shar",
+          "note": "13 -- two words"
+        }
+      }
+    ],
+    "exerciseFooter": "A number is read from its left end. Say it, stop on each word, and keep every dot."
+  },
+  "cards": [
+    {
+      "id": "ch07-c001",
+      "front": {
+        "ar": "٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "0 -- zero. The digit is a small dot, not a full stop."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c002",
+      "front": {
+        "ar": "١",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "1 -- one. A plain upright stroke, close to the letter alif."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c003",
+      "front": {
+        "ar": "٢",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "2 -- two. A hooked stroke, a little like a Western 2 tipped on its side."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c004",
+      "front": {
+        "ar": "٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "3 -- three. Three little teeth along the top."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c005",
+      "front": {
+        "ar": "٤",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "4 -- four. A curly shape like a backwards 3."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c006",
+      "front": {
+        "ar": "٥",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "5 -- five. Round like a Western 0, but it is five."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c007",
+      "front": {
+        "ar": "٦",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "6 -- six. It looks like a Western 7, but it is six."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c008",
+      "front": {
+        "ar": "٧",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "7 -- seven. Shaped like a V."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c009",
+      "front": {
+        "ar": "٨",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "8 -- eight. Shaped like an upside-down V."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c010",
+      "front": {
+        "ar": "٩",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "9 -- nine. It looks like a Western 9."
+      },
+      "tags": [
+        "digit-to-value"
+      ],
+      "source": "lesson:eastern-digits"
+    },
+    {
+      "id": "ch07-c011",
+      "front": {
+        "ar": "",
+        "en": "Which Arabic digit is 3?"
+      },
+      "back": {
+        "ar": "٣",
+        "en": "3 -- three"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c012",
+      "front": {
+        "ar": "",
+        "en": "Which Arabic digit is 4?"
+      },
+      "back": {
+        "ar": "٤",
+        "en": "4 -- four"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c013",
+      "front": {
+        "ar": "",
+        "en": "Which Arabic digit is 5? (Hint: it is round.)"
+      },
+      "back": {
+        "ar": "٥",
+        "en": "5 -- five"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c014",
+      "front": {
+        "ar": "",
+        "en": "Which Arabic digit is 6? (Hint: it looks like a 7.)"
+      },
+      "back": {
+        "ar": "٦",
+        "en": "6 -- six"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c015",
+      "front": {
+        "ar": "",
+        "en": "Which Arabic digit is 7? (Hint: a V.)"
+      },
+      "back": {
+        "ar": "٧",
+        "en": "7 -- seven"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c016",
+      "front": {
+        "ar": "",
+        "en": "Which Arabic digit is 8? (Hint: an upside-down V.)"
+      },
+      "back": {
+        "ar": "٨",
+        "en": "8 -- eight"
+      },
+      "tags": [
+        "value-to-digit"
+      ],
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-c017",
+      "front": {
+        "ar": "صِفْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٠",
+        "en": "0 -- zero"
+      },
+      "translit": "ṣifr",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c018",
+      "front": {
+        "ar": "وَاحِدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "١",
+        "en": "1 -- one"
+      },
+      "translit": "waa ḥid",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c019",
+      "front": {
+        "ar": "اثْنَانِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٢",
+        "en": "2 -- two"
+      },
+      "translit": "ʔith naan",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c020",
+      "front": {
+        "ar": "ثَلَاثَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٣",
+        "en": "3 -- three"
+      },
+      "translit": "tha laa thah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c021",
+      "front": {
+        "ar": "أَرْبَعَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٤",
+        "en": "4 -- four"
+      },
+      "translit": "ʔar ba ʿah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c022",
+      "front": {
+        "ar": "خَمْسَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٥",
+        "en": "5 -- five"
+      },
+      "translit": "kham sah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c023",
+      "front": {
+        "ar": "سِتَّةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٦",
+        "en": "6 -- six"
+      },
+      "translit": "sit tah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c024",
+      "front": {
+        "ar": "سَبْعَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٧",
+        "en": "7 -- seven"
+      },
+      "translit": "sab ʿah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c025",
+      "front": {
+        "ar": "ثَمَانِيَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٨",
+        "en": "8 -- eight"
+      },
+      "translit": "tha maa ni yah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c026",
+      "front": {
+        "ar": "تِسْعَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٩",
+        "en": "9 -- nine"
+      },
+      "translit": "tis ʿah",
+      "tags": [
+        "word-to-digit"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c027",
+      "front": {
+        "ar": "٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "صِفْرٌ",
+        "en": "zero. English zero and cipher come from this word."
+      },
+      "translit": "ṣifr",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c028",
+      "front": {
+        "ar": "١",
+        "en": ""
+      },
+      "back": {
+        "ar": "وَاحِدٌ",
+        "en": "one"
+      },
+      "translit": "waa ḥid",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c029",
+      "front": {
+        "ar": "٢",
+        "en": ""
+      },
+      "back": {
+        "ar": "اثْنَانِ",
+        "en": "two. Starts with the linking alif: begin with a short i, ʔith naan."
+      },
+      "translit": "ʔith naan",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c030",
+      "front": {
+        "ar": "٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَلَاثَةٌ",
+        "en": "three. Counted aloud it ends in h, not t."
+      },
+      "translit": "tha laa thah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c031",
+      "front": {
+        "ar": "٤",
+        "en": ""
+      },
+      "back": {
+        "ar": "أَرْبَعَةٌ",
+        "en": "four"
+      },
+      "translit": "ʔar ba ʿah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c032",
+      "front": {
+        "ar": "٥",
+        "en": ""
+      },
+      "back": {
+        "ar": "خَمْسَةٌ",
+        "en": "five"
+      },
+      "translit": "kham sah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c033",
+      "front": {
+        "ar": "٦",
+        "en": ""
+      },
+      "back": {
+        "ar": "سِتَّةٌ",
+        "en": "six. The shaddah doubles the t."
+      },
+      "translit": "sit tah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c034",
+      "front": {
+        "ar": "٧",
+        "en": ""
+      },
+      "back": {
+        "ar": "سَبْعَةٌ",
+        "en": "seven"
+      },
+      "translit": "sab ʿah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c035",
+      "front": {
+        "ar": "٨",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَمَانِيَةٌ",
+        "en": "eight"
+      },
+      "translit": "tha maa ni yah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c036",
+      "front": {
+        "ar": "٩",
+        "en": ""
+      },
+      "back": {
+        "ar": "تِسْعَةٌ",
+        "en": "nine"
+      },
+      "translit": "tis ʿah",
+      "tags": [
+        "digit-to-word"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c037",
+      "front": {
+        "ar": "١٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "عَشَرَةٌ",
+        "en": "ten. Counting aloud it ends in h."
+      },
+      "translit": "ʿa sha rah",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c038",
+      "front": {
+        "ar": "٢٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "عِشْرُونَ",
+        "en": "twenty. Its own word, ending in -uun."
+      },
+      "translit": "ʿish ruun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c039",
+      "front": {
+        "ar": "٣٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَلَاثُونَ",
+        "en": "thirty. Unit word + -uun. Not 13."
+      },
+      "translit": "tha laa thuun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c040",
+      "front": {
+        "ar": "١٠٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "مِائَةٌ",
+        "en": "one hundred. The alif after the mim is silent."
+      },
+      "translit": "mi ʔah",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c041",
+      "front": {
+        "ar": "١٠٠٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "أَلْفٌ",
+        "en": "one thousand."
+      },
+      "translit": "ʔalf",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c042",
+      "front": {
+        "ar": "١١",
+        "en": ""
+      },
+      "back": {
+        "ar": "أَحَدَ عَشَرَ",
+        "en": "eleven. Own form + ʿashar."
+      },
+      "translit": "ʔa ḥa da ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c043",
+      "front": {
+        "ar": "١٢",
+        "en": ""
+      },
+      "back": {
+        "ar": "اثْنَا عَشَرَ",
+        "en": "twelve. Own form + ʿashar."
+      },
+      "translit": "ʔith naa ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c044",
+      "front": {
+        "ar": "١٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "ثَلَاثَةَ عَشَرَ",
+        "en": "thirteen. Unit word + ʿashar; the ة is said t because a vowel follows."
+      },
+      "translit": "tha laa tha ta ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c045",
+      "front": {
+        "ar": "ثَلَاثَةَ عَشَرَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "١٣",
+        "en": "13 -- two words (unit + ʿashar). Do not confuse with 30."
+      },
+      "translit": "tha laa tha ta ʿa shar",
+      "tags": [
+        "vocab",
+        "teens"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c046",
+      "front": {
+        "ar": "ثَلَاثُونَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٣٠",
+        "en": "30 -- one word ending in -uun. Do not confuse with 13."
+      },
+      "translit": "tha laa thuun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c047",
+      "front": {
+        "ar": "خَمْسَةٌ وَعِشْرُونَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "٢٥",
+        "en": "25 -- Arabic says 'five and twenty': the unit comes first."
+      },
+      "translit": "kham sa tun wa ʿish ruun",
+      "tags": [
+        "vocab"
+      ],
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-c048",
+      "front": {
+        "ar": "",
+        "en": "Which way do the digits of a number run?"
+      },
+      "back": {
+        "ar": "٣٥",
+        "en": "Left to right, even though letters run right to left. This number is 35, not 53."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c049",
+      "front": {
+        "ar": "٢٠٢٥",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "2025 -- place by place from the left: 2 thousands, 0 hundreds, 2 tens, 5 ones."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c050",
+      "front": {
+        "ar": "٤٠٧",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "407 -- the ٠ keeps the tens place empty. Without it you would have 47."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c051",
+      "front": {
+        "ar": "١٠٠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "100 -- each ٠ is an empty place. 10 has one dot, 100 has two, 1000 has three."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-c052",
+      "front": {
+        "ar": "ثَلَاثَةٌ",
+        "en": "How is the word for three said when you count aloud?"
+      },
+      "back": {
+        "ar": "",
+        "en": "tha laa thah -- stopping turns the final ة into a soft h."
+      },
+      "translit": "tha laa thah",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-c053",
+      "front": {
+        "ar": "٠٧٩",
+        "en": ""
+      },
+      "back": {
+        "ar": "صِفْرٌ سَبْعَةٌ تِسْعَةٌ",
+        "en": "Digit by digit, left to right: zero, seven, nine. Do not skip the ٠."
+      },
+      "translit": "ṣifr, sab ʿah, tis ʿah",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:digit-by-digit"
+    },
+    {
+      "id": "ch07-c054",
+      "front": {
+        "ar": "بَابٌ ٣",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "door, three: read the word, stop, then say the digit as a counting word."
+      },
+      "translit": "baab, tha laa thah",
+      "tags": [
+        "label"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch07-c055",
+      "front": {
+        "ar": "",
+        "en": "Which is bigger, ٤٧ or ٧٤? How do you compare numbers?"
+      },
+      "back": {
+        "ar": "",
+        "en": "٧٤ (74). More digits means bigger; with equal digits compare from the left: 7 tens beat 4 tens."
+      },
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:left-to-right"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch07-q001",
+      "prompt": {
+        "en": "Which number is this digit?",
+        "ar": "٧"
+      },
+      "options": [
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "7"
+        },
+        {
+          "en": "8"
+        }
+      ],
+      "correct": 2,
+      "explanation": "٧ is shaped like a V: seven. ٦ looks like a Western 7 but is six, and ٨ is the upside-down V.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q002",
+      "prompt": {
+        "en": "Which digit is zero?"
+      },
+      "options": [
+        {
+          "ar": "٥"
+        },
+        {
+          "ar": "٠"
+        },
+        {
+          "ar": "١"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Zero is the small dot ٠. The round loop ٥ is five, and ١ is a plain upright stroke.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q003",
+      "prompt": {
+        "en": "The loop ٥ looks like a Western 0. What does it mean?"
+      },
+      "options": [
+        {
+          "en": "0"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "9"
+        }
+      ],
+      "correct": 1,
+      "explanation": "٥ is five. Do not read it as zero: zero is the dot ٠.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q004",
+      "prompt": {
+        "en": "Which Arabic digit looks like a Western 7 but means six?"
+      },
+      "options": [
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٩"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 3,
+      "explanation": "٦ is six. The V-shaped one, ٧, is seven.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q005",
+      "prompt": {
+        "en": "Which digit is the upside-down V?"
+      },
+      "options": [
+        {
+          "ar": "٦"
+        },
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٩"
+        }
+      ],
+      "correct": 2,
+      "explanation": "٨ is the upside-down V: eight. ٧ is the V: seven.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q006",
+      "prompt": {
+        "en": "Which digit has three small teeth along the top?"
+      },
+      "options": [
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٤"
+        },
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٥"
+        }
+      ],
+      "correct": 2,
+      "explanation": "٣ has three little teeth. ٤ is the curly shape like a backwards 3.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q007",
+      "prompt": {
+        "en": "Which digit is four?"
+      },
+      "options": [
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٤"
+        },
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٥"
+        }
+      ],
+      "correct": 1,
+      "explanation": "٤ is the curly, backwards-3 shape. ٣ has three teeth along the top, and ٥ is a round loop.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q008",
+      "prompt": {
+        "en": "Odd one out: which symbol is a Western digit, not an Arabic one?"
+      },
+      "options": [
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "en": "9"
+        },
+        {
+          "ar": "٠"
+        }
+      ],
+      "correct": 2,
+      "explanation": "9 is the Western digit. ٣, ٨ and ٠ are Arabic digits.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q009",
+      "prompt": {
+        "en": "Which digit is the plain upright stroke that looks like the letter alif?"
+      },
+      "options": [
+        {
+          "ar": "١"
+        },
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٤"
+        },
+        {
+          "ar": "٩"
+        }
+      ],
+      "correct": 0,
+      "explanation": "١ is a plain upright stroke. Context shows it is a digit: it sits among other digits, not inside a word.",
+      "source": "lesson:look-alikes"
+    },
+    {
+      "id": "ch07-q010",
+      "prompt": {
+        "en": "How is this number read?",
+        "ar": "٣٥"
+      },
+      "options": [
+        {
+          "en": "53"
+        },
+        {
+          "en": "35"
+        },
+        {
+          "en": "305"
+        },
+        {
+          "en": "350"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Digits run left to right: the 3 on the left is the tens digit, the 5 is the ones digit. 35.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q011",
+      "prompt": {
+        "en": "How is this number read?",
+        "ar": "٢٠٢٥"
+      },
+      "options": [
+        {
+          "en": "2052"
+        },
+        {
+          "en": "5202"
+        },
+        {
+          "en": "2025"
+        },
+        {
+          "en": "2502"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Read from the left: 2 thousands, 0 hundreds, 2 tens, 5 ones. 2025.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q012",
+      "prompt": {
+        "en": "Letters run right to left. In which direction do the digits of a number run?"
+      },
+      "options": [
+        {
+          "en": "Right to left, like the letters"
+        },
+        {
+          "en": "Left to right"
+        },
+        {
+          "en": "Top to bottom"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Numbers are written and read left to right, with the biggest place on the left.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q013",
+      "prompt": {
+        "en": "How many does this number show?",
+        "ar": "١٠٠"
+      },
+      "options": [
+        {
+          "en": "1"
+        },
+        {
+          "en": "10"
+        },
+        {
+          "en": "100"
+        },
+        {
+          "en": "1000"
+        }
+      ],
+      "correct": 2,
+      "explanation": "One digit 1 followed by two dots: 100. Each ٠ keeps a place.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q014",
+      "prompt": {
+        "en": "How is this number read?",
+        "ar": "٤٠٧"
+      },
+      "options": [
+        {
+          "en": "47"
+        },
+        {
+          "en": "407"
+        },
+        {
+          "en": "470"
+        },
+        {
+          "en": "4007"
+        }
+      ],
+      "correct": 1,
+      "explanation": "4 hundreds, 0 tens, 7 ones. The ٠ keeps the empty tens place, so it is not 47.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q015",
+      "prompt": {
+        "en": "What does a ٠ in the middle of a number do?"
+      },
+      "options": [
+        {
+          "en": "It keeps an empty place, as in 407"
+        },
+        {
+          "en": "It is a full stop that ends the number"
+        },
+        {
+          "en": "It makes the number smaller"
+        },
+        {
+          "en": "It is skipped when reading"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A zero holds a place. Skipping it would change ٤٠٧ (407) into 47.",
+      "source": "lesson:left-to-right"
+    },
+    {
+      "id": "ch07-q016",
+      "prompt": {
+        "en": "Which digit is this word?",
+        "ar": "ثَلَاثَةٌ"
+      },
+      "options": [
+        {
+          "ar": "٢"
+        },
+        {
+          "ar": "٣"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ثَلَاثَةٌ is three. ثَمَانِيَةٌ (eight) also starts with ث, so check the second syllable: laa for three, maa for eight.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q017",
+      "prompt": {
+        "en": "Which digit is this word?",
+        "ar": "سِتَّةٌ"
+      },
+      "options": [
+        {
+          "ar": "٥"
+        },
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٦"
+        },
+        {
+          "ar": "٩"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سِتَّةٌ is six: sit tah, with a shaddah on the ت. سَبْعَةٌ (seven) has a ʿayn.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q018",
+      "prompt": {
+        "en": "Which digit is this word?",
+        "ar": "تِسْعَةٌ"
+      },
+      "options": [
+        {
+          "ar": "٧"
+        },
+        {
+          "ar": "٨"
+        },
+        {
+          "ar": "٩"
+        },
+        {
+          "ar": "٦"
+        }
+      ],
+      "correct": 2,
+      "explanation": "تِسْعَةٌ (tis ʿah) is nine. سَبْعَةٌ (sab ʿah) is seven; both end in ʿah, so check the first part.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q019",
+      "prompt": {
+        "en": "Which word is this digit?",
+        "ar": "٥"
+      },
+      "options": [
+        {
+          "ar": "خَمْسَةٌ"
+        },
+        {
+          "ar": "خَمْسُونَ"
+        },
+        {
+          "ar": "سِتَّةٌ"
+        },
+        {
+          "ar": "سَبْعَةٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "٥ is خَمْسَةٌ (kham sah). خَمْسُونَ (kham suun) is fifty, a different word.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q020",
+      "prompt": {
+        "en": "Which word is this digit?",
+        "ar": "٢"
+      },
+      "options": [
+        {
+          "ar": "ثَلَاثَةٌ"
+        },
+        {
+          "ar": "اثْنَانِ"
+        },
+        {
+          "ar": "عِشْرُونَ"
+        },
+        {
+          "ar": "وَاحِدٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "٢ is اثْنَانِ (ʔith naan). عِشْرُونَ is twenty.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q021",
+      "prompt": {
+        "en": "Odd one out: which word is not between zero and ten?"
+      },
+      "options": [
+        {
+          "ar": "وَاحِدٌ"
+        },
+        {
+          "ar": "سَبْعَةٌ"
+        },
+        {
+          "ar": "عِشْرُونَ"
+        },
+        {
+          "ar": "خَمْسَةٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "عِشْرُونَ (ʿish ruun) is twenty. The others are one, seven and five.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q022",
+      "prompt": {
+        "en": "How is this word said when you count aloud?",
+        "ar": "ثَلَاثَةٌ"
+      },
+      "options": [
+        {
+          "en": "tha laa thah"
+        },
+        {
+          "en": "tha laa thatun"
+        },
+        {
+          "en": "tha laa thaa"
+        },
+        {
+          "en": "tha laa th"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping drops the tanween and turns the ة into a soft h: tha laa thah.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q023",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "سِتَّةٌ"
+      },
+      "options": [
+        {
+          "en": "sit tah"
+        },
+        {
+          "en": "si ta tah"
+        },
+        {
+          "en": "sit tun"
+        },
+        {
+          "en": "sit"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The shaddah doubles the t: sit-tah. Counting aloud, the ة is h and the tanween is dropped.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q024",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "أَرْبَعَةٌ"
+      },
+      "options": [
+        {
+          "en": "ʔar ba ʔah"
+        },
+        {
+          "en": "ʔar ba ʿa tun"
+        },
+        {
+          "en": "ʔar bah"
+        },
+        {
+          "en": "ʔar ba ʿah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The third syllable has a ʿayn (ع), not a hamzah: ʔar-ba-ʿah. Counting aloud, the ة is h.",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q025",
+      "prompt": {
+        "en": "Why is ثَلَاثَةٌ said with a final h when you count aloud?"
+      },
+      "options": [
+        {
+          "ar": "When you stop on a word, the final ة is said as h"
+        },
+        {
+          "ar": "The letter ة is always an h"
+        },
+        {
+          "en": "Tanween adds an h"
+        },
+        {
+          "ar": "The ة is said h only when another word follows"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping turns ة into h. When you read on to another word, it is said t (as in 13: tha laa tha ta ʿa shar).",
+      "source": "lesson:zero-to-ten"
+    },
+    {
+      "id": "ch07-q026",
+      "prompt": {
+        "en": "What number is this word?",
+        "ar": "ثَلَاثُونَ"
+      },
+      "options": [
+        {
+          "en": "3"
+        },
+        {
+          "en": "13"
+        },
+        {
+          "en": "30"
+        },
+        {
+          "en": "300"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The ending -uun marks the tens: ثَلَاثُونَ (tha laa thuun) is 30. Thirteen is the two-word ثَلَاثَةَ عَشَرَ.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q027",
+      "prompt": {
+        "en": "What number is this phrase?",
+        "ar": "ثَلَاثَةَ عَشَرَ"
+      },
+      "options": [
+        {
+          "en": "31"
+        },
+        {
+          "en": "13"
+        },
+        {
+          "en": "30"
+        },
+        {
+          "en": "3"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Unit word + ʿashar makes 13. The single word with -uun would be 30.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q028",
+      "prompt": {
+        "en": "What number is this word?",
+        "ar": "عِشْرُونَ"
+      },
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "12"
+        },
+        {
+          "en": "20"
+        },
+        {
+          "en": "200"
+        }
+      ],
+      "correct": 2,
+      "explanation": "عِشْرُونَ (ʿish ruun) is twenty, the first of the -uun words.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q029",
+      "prompt": {
+        "en": "What number is this word?",
+        "ar": "سَبْعُونَ"
+      },
+      "options": [
+        {
+          "en": "7"
+        },
+        {
+          "en": "17"
+        },
+        {
+          "en": "70"
+        },
+        {
+          "en": "700"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سَبْعُونَ (sab ʿuun) is seventy: the -uun ending is the sign of the tens.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q030",
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "مِائَةٌ"
+      },
+      "options": [
+        {
+          "en": "maa ʔah"
+        },
+        {
+          "en": "mi ʔah"
+        },
+        {
+          "en": "mi aa ʔah"
+        },
+        {
+          "en": "mi ʔa tun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif after the mim is silent, a spelling quirk. Say mi-ʔah; counting aloud the ة is h.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q031",
+      "prompt": {
+        "en": "What number is this word?",
+        "ar": "أَلْفٌ"
+      },
+      "options": [
+        {
+          "en": "10"
+        },
+        {
+          "en": "100"
+        },
+        {
+          "en": "1000"
+        },
+        {
+          "en": "10000"
+        }
+      ],
+      "correct": 2,
+      "explanation": "أَلْفٌ (ʔalf) is one thousand. مِائَةٌ is one hundred.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q032",
+      "prompt": {
+        "en": "What number is this phrase?",
+        "ar": "خَمْسَةٌ وَعِشْرُونَ"
+      },
+      "options": [
+        {
+          "en": "52"
+        },
+        {
+          "en": "25"
+        },
+        {
+          "en": "205"
+        },
+        {
+          "en": "502"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Arabic puts the unit first: 'five and twenty' is 25.",
+      "source": "lesson:tens-hundred-thousand"
+    },
+    {
+      "id": "ch07-q033",
+      "prompt": {
+        "en": "Which digits are these words, said one by one?",
+        "ar": "صِفْرٌ سَبْعَةٌ تِسْعَةٌ"
+      },
+      "options": [
+        {
+          "ar": "٠٧٩"
+        },
+        {
+          "ar": "٧٩"
+        },
+        {
+          "ar": "٠٩٧"
+        },
+        {
+          "ar": "٧٠٩"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Zero, seven, nine in order is ٠٧٩. Keep the leading ṣifr and the order.",
+      "source": "lesson:digit-by-digit"
+    },
+    {
+      "id": "ch07-q034",
+      "prompt": {
+        "en": "Reading 2025 digit by digit, which two words come first?",
+        "ar": "٢٠٢٥"
+      },
+      "options": [
+        {
+          "en": "ʔith naan, ṣifr"
+        },
+        {
+          "en": "ṣifr, ʔith naan"
+        },
+        {
+          "en": "ʔith naan, ʔalf"
+        },
+        {
+          "en": "ʔalf, ʔith naan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The first digit is 2 (ʔith naan), the second is the dot ٠ (ṣifr).",
+      "source": "lesson:digit-by-digit"
+    },
+    {
+      "id": "ch07-q035",
+      "prompt": {
+        "en": "Read the label: which counting word follows بَابٌ?",
+        "ar": "بَابٌ ٣"
+      },
+      "options": [
+        {
+          "ar": "اثْنَانِ"
+        },
+        {
+          "ar": "ثَلَاثَةٌ"
+        },
+        {
+          "ar": "ثَلَاثُونَ"
+        },
+        {
+          "ar": "ثَمَانِيَةٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The digit ٣ is ثَلَاثَةٌ (tha laa thah). ثَلَاثُونَ would be 30, and ثَمَانِيَةٌ is eight.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch07-q036",
+      "prompt": {
+        "en": "Which of these is the biggest number?"
+      },
+      "options": [
+        {
+          "ar": "٩٠"
+        },
+        {
+          "ar": "٧٤"
+        },
+        {
+          "ar": "١٠٥"
+        },
+        {
+          "ar": "٨٨"
+        }
+      ],
+      "correct": 2,
+      "explanation": "More digits means bigger: ١٠٥ has three digits (105); the others have only two (90, 74, 88).",
+      "source": "lesson:left-to-right"
+    }
+  ]
+}

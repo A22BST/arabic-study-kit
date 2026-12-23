@@ -1,0 +1,2571 @@
+{
+  "chapter": 3,
+  "title": "Long Vowels",
+  "lesson": {
+    "intro": "After this chapter you can read the three long vowels aa, uu and ii, tell them apart from the consonants w and y and from the sounds aw and ay, and hold each one for the right length.",
+    "sections": [
+      {
+        "id": "short-and-long",
+        "heading": "Short and long: the same vowel, two sizes",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "You already know the three short vowel marks: fatḥah (a), ḍammah (u) and kasrah (i). A short vowel is quick: count it as **one beat**, like one tap of a finger on a table. Arabic also has three **long vowels**. A long vowel is the same sound held for about **two beats**, like two taps with no gap in the sound."
+          },
+          {
+            "type": "text",
+            "text": "A long vowel is written with a short-vowel mark on a letter **plus a helper letter** right after it: alif ا, waaw و or yaaʔ ي. In transliteration we write the long vowels as aa, uu and ii."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Short mark",
+              "Helper letter",
+              "Long vowel",
+              "English comparison"
+            ],
+            "rows": [
+              [
+                "fatḥah (a)",
+                "alif ا",
+                "aa",
+                "short: the u in cup. Long: the a in father, held about twice as long"
+              ],
+              [
+                "ḍammah (u)",
+                "waaw و",
+                "uu",
+                "short: the oo in foot. Long: the oo in moon"
+              ],
+              [
+                "kasrah (i)",
+                "yaaʔ ي",
+                "ii",
+                "short: the i in sit. Long: the ee in see"
+              ]
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH + ALIF",
+                "kicker": "a -> aa",
+                "arFrom": "بَ",
+                "ar": "بَا",
+                "translit": "baa",
+                "caption": "ba (1 beat) -> **baa (2 beats)**",
+                "note": "The alif has no vowel mark of its own."
+              },
+              {
+                "title": "ḌAMMAH + WAAW",
+                "kicker": "u -> uu",
+                "arFrom": "بُ",
+                "ar": "بُو",
+                "translit": "buu",
+                "caption": "bu (1 beat) -> **buu (2 beats)**",
+                "note": "The waaw has no vowel mark of its own."
+              },
+              {
+                "title": "KASRAH + YAAʔ",
+                "kicker": "i -> ii",
+                "arFrom": "بِ",
+                "ar": "بِي",
+                "translit": "bii",
+                "caption": "bi (1 beat) -> **bii (2 beats)**",
+                "note": "The yaaʔ has no vowel mark of its own."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The pairing is fixed: fatḥah goes with alif, ḍammah with waaw, kasrah with yaaʔ. Only these matching pairs make a long vowel. Tap Listen on each card and compare the one-beat and two-beat versions."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Shortening a long vowel. Read بَابٌ (door) as baa bun with a held 'baa', not 'ba bun'. In Arabic the length belongs to the word."
+          }
+        ]
+      },
+      {
+        "id": "matching-pairs",
+        "heading": "Reading a long vowel inside a word",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "In a word, the helper letter is written but it is **not pronounced as a separate sound**. It carries **no mark of its own** and it is **not a separate consonant**: it only stretches the vowel of the letter before it. In نُورٌ (light) you do not say 'nu-wur'. The ن has ḍammah, the و has nothing, and together they make one long syllable: nuu run."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LONG AA",
+                "kicker": "fatḥah + alif",
+                "rows": [
+                  {
+                    "label": "door",
+                    "ar": "بَابٌ",
+                    "translit": "baa bun"
+                  },
+                  {
+                    "label": "fire",
+                    "ar": "نَارٌ",
+                    "translit": "naa run"
+                  },
+                  {
+                    "label": "student",
+                    "ar": "طَالِبٌ",
+                    "translit": "ṭaa li bun"
+                  }
+                ]
+              },
+              {
+                "title": "LONG UU",
+                "kicker": "ḍammah + waaw",
+                "rows": [
+                  {
+                    "label": "light",
+                    "ar": "نُورٌ",
+                    "translit": "nuu run"
+                  },
+                  {
+                    "label": "market",
+                    "ar": "سُوقٌ",
+                    "translit": "suu qun"
+                  },
+                  {
+                    "label": "hunger",
+                    "ar": "جُوعٌ",
+                    "translit": "juu ʿun"
+                  }
+                ]
+              },
+              {
+                "title": "LONG II",
+                "kicker": "kasrah + yaaʔ",
+                "rows": [
+                  {
+                    "label": "big",
+                    "ar": "كَبِيرٌ",
+                    "translit": "ka bii run"
+                  },
+                  {
+                    "label": "fig",
+                    "ar": "تِينٌ",
+                    "translit": "tii nun"
+                  },
+                  {
+                    "label": "far",
+                    "ar": "بَعِيدٌ",
+                    "translit": "ba ʿii dun"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The long vowel sits inside a syllable, so you can read it as a block. كَبِيرٌ is ka · bii · run: the middle syllable is the long one, held for two beats. The ending -un is the tanween you already know."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading the helper letter as a consonant, for example نُورٌ as 'nu-wur' or كَبِيرٌ as 'ka-bi-yur'. When the letter carries no mark, it adds length, not a new sound."
+          }
+        ]
+      },
+      {
+        "id": "three-step-test",
+        "heading": "The three-step test: long vowel or consonant?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Waaw and yaaʔ have two lives. They can be long vowels (this chapter), and they can be ordinary **consonants**: a consonant is a letter that has its own vowel, like the w in water (و) and the y in yes (ي). Alif is simpler: in the middle of a word it only ever lengthens a fatḥah, and its special cases at the start and end of a word come in a later section. Whenever you meet و or ي inside a word, run this test."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "1. Spot",
+                "text": "Find an ا, و or ي that comes after another letter."
+              },
+              {
+                "title": "2. Look back",
+                "text": "Does the letter before it carry the matching vowel? Fatḥah before ا, ḍammah before و, kasrah before ي."
+              },
+              {
+                "title": "3. Look at it",
+                "text": "No mark on the letter itself: **long vowel**. Its own vowel: **consonant**. Sukuun after fatḥah: **diphthong** (see below)."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Here is the test on four words."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Word",
+              "Letter before it",
+              "The letter itself",
+              "Result"
+            ],
+            "rows": [
+              [
+                "نُورٌ",
+                "ḍammah before و: match",
+                "و has no mark",
+                "long **uu**: nuu run"
+              ],
+              [
+                "وَلَدٌ",
+                "و is the first letter",
+                "و has its own fatḥah",
+                "consonant **w**: wa la dun (boy)"
+              ],
+              [
+                "طَوِيلٌ",
+                "و: fatḥah before it, no match. ي: kasrah before it, match",
+                "و has its own kasrah. ي has no mark",
+                "consonant w + long **ii**: ṭa wii lun (tall)"
+              ],
+              [
+                "يَوْمٌ",
+                "ي is the first letter. و: fatḥah before it",
+                "ي has its own fatḥah. و has sukuun",
+                "consonant y + diphthong **aw**: yaw mun (day)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Assuming every و or ي is long. The test needs both a matching vowel before the letter and no mark on the letter. In طَوِيلٌ the و has its own kasrah, so it is the consonant w; only the ي is long."
+          }
+        ]
+      },
+      {
+        "id": "waaw-yaa-consonants",
+        "heading": "Waaw and yaaʔ as consonants",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "When و or ي carries its own fatḥah, ḍammah or kasrah, it is a plain consonant and you read it with that vowel: wa, wu, wi, ya, yu, yi. A consonant w or y **always has its own vowel mark**; a long-vowel letter never does. The two kinds often sit side by side: وُجُودٌ starts with a consonant و (wu) and has a long و (juu) in the middle."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "W AT THE START",
+                "ar": "وَلَدٌ",
+                "translit": "wa la dun",
+                "caption": "boy",
+                "note": "The و has its own fatḥah: consonant w."
+              },
+              {
+                "title": "Y AT THE START",
+                "ar": "يَدٌ",
+                "translit": "ya dun",
+                "caption": "hand",
+                "note": "The ي has its own fatḥah: consonant y."
+              },
+              {
+                "title": "CONSONANT + LONG AA",
+                "ar": "وَاحِدٌ",
+                "translit": "waa ḥi dun",
+                "caption": "one",
+                "note": "wa + alif = waa. The و is the consonant, the alif is the long vowel."
+              },
+              {
+                "title": "TWO WAAWS",
+                "ar": "وُجُودٌ",
+                "translit": "wu juu dun",
+                "caption": "existence",
+                "note": "First و has ḍammah: wu. Second و is bare after ḍammah: long uu."
+              },
+              {
+                "title": "WAAW THEN LONG II",
+                "ar": "طَوِيلٌ",
+                "translit": "ṭa wii lun",
+                "caption": "tall, long",
+                "note": "و has kasrah: wi. The ي is bare after kasrah: long ii."
+              },
+              {
+                "title": "Y + LONG AA",
+                "ar": "يَسَارٌ",
+                "translit": "ya saa run",
+                "caption": "left (side)",
+                "note": "ya, then alif gives long aa."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Quick check:",
+            "text": "Look at the helper letter itself. A mark on it means consonant. No mark, and a matching vowel before it, means long vowel."
+          }
+        ]
+      },
+      {
+        "id": "diphthongs",
+        "heading": "Diphthongs: aw and ay",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A **diphthong** is a vowel that glides into a w or y sound inside one syllable. Arabic has two: **aw** and **ay**. They are written with a fatḥah, then و or ي **with a sukuun** (the small circle that means 'no vowel here'). The sukuun tells you the letter gets no vowel of its own and does not lengthen anything."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "FATḤAH + WAAW WITH SUKUUN",
+                "kicker": "aw",
+                "ar": "بَوْ",
+                "translit": "baw",
+                "caption": "close to the ow in cow",
+                "note": "Start with a short a and glide to w, in one syllable. Tap Listen."
+              },
+              {
+                "title": "FATḤAH + YAAʔ WITH SUKUUN",
+                "kicker": "ay",
+                "ar": "بَيْ",
+                "translit": "bay",
+                "caption": "close to the ay in day, said short and crisp",
+                "note": "Start with a short a and glide to y. Not the same as the long ii. Tap Listen."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AW",
+                "ar": "يَوْمٌ",
+                "translit": "yaw mun",
+                "caption": "day"
+              },
+              {
+                "title": "AW",
+                "ar": "لَوْنٌ",
+                "translit": "law nun",
+                "caption": "color"
+              },
+              {
+                "title": "AY",
+                "ar": "بَيْتٌ",
+                "translit": "bay tun",
+                "caption": "house"
+              },
+              {
+                "title": "AY",
+                "ar": "عَيْنٌ",
+                "translit": "ʿay nun",
+                "caption": "eye"
+              },
+              {
+                "title": "AY",
+                "ar": "لَيْلٌ",
+                "translit": "lay lun",
+                "caption": "night"
+              },
+              {
+                "title": "AY",
+                "ar": "سَيْفٌ",
+                "translit": "say fun",
+                "caption": "sword"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Compare long vowels with diphthongs. The marks decide: a bare helper letter after the matching vowel is long; a helper letter with sukuun after fatḥah is a diphthong."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Long vowel",
+              "Diphthong"
+            ],
+            "rows": [
+              [
+                "بُو buu",
+                "بَوْ baw"
+              ],
+              [
+                "بِي bii",
+                "بَيْ bay"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading بَيْتٌ as 'bii tun'. A long ii needs a kasrah before a bare ي. Here the letter before has fatḥah and the ي has sukuun, so it is bay tun."
+          }
+        ]
+      },
+      {
+        "id": "alif-start-and-end",
+        "heading": "Alif at the start, and final alif maqṣuurah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Alif at the start.** A long vowel needs a letter in front of it to lengthen, so an alif at the very beginning of a word is never a long vowel. It carries its own short vowel mark, and you read that vowel short. اِبْنٌ (son) is read ʔib nun: the kasrah under the alif gives a short i, then ب with sukuun. The ʔ is the tiny catch of breath from Chapter 1: a word that begins with a vowel sound starts with it (English does the same in 'uh-oh'). Chapters 4 and 6 explain these starting alifs properly; for now remember that no long vowel can begin a word."
+          },
+          {
+            "type": "text",
+            "text": "**Final alif maqṣuurah.** At the end of some words you will see ى. It looks like yaaʔ but has **no dots**, and it is called alif maqṣuurah. After a fatḥah it is read as long **aa**, exactly like an alif. A **dotted** ي after a kasrah is still ii. Chapter 4 covers the look-alikes in full; here you only need the basic rule."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "UNDOTTED ى = AA",
+                "ar": "عَلَى",
+                "translit": "ʿa laa",
+                "caption": "on"
+              },
+              {
+                "title": "UNDOTTED ى = AA",
+                "ar": "مَتَى",
+                "translit": "ma taa",
+                "caption": "when"
+              },
+              {
+                "title": "UNDOTTED ى = AA",
+                "ar": "مَشَى",
+                "translit": "ma shaa",
+                "caption": "he walked"
+              },
+              {
+                "title": "DOTTED ي = II",
+                "ar": "فِي",
+                "translit": "fii",
+                "caption": "in",
+                "note": "Kasrah + dotted yaaʔ: long ii, not aa."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading a final undotted ى as ii because it looks like ي. After a fatḥah it is aa: عَلَى is ʿa laa, not 'ʿa lii'."
+          }
+        ]
+      },
+      {
+        "id": "length-and-meaning",
+        "heading": "Length changes meaning",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Length is not decoration. Two words can differ only in a short or a long vowel, and mean different things. Say each pair aloud, tapping one beat or two on the marked syllable."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SHORT A",
+                "ar": "جَمَلٌ",
+                "translit": "ja ma lun",
+                "caption": "camel",
+                "note": "Middle syllable: one beat."
+              },
+              {
+                "title": "LONG AA",
+                "ar": "جَمَالٌ",
+                "translit": "ja maa lun",
+                "caption": "beauty",
+                "note": "Middle syllable: two beats."
+              },
+              {
+                "title": "SHORT A",
+                "ar": "عَلَمٌ",
+                "translit": "ʿa la mun",
+                "caption": "flag",
+                "note": "First syllable: one beat."
+              },
+              {
+                "title": "LONG AA",
+                "ar": "عَالَمٌ",
+                "translit": "ʿaa la mun",
+                "caption": "world",
+                "note": "First syllable: two beats."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The three long vowels also differ in quality, not only length. نَارٌ (naa run, fire) and نُورٌ (nuu run, light) differ only in the vowel, so always check the mark before the helper letter."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Train your ear:",
+            "text": "Tap Listen on a pair, then say it yourself. If your short and long versions sound the same, hold the long one longer until you can feel two taps."
+          }
+        ]
+      },
+      {
+        "id": "shaddah-and-tanween",
+        "heading": "Long vowels with shaddah and tanween (a quick look)",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nothing changes in how you read the long vowel. Read it first, then add the doubled letter (shaddah) or the -un ending (tanween)."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LONG VOWEL + SHADDAH",
+                "ar": "حَارٌّ",
+                "translit": "ḥaar run",
+                "caption": "hot",
+                "note": "Long aa, then the ر is doubled by the shaddah."
+              },
+              {
+                "title": "SHADDAH ON YAAʔ",
+                "ar": "طَيَّارٌ",
+                "translit": "ṭay yaa run",
+                "caption": "pilot",
+                "note": "The ي has fatḥah and shaddah, so it is a doubled consonant y (not a long vowel). The alif then gives long aa."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Tanween with an extra alif:",
+            "text": "Tanween fatḥ is often written with an alif after it, as in بَابًا. Only the first alif is a long vowel: baa ban. The last alif is just spelling for 'an'; do not stretch it."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Put it together",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Now read short phrases using everything in this chapter. Each one is a noun followed by a describing word, used here only for reading practice. Cover the transliteration, read aloud, then check."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "1. Sort",
+                "text": "Run the three-step test on every ا, و and ي."
+              },
+              {
+                "title": "2. Split",
+                "text": "Cut the word into syllables."
+              },
+              {
+                "title": "3. Hold",
+                "text": "Give long vowels two beats, short vowels one."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "A BIG DOOR",
+                "ar": "بَابٌ كَبِيرٌ",
+                "translit": "baa bun ka bii run",
+                "note": "long aa, long ii"
+              },
+              {
+                "title": "A BEAUTIFUL HOUSE",
+                "ar": "بَيْتٌ جَمِيلٌ",
+                "translit": "bay tun ja mii lun",
+                "note": "diphthong ay, long ii"
+              },
+              {
+                "title": "A LONG DAY",
+                "ar": "يَوْمٌ طَوِيلٌ",
+                "translit": "yaw mun ṭa wii lun",
+                "note": "diphthong aw, consonant w, long ii"
+              },
+              {
+                "title": "A LONG NIGHT",
+                "ar": "لَيْلٌ طَوِيلٌ",
+                "translit": "lay lun ṭa wii lun",
+                "note": "diphthong ay, consonant w, long ii"
+              },
+              {
+                "title": "A SMALL BOY",
+                "ar": "وَلَدٌ صَغِيرٌ",
+                "translit": "wa la dun ṣa ghii run",
+                "note": "consonant w, long ii"
+              },
+              {
+                "title": "A NEAR MARKET",
+                "ar": "سُوقٌ قَرِيبٌ",
+                "translit": "suu qun qa rii bun",
+                "note": "long uu, long ii"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "A long vowel is a short vowel plus its matching letter: fatḥah + alif = aa, ḍammah + waaw = uu, kasrah + yaaʔ = ii.",
+      "A long vowel lasts about two beats; a short vowel lasts one. The length can change the meaning of a word.",
+      "The helper letter of a long vowel carries no mark and is not a separate consonant.",
+      "Three-step test for و and ي: matching vowel before, no mark on the letter itself = long vowel; own vowel mark = consonant w or y.",
+      "Fatḥah + و or ي with sukuun gives the diphthongs aw and ay, not a long vowel.",
+      "An alif at the start of a word is never a long vowel; a final undotted ى after fatḥah is read aa.",
+      "With shaddah or tanween, read the long vowel first, then the doubled letter or the -un ending."
+    ]
+  },
+  "sheet": {
+    "title": "Long vowels, made simple.",
+    "subtitle": "Short vowel + matching letter = two beats  ·  and how to tell a long vowel from w, y, aw and ay",
+    "coreIdea": "A **short vowel + its matching letter** (a + ا, u + و, i + ي) makes a **long vowel** of about **two beats**. The letter has **no mark** of its own.",
+    "coreIdeaNote": "If the و or ي carries its own vowel it is a consonant; if it carries a sukuun after fatḥah it is aw or ay.",
+    "sections": [
+      {
+        "heading": "Three vowel pairs",
+        "note": "Check the mark on the letter before",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH + ALIF",
+                "kicker": "a -> aa",
+                "arFrom": "بَ",
+                "ar": "بَا",
+                "translit": "baa",
+                "caption": "ba · 1 beat  ->  **baa · 2 beats**",
+                "note": "The alif has no mark."
+              },
+              {
+                "title": "ḌAMMAH + WAAW",
+                "kicker": "u -> uu",
+                "arFrom": "بُ",
+                "ar": "بُو",
+                "translit": "buu",
+                "caption": "bu · 1 beat  ->  **buu · 2 beats**",
+                "note": "The waaw has no mark."
+              },
+              {
+                "title": "KASRAH + YAAʔ",
+                "kicker": "i -> ii",
+                "arFrom": "بِ",
+                "ar": "بِي",
+                "translit": "bii",
+                "caption": "bi · 1 beat  ->  **bii · 2 beats**",
+                "note": "The yaaʔ has no mark."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Three-step test for و and ي",
+        "note": "Long vowel, consonant or diphthong?",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "1. Spot",
+                "text": "Find ا, و or ي after another letter."
+              },
+              {
+                "title": "2. Look back",
+                "text": "Is the matching vowel on the letter before it?"
+              },
+              {
+                "title": "3. Look at it",
+                "text": "No mark = long. Own vowel = consonant. Sukuun = aw / ay."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What am I looking at?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "You see",
+              "It is",
+              "Example",
+              "Read"
+            ],
+            "rows": [
+              [
+                "bare ا / و / ي after matching vowel",
+                "long vowel",
+                "نُورٌ",
+                "nuu run (light)"
+              ],
+              [
+                "و / ي with its own vowel",
+                "consonant w / y",
+                "وَلَدٌ",
+                "wa la dun (boy)"
+              ],
+              [
+                "fatḥah + و / ي with sukuun",
+                "diphthong aw / ay",
+                "بَيْتٌ",
+                "bay tun (house)"
+              ],
+              [
+                "final ى (no dots) after fatḥah",
+                "long aa",
+                "عَلَى",
+                "ʿa laa (on)"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      },
+      {
+        "heading": "Length changes meaning",
+        "note": "Tap one beat or two",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SHORT A",
+                "ar": "جَمَلٌ",
+                "translit": "ja ma lun",
+                "caption": "camel"
+              },
+              {
+                "title": "LONG AA",
+                "ar": "جَمَالٌ",
+                "translit": "ja maa lun",
+                "caption": "beauty"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Watch out",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Never at the start:",
+            "text": "An alif at the very start of a word is never a long vowel. And the helper letter is never read as a separate 'w', 'y' or 'a': نُورٌ is nuu run, not 'nu-wur'."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Practice drills.",
+    "exerciseIntro": "Six quick drills. Use any fully marked word list, the Flashcards or the Quiz mode.",
+    "exerciseTips": [
+      {
+        "title": "Tap it out",
+        "text": "Tap the table once for a short vowel and twice for a long one."
+      },
+      {
+        "title": "Marks first",
+        "text": "Read the mark on the letter before the helper letter, then the helper letter."
+      },
+      {
+        "title": "Use Listen",
+        "text": "Check every answer with the Listen button."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Short or long?",
+        "method": "Say each syllable of the word. Mark long ones with a double letter (aa, uu, ii). A long vowel needs a matching helper letter with no mark.",
+        "example": {
+          "ar": "جَمَالٌ",
+          "translit": "ja maa lun",
+          "note": "YES · long aa in the middle: two beats"
+        },
+        "contrast": {
+          "ar": "جَمَلٌ",
+          "translit": "ja ma lun",
+          "note": "NO · only short a: one beat each"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Pick the matching letter",
+        "method": "Look at the vowel mark, then choose its partner: fatḥah with alif, ḍammah with waaw, kasrah with yaaʔ. Write or say the long syllable.",
+        "example": {
+          "ar": "سُو",
+          "translit": "suu",
+          "note": "ḍammah + waaw = long uu"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Long vowel or consonant?",
+        "method": "For every و and ي run the three steps. Matching vowel before and no mark on the letter: long. Its own vowel mark: consonant.",
+        "example": {
+          "ar": "طَوِيلٌ",
+          "translit": "ṭa wii lun",
+          "note": "و has kasrah: consonant w. ي is bare after kasrah: long ii"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Long vowel or diphthong?",
+        "method": "Find و or ي after a fatḥah. Sukuun on it means aw or ay. A bare letter after a ḍammah or kasrah is a long vowel.",
+        "example": {
+          "ar": "بَيْتٌ",
+          "translit": "bay tun",
+          "note": "fatḥah + ي with sukuun: ay"
+        },
+        "contrast": {
+          "ar": "فِيلٌ",
+          "translit": "fii lun",
+          "note": "kasrah + bare ي: long ii"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Read the final letter",
+        "method": "At the end of a word, check the dots and the vowel before. Undotted ى after fatḥah is aa. Dotted ي after kasrah is ii.",
+        "example": {
+          "ar": "عَلَى",
+          "translit": "ʿa laa",
+          "note": "undotted ى after fatḥah: aa"
+        },
+        "contrast": {
+          "ar": "فِي",
+          "translit": "fii",
+          "note": "dotted ي after kasrah: ii"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Read a phrase aloud",
+        "method": "Sort the letters, split into syllables, hold the long vowels. Then tap Listen and compare.",
+        "example": {
+          "ar": "يَوْمٌ طَوِيلٌ",
+          "translit": "yaw mun ṭa wii lun",
+          "note": "aw, then consonant w and long ii"
+        }
+      }
+    ],
+    "exerciseFooter": "Length is part of the word: if two readings sound the same, you have probably shortened a long vowel."
+  },
+  "cards": [
+    {
+      "id": "ch03-c001",
+      "front": {
+        "ar": "بَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa -- fatḥah + alif = long aa (2 beats)"
+      },
+      "translit": "baa",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c002",
+      "front": {
+        "ar": "بُو",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "buu -- ḍammah + waaw = long uu (2 beats)"
+      },
+      "translit": "buu",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c003",
+      "front": {
+        "ar": "بِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bii -- kasrah + yaaʔ = long ii (2 beats)"
+      },
+      "translit": "bii",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c004",
+      "front": {
+        "ar": "مَا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "maa -- the short ma held for two beats"
+      },
+      "translit": "maa",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c005",
+      "front": {
+        "ar": "نُو",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "nuu -- the short nu held for two beats"
+      },
+      "translit": "nuu",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c006",
+      "front": {
+        "ar": "سِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sii -- the short si held for two beats"
+      },
+      "translit": "sii",
+      "tags": [
+        "long-vowel"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c007",
+      "front": {
+        "ar": "",
+        "en": "How long is a long vowel compared with a short one?"
+      },
+      "back": {
+        "ar": "",
+        "en": "About two beats, against one beat for a short vowel. Same sound, held longer."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c008",
+      "front": {
+        "ar": "",
+        "en": "Which helper letter goes with which short vowel?"
+      },
+      "back": {
+        "ar": "بَا بُو بِي",
+        "en": "fatḥah + alif = aa; ḍammah + waaw = uu; kasrah + yaaʔ = ii. Only matching pairs make a long vowel."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-c009",
+      "front": {
+        "ar": "بَابٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa bun -- door (long aa)"
+      },
+      "translit": "baa bun",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c010",
+      "front": {
+        "ar": "نَارٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "naa run -- fire (long aa)"
+      },
+      "translit": "naa run",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c011",
+      "front": {
+        "ar": "طَالِبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭaa li bun -- student (long aa)"
+      },
+      "translit": "ṭaa li bun",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c012",
+      "front": {
+        "ar": "شَارِعٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "shaa ri ʿun -- street (long aa)"
+      },
+      "translit": "shaa ri ʿun",
+      "tags": [
+        "long-aa"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c013",
+      "front": {
+        "ar": "نُورٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "nuu run -- light (long uu)"
+      },
+      "translit": "nuu run",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c014",
+      "front": {
+        "ar": "سُوقٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "suu qun -- market (long uu)"
+      },
+      "translit": "suu qun",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c015",
+      "front": {
+        "ar": "جُوعٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "juu ʿun -- hunger (long uu)"
+      },
+      "translit": "juu ʿun",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c016",
+      "front": {
+        "ar": "كَبِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ka bii run -- big (long ii)"
+      },
+      "translit": "ka bii run",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c017",
+      "front": {
+        "ar": "صَغِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṣa ghii run -- small (long ii)"
+      },
+      "translit": "ṣa ghii run",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c018",
+      "front": {
+        "ar": "جَمِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja mii lun -- beautiful (long ii)"
+      },
+      "translit": "ja mii lun",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c019",
+      "front": {
+        "ar": "بَعِيدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ba ʿii dun -- far (long ii)"
+      },
+      "translit": "ba ʿii dun",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c020",
+      "front": {
+        "ar": "قَرِيبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa rii bun -- near (long ii)"
+      },
+      "translit": "qa rii bun",
+      "tags": [
+        "long-ii"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c021",
+      "front": {
+        "ar": "",
+        "en": "Is the و in نُورٌ a separate consonant w?"
+      },
+      "back": {
+        "ar": "نُورٌ",
+        "en": "No. It has no mark of its own and only stretches the ḍammah: nuu run, not 'nu-wur'."
+      },
+      "translit": "nuu run",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-c022",
+      "front": {
+        "ar": "",
+        "en": "What are the three steps for a و or ي inside a word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1 Spot it after another letter. 2 Is the matching vowel on the letter before? 3 No mark on it = long vowel; its own vowel = consonant; sukuun after fatḥah = aw / ay."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-c023",
+      "front": {
+        "ar": "",
+        "en": "A و or ي has its own fatḥah, ḍammah or kasrah. What is it?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A plain consonant (w or y), read with that vowel: wa, wu, wi, ya, yu, yi."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-c024",
+      "front": {
+        "ar": "وَلَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dun -- boy (consonant w)"
+      },
+      "translit": "wa la dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c025",
+      "front": {
+        "ar": "يَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ya dun -- hand (consonant y)"
+      },
+      "translit": "ya dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c026",
+      "front": {
+        "ar": "وَاحِدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "waa ḥi dun -- one (consonant w, then long aa)"
+      },
+      "translit": "waa ḥi dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c027",
+      "front": {
+        "ar": "وُجُودٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wu juu dun -- existence (consonant w, then long uu)"
+      },
+      "translit": "wu juu dun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c028",
+      "front": {
+        "ar": "طَوِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭa wii lun -- tall, long (consonant w, then long ii)"
+      },
+      "translit": "ṭa wii lun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c029",
+      "front": {
+        "ar": "يَسَارٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ya saa run -- left side (consonant y, then long aa)"
+      },
+      "translit": "ya saa run",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:waaw-yaa-consonants"
+    },
+    {
+      "id": "ch03-c030",
+      "front": {
+        "ar": "بَوْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baw -- fatḥah + waaw with sukuun = aw"
+      },
+      "translit": "baw",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c031",
+      "front": {
+        "ar": "بَيْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bay -- fatḥah + yaaʔ with sukuun = ay"
+      },
+      "translit": "bay",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c032",
+      "front": {
+        "ar": "يَوْمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "yaw mun -- day (consonant y, then aw)"
+      },
+      "translit": "yaw mun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c033",
+      "front": {
+        "ar": "لَوْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "law nun -- color (aw)"
+      },
+      "translit": "law nun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c034",
+      "front": {
+        "ar": "بَيْتٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bay tun -- house (ay)"
+      },
+      "translit": "bay tun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c035",
+      "front": {
+        "ar": "عَيْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿay nun -- eye (ay)"
+      },
+      "translit": "ʿay nun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c036",
+      "front": {
+        "ar": "سَيْفٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "say fun -- sword (ay)"
+      },
+      "translit": "say fun",
+      "tags": [
+        "diphthong"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c037",
+      "front": {
+        "ar": "",
+        "en": "How do you tell a diphthong (aw, ay) from a long vowel (uu, ii)?"
+      },
+      "back": {
+        "ar": "بَيْتٌ",
+        "en": "Diphthong: fatḥah before, and the و or ي carries a sukuun. Long vowel: matching ḍammah or kasrah before, and the letter is bare."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-c038",
+      "front": {
+        "ar": "عَلَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿa laa -- on (final undotted ى = aa)"
+      },
+      "translit": "ʿa laa",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c039",
+      "front": {
+        "ar": "مَتَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ma taa -- when (final undotted ى = aa)"
+      },
+      "translit": "ma taa",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c040",
+      "front": {
+        "ar": "فِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fii -- in (dotted ي after kasrah = ii)"
+      },
+      "translit": "fii",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c041",
+      "front": {
+        "ar": "اِبْنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʔib nun -- son (the starting alif carries a short i, it is not long)"
+      },
+      "translit": "ʔib nun",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c042",
+      "front": {
+        "ar": "",
+        "en": "Can a word start with a long vowel (an alif that makes aa)?"
+      },
+      "back": {
+        "ar": "اِبْنٌ",
+        "en": "No. A long vowel needs a letter before it to lengthen. An alif at the start carries its own short vowel mark."
+      },
+      "translit": "",
+      "tags": [
+        "rule"
+      ],
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-c043",
+      "front": {
+        "ar": "جَمَلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja ma lun -- camel (short a in the middle)"
+      },
+      "translit": "ja ma lun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c044",
+      "front": {
+        "ar": "جَمَالٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja maa lun -- beauty (long aa in the middle)"
+      },
+      "translit": "ja maa lun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c045",
+      "front": {
+        "ar": "عَلَمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿa la mun -- flag (short a at the start)"
+      },
+      "translit": "ʿa la mun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c046",
+      "front": {
+        "ar": "عَالَمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿaa la mun -- world (long aa at the start)"
+      },
+      "translit": "ʿaa la mun",
+      "tags": [
+        "length"
+      ],
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-c047",
+      "front": {
+        "ar": "حَارٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ḥaar run -- hot (long aa, then doubled ر)"
+      },
+      "translit": "ḥaar run",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-c048",
+      "front": {
+        "ar": "طَيَّارٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭay yaa run -- pilot (doubled consonant y, then long aa)"
+      },
+      "translit": "ṭay yaa run",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-c049",
+      "front": {
+        "ar": "بَابٌ كَبِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "baa bun ka bii run -- a big door"
+      },
+      "translit": "baa bun ka bii run",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c050",
+      "front": {
+        "ar": "بَيْتٌ جَمِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bay tun ja mii lun -- a beautiful house"
+      },
+      "translit": "bay tun ja mii lun",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c051",
+      "front": {
+        "ar": "يَوْمٌ طَوِيلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "yaw mun ṭa wii lun -- a long day"
+      },
+      "translit": "yaw mun ṭa wii lun",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c052",
+      "front": {
+        "ar": "وَلَدٌ صَغِيرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dun ṣa ghii run -- a small boy"
+      },
+      "translit": "wa la dun ṣa ghii run",
+      "tags": [
+        "phrase"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c053",
+      "front": {
+        "ar": "مَكْتُوبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mak tuu bun -- written (sukuun on ك, then long uu)"
+      },
+      "translit": "mak tuu bun",
+      "tags": [
+        "long-uu"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c054",
+      "front": {
+        "ar": "بُيُوتٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bu yuu tun -- houses (consonant y with ḍammah, then long uu)"
+      },
+      "translit": "bu yuu tun",
+      "tags": [
+        "consonant"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-c055",
+      "front": {
+        "ar": "حَمَّامٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ḥam maa mun -- bathroom (doubled م, then long aa)"
+      },
+      "translit": "ḥam maa mun",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:put-it-together"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch03-q001",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بِي"
+      },
+      "options": [
+        {
+          "en": "bi"
+        },
+        {
+          "en": "bii"
+        },
+        {
+          "en": "bay"
+        },
+        {
+          "en": "baa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah + yaaʔ makes a long ii (2 beats). The short version is بِ (bi).",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q002",
+      "prompt": {
+        "en": "How long does a long vowel last compared with a short one?"
+      },
+      "options": [
+        {
+          "en": "The same, one beat"
+        },
+        {
+          "en": "About two beats"
+        },
+        {
+          "en": "About four beats"
+        },
+        {
+          "en": "It depends on the letter before it"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A long vowel is the same sound as the short one, held for about two beats.",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q003",
+      "prompt": {
+        "en": "Which one is read 'buu'?"
+      },
+      "options": [
+        {
+          "ar": "بُ"
+        },
+        {
+          "ar": "بُو"
+        },
+        {
+          "ar": "بَوْ"
+        },
+        {
+          "ar": "بِي"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ḍammah + waaw is long uu. بُ is short bu, بَوْ is baw and بِي is bii.",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q004",
+      "prompt": {
+        "en": "Which pair makes a long vowel?"
+      },
+      "options": [
+        {
+          "en": "Fatḥah + alif"
+        },
+        {
+          "en": "Fatḥah + waaw"
+        },
+        {
+          "en": "Ḍammah + yaaʔ"
+        },
+        {
+          "en": "Kasrah + alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only matching pairs work: fatḥah + alif, ḍammah + waaw, kasrah + yaaʔ. Fatḥah + waaw with a sukuun is the diphthong aw, a different thing.",
+      "source": "lesson:short-and-long"
+    },
+    {
+      "id": "ch03-q005",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "نُورٌ"
+      },
+      "options": [
+        {
+          "en": "nuu run"
+        },
+        {
+          "en": "nu wur"
+        },
+        {
+          "en": "naw run"
+        },
+        {
+          "en": "nu run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The و has no mark and only stretches the ḍammah: nuu run. It is not a separate w.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q006",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "كَبِيرٌ"
+      },
+      "options": [
+        {
+          "en": "ka bi run"
+        },
+        {
+          "en": "ka bii run"
+        },
+        {
+          "en": "ka bay run"
+        },
+        {
+          "en": "ka baa run"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah + a bare ي gives long ii in the middle syllable: ka bii run (big).",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q007",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بَابٌ"
+      },
+      "options": [
+        {
+          "en": "ba bun"
+        },
+        {
+          "en": "baa bun"
+        },
+        {
+          "en": "baw bun"
+        },
+        {
+          "en": "bii bun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Fatḥah + alif is long aa: baa bun (door). Reading it short, ba bun, changes the word.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q008",
+      "prompt": {
+        "en": "Which word has NO long vowel?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "بَابٌ"
+        },
+        {
+          "ar": "نُورٌ"
+        },
+        {
+          "ar": "تِينٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قَلَمٌ (qa la mun, pen) has only short vowels. بَابٌ has long aa, نُورٌ long uu, تِينٌ long ii.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q009",
+      "prompt": {
+        "en": "Which word is read 'suu qun'?"
+      },
+      "options": [
+        {
+          "ar": "سُوقٌ"
+        },
+        {
+          "ar": "سَوْقٌ"
+        },
+        {
+          "ar": "سَاقٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah + bare waaw = long uu. سَوْقٌ is saw qun (aw) and سَاقٌ is saa qun (long aa).",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q010",
+      "prompt": {
+        "en": "What is the job of the و in جُوعٌ?"
+      },
+      "options": [
+        {
+          "en": "It lengthens the ḍammah into uu"
+        },
+        {
+          "en": "It is a separate consonant w"
+        },
+        {
+          "en": "It makes the diphthong aw"
+        },
+        {
+          "en": "It is silent and does nothing"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The و has no mark and follows a ḍammah, so it only stretches the vowel: juu ʿun.",
+      "source": "lesson:matching-pairs"
+    },
+    {
+      "id": "ch03-q011",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وَلَدٌ"
+      },
+      "options": [
+        {
+          "en": "wa la dun"
+        },
+        {
+          "en": "waa la dun"
+        },
+        {
+          "en": "wuu la dun"
+        },
+        {
+          "en": "waw la dun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The و has its own fatḥah, so it is a consonant w: wa la dun (boy).",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q012",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "طَوِيلٌ"
+      },
+      "options": [
+        {
+          "en": "ṭa wii lun"
+        },
+        {
+          "en": "ṭa wi lun"
+        },
+        {
+          "en": "ṭaw lun"
+        },
+        {
+          "en": "ṭuu lun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The و has its own kasrah (consonant w: wi). The ي is bare after that kasrah, so it is long ii: ṭa wii lun.",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q013",
+      "prompt": {
+        "en": "Which mark on a و or ي makes it a consonant?"
+      },
+      "options": [
+        {
+          "en": "No mark at all"
+        },
+        {
+          "en": "Its own fatḥah, ḍammah or kasrah"
+        },
+        {
+          "en": "A matching vowel on the letter before it"
+        },
+        {
+          "en": "Standing at the end of the word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A consonant w or y has its own vowel mark. A long-vowel letter is bare.",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q014",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وُجُودٌ"
+      },
+      "options": [
+        {
+          "en": "wu juu dun"
+        },
+        {
+          "en": "wuu juu dun"
+        },
+        {
+          "en": "wu ju dun"
+        },
+        {
+          "en": "waw ju dun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The first و has its own ḍammah: consonant (wu). The second و is bare after ḍammah: long uu (juu).",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q015",
+      "prompt": {
+        "en": "Which word has a consonant و, not a long vowel?"
+      },
+      "options": [
+        {
+          "ar": "نُورٌ"
+        },
+        {
+          "ar": "سُوقٌ"
+        },
+        {
+          "ar": "وَلَدٌ"
+        },
+        {
+          "ar": "جُوعٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "In وَلَدٌ the و has its own fatḥah. In the other three it is bare after a ḍammah, so it is long uu.",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q016",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وَاحِدٌ"
+      },
+      "options": [
+        {
+          "en": "waa ḥi dun"
+        },
+        {
+          "en": "wa ḥi dun"
+        },
+        {
+          "en": "waw ḥi dun"
+        },
+        {
+          "en": "wuu ḥi dun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The و has fatḥah (consonant w: wa), and the alif after it is bare, so it is long aa: waa ḥi dun (one).",
+      "source": "lesson:three-step-test"
+    },
+    {
+      "id": "ch03-q017",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بَيْتٌ"
+      },
+      "options": [
+        {
+          "en": "bii tun"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "ba yi tun"
+        },
+        {
+          "en": "baa tun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Fatḥah + ي with sukuun is the diphthong ay: bay tun (house). Long ii would need a kasrah before a bare ي.",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q018",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "يَوْمٌ"
+      },
+      "options": [
+        {
+          "en": "yuu mun"
+        },
+        {
+          "en": "yaw mun"
+        },
+        {
+          "en": "yaa mun"
+        },
+        {
+          "en": "ya wa mun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The ي has its own fatḥah (ya) and the و has sukuun after fatḥah, so it is aw: yaw mun (day).",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q019",
+      "prompt": {
+        "en": "A و with a sukuun comes right after a fatḥah. What sound is it?"
+      },
+      "options": [
+        {
+          "en": "The diphthong aw"
+        },
+        {
+          "en": "Long uu"
+        },
+        {
+          "en": "Consonant w with a vowel"
+        },
+        {
+          "en": "Nothing, it is silent"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fatḥah + و with sukuun = aw, as in لَوْنٌ (law nun, color).",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q020",
+      "prompt": {
+        "en": "Which one is read 'fii lun' (elephant)?"
+      },
+      "options": [
+        {
+          "ar": "فِيلٌ"
+        },
+        {
+          "ar": "فَيْلٌ"
+        },
+        {
+          "ar": "فُولٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kasrah + bare ي = long ii. فَيْلٌ would be fay lun and فُولٌ is fuu lun (beans).",
+      "source": "lesson:diphthongs"
+    },
+    {
+      "id": "ch03-q021",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "عَلَى"
+      },
+      "options": [
+        {
+          "en": "ʿa laa"
+        },
+        {
+          "en": "ʿa lii"
+        },
+        {
+          "en": "ʿa lay"
+        },
+        {
+          "en": "ʿa la ya"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A final undotted ى after a fatḥah is read like an alif: long aa. عَلَى means on.",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q022",
+      "prompt": {
+        "en": "An alif at the very start of a word is..."
+      },
+      "options": [
+        {
+          "en": "never a long vowel"
+        },
+        {
+          "en": "always a long aa"
+        },
+        {
+          "en": "always silent"
+        },
+        {
+          "en": "the same as an alif in the middle"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A long vowel needs a letter before it to lengthen. A starting alif carries its own short vowel, as in اِبْنٌ (ʔib nun).",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q023",
+      "prompt": {
+        "en": "How is a final undotted ى read after a fatḥah?"
+      },
+      "options": [
+        {
+          "en": "Long aa"
+        },
+        {
+          "en": "Long ii"
+        },
+        {
+          "en": "ay"
+        },
+        {
+          "en": "Short a"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif maqṣuurah sounds like an alif, long aa, even though it looks like yaaʔ.",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q024",
+      "prompt": {
+        "en": "Which of these ends in the sound ii?"
+      },
+      "options": [
+        {
+          "ar": "فِي"
+        },
+        {
+          "ar": "عَلَى"
+        },
+        {
+          "ar": "مَشَى"
+        },
+        {
+          "ar": "مَتَى"
+        }
+      ],
+      "correct": 0,
+      "explanation": "فِي has a dotted ي after a kasrah: fii. The other three end in an undotted ى after fatḥah: aa.",
+      "source": "lesson:alif-start-and-end"
+    },
+    {
+      "id": "ch03-q025",
+      "prompt": {
+        "en": "Which word means 'beauty' (ja maa lun)?"
+      },
+      "options": [
+        {
+          "ar": "جَمَالٌ"
+        },
+        {
+          "ar": "جَمَلٌ"
+        },
+        {
+          "ar": "جَمِيلٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "جَمَالٌ has long aa in the middle. جَمَلٌ (ja ma lun) is a camel and جَمِيلٌ (ja mii lun) means beautiful.",
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-q026",
+      "prompt": {
+        "en": "Which word means 'flag' (ʿa la mun)?"
+      },
+      "options": [
+        {
+          "ar": "عَلَمٌ"
+        },
+        {
+          "ar": "عَالَمٌ"
+        },
+        {
+          "ar": "عَلَى"
+        }
+      ],
+      "correct": 0,
+      "explanation": "عَلَمٌ has only short vowels. عَالَمٌ (ʿaa la mun) is the world and عَلَى (ʿa laa) means on.",
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-q027",
+      "prompt": {
+        "en": "What is the difference between جَمَلٌ and جَمَالٌ?"
+      },
+      "options": [
+        {
+          "en": "A short a becomes a long aa, so the word changes"
+        },
+        {
+          "en": "Only the spelling differs, the sound is the same"
+        },
+        {
+          "en": "The first letter is different"
+        },
+        {
+          "en": "One has tanween and the other does not"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The only change is the alif: ja ma lun (camel) becomes ja maa lun (beauty). Length changes meaning.",
+      "source": "lesson:length-and-meaning"
+    },
+    {
+      "id": "ch03-q028",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "حَارٌّ"
+      },
+      "options": [
+        {
+          "en": "ḥaar run"
+        },
+        {
+          "en": "ḥar run"
+        },
+        {
+          "en": "ḥaa run"
+        },
+        {
+          "en": "ḥii run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Long aa first, then the ر doubled by the shaddah: ḥaar run (hot). Leaving out the doubling or the long aa changes the word.",
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-q029",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "طَيَّارٌ"
+      },
+      "options": [
+        {
+          "en": "ṭay yaa run"
+        },
+        {
+          "en": "ṭii yaa run"
+        },
+        {
+          "en": "ṭay ya run"
+        },
+        {
+          "en": "ṭa yaa run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The ي has fatḥah and shaddah: a doubled consonant y, not a long vowel. The first y closes the syllable ṭay, the second starts yaa, and the alif makes it long aa: ṭay yaa run.",
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-q030",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بَابًا"
+      },
+      "options": [
+        {
+          "en": "baa ban"
+        },
+        {
+          "en": "baa baan"
+        },
+        {
+          "en": "ba baa"
+        },
+        {
+          "en": "baa baa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only the first alif is a long vowel. The final alif next to the tanween fatḥ is spelling for 'an': baa ban.",
+      "source": "lesson:shaddah-and-tanween"
+    },
+    {
+      "id": "ch03-q031",
+      "prompt": {
+        "en": "How is this phrase read?",
+        "ar": "يَوْمٌ طَوِيلٌ"
+      },
+      "options": [
+        {
+          "en": "yaw mun ṭa wii lun"
+        },
+        {
+          "en": "yuu mun ṭa wii lun"
+        },
+        {
+          "en": "yaw mun ṭuu lun"
+        },
+        {
+          "en": "yaw mun ṭa wi lun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "يَوْمٌ is yaw mun (aw). In طَوِيلٌ the و is a consonant (wa wi) and the ي is long ii: ṭa wii lun.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q032",
+      "prompt": {
+        "en": "Which phrase is read 'wa la dun ṣa ghii run' (a small boy)?"
+      },
+      "options": [
+        {
+          "ar": "وَلَدٌ صَغِيرٌ"
+        },
+        {
+          "ar": "وَلَدٌ كَبِيرٌ"
+        },
+        {
+          "ar": "وَاحِدٌ صَغِيرٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "وَلَدٌ is the boy and صَغِيرٌ is small. The other options change one word: big (كَبِيرٌ) or one (وَاحِدٌ).",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q033",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مَكْتُوبٌ"
+      },
+      "options": [
+        {
+          "en": "mak tuu bun"
+        },
+        {
+          "en": "mak tu bun"
+        },
+        {
+          "en": "ma ka tuu bun"
+        },
+        {
+          "en": "ma ktuu bun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك has a sukuun and closes the first syllable (mak). Ḍammah + bare و is long uu: tuu. So mak tuu bun (written).",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q034",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بُيُوتٌ"
+      },
+      "options": [
+        {
+          "en": "bu yuu tun"
+        },
+        {
+          "en": "buu yuu tun"
+        },
+        {
+          "en": "bu yu tun"
+        },
+        {
+          "en": "bay tun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The ي has its own ḍammah, so it is a consonant y (yu). The bare و after it is long uu. Together: bu yuu tun (houses).",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch03-q035",
+      "prompt": {
+        "en": "Which word contains a diphthong (aw or ay)?"
+      },
+      "options": [
+        {
+          "ar": "نُورٌ"
+        },
+        {
+          "ar": "بَيْتٌ"
+        },
+        {
+          "ar": "تِينٌ"
+        },
+        {
+          "ar": "سُوقٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بَيْتٌ has fatḥah + ي with sukuun: ay. The others have a bare و or ي after a matching ḍammah or kasrah: long vowels.",
+      "source": "lesson:diphthongs"
+    }
+  ]
+}

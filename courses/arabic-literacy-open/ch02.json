@@ -1,0 +1,2480 @@
+{
+  "chapter": 2,
+  "title": "Short Vowels and Other Marks",
+  "lesson": {
+    "intro": "After this chapter you can read a fully marked Arabic word aloud, beat by beat: the three short vowels, the sukuun, tanween and the shaddah. You only need the letters from Chapter 1.",
+    "sections": [
+      {
+        "id": "marks-and-sounds",
+        "heading": "Letters and marks",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "In Chapter 1 you learned the 28 letters. Nearly all of them stand for **consonants**: sounds such as b, t, s and m, made by closing or narrowing your mouth. A **vowel** is the open sound between consonants: a, u or i. Arabic writes the consonants as full letters. The short vowels are not letters. They are small **marks** placed above or below a letter, and together they are called **harakaat** (one mark is a harakah)."
+          },
+          {
+            "type": "text",
+            "text": "A mark has no sound of its own. It tells you how to finish the sound of the letter it sits on. This chapter teaches six marks. Here they are on one letter, ب (the letter baaʔ), so you can see the whole set before we take them one at a time."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Mark on ب",
+              "Name",
+              "What it tells you"
+            ],
+            "rows": [
+              [
+                "بَ",
+                "fatḥah",
+                "the short vowel a"
+              ],
+              [
+                "بُ",
+                "ḍammah",
+                "the short vowel u"
+              ],
+              [
+                "بِ",
+                "kasrah",
+                "the short vowel i"
+              ],
+              [
+                "بْ",
+                "sukuun",
+                "no vowel after the consonant"
+              ],
+              [
+                "بٌ",
+                "tanween",
+                "an extra n sound at the end of a word"
+              ],
+              [
+                "بّ",
+                "shaddah",
+                "the consonant is doubled"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "A course like this one shows every mark. Ordinary adult text, such as a newspaper, leaves most of them out, and readers fill them in because they know the word. Learning with all the marks first is how you build that knowledge."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "How the transliteration is written here:",
+            "text": "Under each Arabic word you will see its sound in Latin letters, with a space between each **beat** (a beat is a syllable, for example qa la mun). Use it as a guide and tap Listen to hear the real sound. The section on syllables explains beats in full."
+          }
+        ]
+      },
+      {
+        "id": "three-short-vowels",
+        "heading": "The three short vowels",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Each short vowel is one tiny mark with its own name. The **fatḥah** is a short slanted stroke written **above** the letter. It gives the sound **a**, close to the a in \"cat\" but shorter. The **ḍammah** is a small curl, a bit like a tiny و, written **above** the letter. It gives **u**, like the u in \"put\". The **kasrah** is a short slanted stroke written **below** the letter. It gives **i**, like the i in \"sit\"."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH",
+                "kicker": "above the letter · a",
+                "ar": "بَ",
+                "translit": "ba",
+                "caption": "b + a = **ba**",
+                "note": "Like the a in \"cat\", but short."
+              },
+              {
+                "title": "ḌAMMAH",
+                "kicker": "curl above the letter · u",
+                "ar": "بُ",
+                "translit": "bu",
+                "caption": "b + u = **bu**",
+                "note": "Like the u in \"put\", but short."
+              },
+              {
+                "title": "KASRAH",
+                "kicker": "below the letter · i",
+                "ar": "بِ",
+                "translit": "bi",
+                "caption": "b + i = **bi**",
+                "note": "Like the i in \"sit\", but short."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "To read one letter with its mark, say the consonant and then the vowel, joined into one quick sound: s + a = sa. Short means short: about one tap of the finger. Next to the four heavy letters ص ض ط ظ, and next to ق, the a usually sounds deeper and rounder, a bit like the a in \"father\" but still short. Tap Listen on قَ and compare it with سَ."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ONE LETTER, THREE VOWELS (SEEN)",
+                "rows": [
+                  {
+                    "label": "fatḥah",
+                    "ar": "سَ",
+                    "translit": "sa"
+                  },
+                  {
+                    "label": "ḍammah",
+                    "ar": "سُ",
+                    "translit": "su"
+                  },
+                  {
+                    "label": "kasrah",
+                    "ar": "سِ",
+                    "translit": "si"
+                  }
+                ]
+              },
+              {
+                "title": "ONE LETTER, THREE VOWELS (MEEM)",
+                "rows": [
+                  {
+                    "label": "fatḥah",
+                    "ar": "مَ",
+                    "translit": "ma"
+                  },
+                  {
+                    "label": "ḍammah",
+                    "ar": "مُ",
+                    "translit": "mu"
+                  },
+                  {
+                    "label": "kasrah",
+                    "ar": "مِ",
+                    "translit": "mi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake: reading the vowel first.",
+            "text": "Your eye often meets the mark before it settles on the letter, so beginners say \"ab\" for بَ. The sound always comes **after** the consonant: b, then a. Every mark in this chapter works this way: the letter comes first in sound, the mark finishes it."
+          }
+        ]
+      },
+      {
+        "id": "sukuun",
+        "heading": "Sukuun: no vowel",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Sometimes a consonant has no vowel after it. Then the letter wears a **sukuun**, a small circle written above it. It means \"stillness\": say the consonant and stop, with no vowel after it. So مَنْ is m + a, then a plain n: **man**. The sukuun letter always clings to the sound before it, and it ends that beat."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "WHO",
+                "ar": "مَنْ",
+                "translit": "man",
+                "caption": "m + a, then n with no vowel"
+              },
+              {
+                "title": "HOW MANY, HOW MUCH",
+                "ar": "كَمْ",
+                "translit": "kam",
+                "caption": "k + a, then m with no vowel"
+              },
+              {
+                "title": "A WORD THAT STARTS A YES/NO QUESTION",
+                "ar": "هَلْ",
+                "translit": "hal",
+                "caption": "h + a, then l with no vowel"
+              },
+              {
+                "title": "FROM",
+                "ar": "مِنْ",
+                "translit": "min",
+                "caption": "m + i, then n with no vowel"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "These four are real, everyday words. Notice they end the way English words like \"man\" and \"him\" end: on a consonant, with nothing after it. Also notice that a word never starts on a sukuun letter: the first letter of a word always has a vowel mark."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake: adding a vowel to a sukuun letter.",
+            "text": "A circle means stop, not \"squeeze in a little a\". Reading مَنْ as \"ma na\" or \"man-uh\" is wrong. If Arabic wanted a vowel there, it would write one."
+          }
+        ]
+      },
+      {
+        "id": "tanween",
+        "heading": "Tanween: the final n",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Tanween** is a doubled vowel mark written on the **last letter** of a word. It adds a short **n** sound at the very end, after the vowel. There are three. Two ḍammahs give **-un**, two fatḥahs give **-an**, and two kasrahs give **-in**. The n is part of the last beat: qa la **mun**."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ḌAMMAH TANWEEN",
+                "kicker": "two ḍammahs · -un",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "pen"
+              },
+              {
+                "title": "FATḤAH TANWEEN",
+                "kicker": "two fatḥahs · -an",
+                "ar": "قَلَمًا",
+                "translit": "qa la man",
+                "caption": "pen (ending -an)"
+              },
+              {
+                "title": "KASRAH TANWEEN",
+                "kicker": "two kasrahs · -in",
+                "ar": "قَلَمٍ",
+                "translit": "qa la min",
+                "caption": "pen (ending -in)"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The n of tanween is **never written as the letter nuun**. It lives only in the sound, shown by the doubled mark. With fatḥah tanween you will usually see an extra alif after the last letter, as in قَلَمًا. This is very common, and the word still ends in just -an. Why the alif is there is explained in Chapter 4."
+          },
+          {
+            "type": "text",
+            "text": "Tanween appears at the end of many nouns and roughly gives the meaning \"a ...\" (a pen). Which of the three a word takes depends on its job in a sentence. This course does not teach that choice. For now, your only task is to **read** all three endings correctly."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ONE WORD, THREE ENDINGS",
+                "caption": "boy",
+                "rows": [
+                  {
+                    "label": "-un",
+                    "ar": "وَلَدٌ",
+                    "translit": "wa la dun"
+                  },
+                  {
+                    "label": "-an",
+                    "ar": "وَلَدًا",
+                    "translit": "wa la dan"
+                  },
+                  {
+                    "label": "-in",
+                    "ar": "وَلَدٍ",
+                    "translit": "wa la din"
+                  }
+                ]
+              },
+              {
+                "title": "ONE WORD, THREE ENDINGS",
+                "caption": "mouth",
+                "rows": [
+                  {
+                    "label": "-un",
+                    "ar": "فَمٌ",
+                    "translit": "fa mun"
+                  },
+                  {
+                    "label": "-an",
+                    "ar": "فَمًا",
+                    "translit": "fa man"
+                  },
+                  {
+                    "label": "-in",
+                    "ar": "فَمٍ",
+                    "translit": "fa min"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake: dropping the n.",
+            "text": "Saying qa la mu instead of qa la mun leaves out the tanween. The n is the whole point of the mark. Do not add a separate vowel after it either: the word stops on the n."
+          }
+        ]
+      },
+      {
+        "id": "syllables",
+        "heading": "Syllables: reading beat by beat",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A **syllable** is one beat of a word: a chunk you say in one push of breath. English \"pen-cil\" has two; Arabic قَلَمٌ has three. You need two kinds. An **open syllable** is a consonant plus a vowel: ba, mu, li. A **closed syllable** is a consonant plus a vowel plus one more consonant that wears a sukuun: man, kal, mak. The last beat of a word with tanween ends in the n sound, as in mun."
+          },
+          {
+            "type": "text",
+            "text": "The rule for cutting a word into beats is short. **Every letter that has a vowel mark starts a new beat. A letter with a sukuun joins the beat before it.** Letters are read from right to left, so the first beat is the one on the right."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Look",
+                "text": "Start at the right. Note the mark on each letter."
+              },
+              {
+                "title": "Group",
+                "text": "Each vowel letter starts a beat. A sukuun letter joins the beat before it."
+              },
+              {
+                "title": "Say",
+                "text": "Say each beat (consonant, then vowel), then run them together."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "PEN",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "3 open beats: qa · la · mun"
+              },
+              {
+                "title": "SUN",
+                "ar": "شَمْسٌ",
+                "translit": "sham sun",
+                "caption": "2 beats: sham · sun"
+              },
+              {
+                "title": "DESK, OFFICE",
+                "ar": "مَكْتَبٌ",
+                "translit": "mak ta bun",
+                "caption": "3 beats: mak · ta · bun"
+              },
+              {
+                "title": "MOSQUE",
+                "ar": "مَسْجِدٌ",
+                "translit": "mas ji dun",
+                "caption": "3 beats: mas · ji · dun"
+              },
+              {
+                "title": "RIVER",
+                "ar": "نَهْرٌ",
+                "translit": "nah run",
+                "caption": "2 beats: nah · run"
+              },
+              {
+                "title": "BREAD",
+                "ar": "خُبْزٌ",
+                "translit": "khub zun",
+                "caption": "2 beats: khub · zun"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistakes: letter by letter, and moving the sukuun letter.",
+            "text": "Do not spell a word out (q-a-l-a-m). Group first, then speak. And never push a sukuun letter onto the next beat: شَمْسٌ is sham sun, not sha msun. The sukuun letter always stays with the beat before it."
+          }
+        ]
+      },
+      {
+        "id": "shaddah",
+        "heading": "Shaddah: a doubled consonant",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The **shaddah** is a small mark shaped like a tiny w, written above a letter. It tells you the consonant is **doubled**: counted as two letters. Arabic treats it as a letter with a sukuun followed by the same letter with a vowel. So قِطٌّ is **qiṭ** (the ṭ closes the first beat) plus **ṭun** (the ṭ opens the second)."
+          },
+          {
+            "type": "text",
+            "text": "To say it, use a **pause and push**: close your mouth for the consonant and hold it for a moment (the pause), then release into the vowel (the push). English does this across two words: say \"hot tea\" slowly and notice the t is held between them. Arabic does it inside one word, and a doubled consonant lasts about twice as long as a single one."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "CAT",
+                "ar": "قِطٌّ",
+                "translit": "qiṭ ṭun",
+                "caption": "ṭ twice: qiṭ + ṭun"
+              },
+              {
+                "title": "BEAR",
+                "ar": "دُبٌّ",
+                "translit": "dub bun",
+                "caption": "b twice: dub + bun"
+              },
+              {
+                "title": "PATERNAL UNCLE",
+                "ar": "عَمٌّ",
+                "translit": "ʿam mun",
+                "caption": "m twice: ʿam + mun"
+              },
+              {
+                "title": "GRANDFATHER",
+                "ar": "جَدٌّ",
+                "translit": "jad dun",
+                "caption": "d twice: jad + dun"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The shaddah can also sit in the middle of a word, and then it splits the word at that point. In مُعَلِّمٌ the ل is doubled, so you get ʿal | li."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TEACHER",
+                "ar": "مُعَلِّمٌ",
+                "translit": "mu ʿal li mun",
+                "caption": "4 beats: mu · ʿal · li · mun"
+              },
+              {
+                "title": "LADDER",
+                "ar": "سُلَّمٌ",
+                "translit": "sul la mun",
+                "caption": "3 beats: sul · la · mun"
+              },
+              {
+                "title": "INSTRUCTOR",
+                "ar": "مُدَرِّسٌ",
+                "translit": "mu dar ri sun",
+                "caption": "4 beats: mu · dar · ri · sun"
+              },
+              {
+                "title": "NURSE",
+                "ar": "مُمَرِّضٌ",
+                "translit": "mu mar ri ḍun",
+                "caption": "4 beats: mu · mar · ri · ḍun"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake: skipping the doubling.",
+            "text": "Reading مُعَلِّمٌ as mu ʿa li mun drops a beat. In Arabic the doubling is part of the word's shape, so leaving it out gives a different word or no word at all. Count the doubled letter twice: ʿal, li."
+          }
+        ]
+      },
+      {
+        "id": "stacking-marks",
+        "heading": "Marks together: the order",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A letter can wear two marks at once. The most common pair is a shaddah plus a vowel. When you **write** them, the shaddah goes on top, a fatḥah or ḍammah is placed just above it, and a kasrah goes below the letter (some print styles tuck it just beneath the shaddah instead; the reading is the same). A shaddah always comes with a vowel or with tanween, never with a sukuun. When you **read** them, the order never changes: **the consonant, then its doubling, then the vowel.**"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SHADDAH + FATḤAH",
+                "ar": "لَّ",
+                "translit": "l la",
+                "caption": "l, l, a"
+              },
+              {
+                "title": "SHADDAH + ḌAMMAH",
+                "ar": "لُّ",
+                "translit": "l lu",
+                "caption": "l, l, u"
+              },
+              {
+                "title": "SHADDAH + KASRAH",
+                "ar": "لِّ",
+                "translit": "l li",
+                "caption": "l, l, i",
+                "note": "The kasrah sits below the letter."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "A final letter can wear a shaddah and tanween together: قِطٌّ. Read it in the same order. The ṭ is doubled, then the vowel arrives with its n: ṭ, ṭ, un."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Spot",
+                "text": "Find the shaddah on the letter."
+              },
+              {
+                "title": "Double",
+                "text": "Say the letter twice. The first copy closes the beat before."
+              },
+              {
+                "title": "Open",
+                "text": "Say the second copy with the vowel (and the n for tanween)."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake: putting the vowel before the doubling.",
+            "text": "Because a kasrah is written below and a shaddah above, some readers say the vowel first: \"li l\". The order in sound is fixed: لِّ is l li, never li l. A shaddah is not a vowel and does not change the vowel next to it."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Put it together",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Now use everything. For each word below, cover the transliteration and go through the three steps: find each mark, group the letters into beats, and say the beats smoothly. Remember sukuun, tanween and shaddah on the way. Then uncover the answer and tap Listen to check."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "KITCHEN",
+                "ar": "مَطْبَخٌ",
+                "translit": "maṭ ba khun",
+                "caption": "3 beats, sukuun on ط"
+              },
+              {
+                "title": "MAN",
+                "ar": "رَجُلٌ",
+                "translit": "ra ju lun",
+                "caption": "3 open beats, tanween -un"
+              },
+              {
+                "title": "GOLD",
+                "ar": "ذَهَبٌ",
+                "translit": "dha ha bun",
+                "caption": "3 open beats, tanween -un"
+              },
+              {
+                "title": "CHILD",
+                "ar": "طِفْلٌ",
+                "translit": "ṭif lun",
+                "caption": "2 beats, sukuun on ف"
+              },
+              {
+                "title": "LOVE",
+                "ar": "حُبٌّ",
+                "translit": "ḥub bun",
+                "caption": "shaddah on ب: ḥub + bun"
+              },
+              {
+                "title": "INSTRUCTOR",
+                "ar": "مُدَرِّسٌ",
+                "translit": "mu dar ri sun",
+                "caption": "shaddah in the middle"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Try the same method on a new word: عَسَلٌ. Marks: ع has a fatḥah, س has a fatḥah, ل has ḍammah tanween. Beats: ʿa | sa | lun. Whole word: **ʿa sa lun**, honey. If you can do this slowly and correctly, speed will come with practice."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Tip:",
+            "text": "Read each word aloud before you tap Listen. Saying it yourself, and then hearing the difference, is the fastest way to fix a wrong beat."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "A mark sits on a letter, but the sound comes after the consonant: بَ is b + a = ba, never ab.",
+      "Fatḥah (above) = a, ḍammah (curl above) = u, kasrah (below) = i.",
+      "Sukuun (a small circle) means no vowel: the consonant closes the beat, as in مَنْ man.",
+      "Tanween (a doubled mark on the last letter) adds an n sound after the vowel: un, an or in.",
+      "Shaddah means the consonant is counted twice: the first copy closes a beat, the second opens the next, as in مُعَلِّمٌ mu ʿal li mun.",
+      "To read a word: find each mark, group the letters into beats, then say the beats smoothly and check with Listen."
+    ]
+  },
+  "sheet": {
+    "title": "Short vowels and other marks, made simple.",
+    "subtitle": "A visual guide to the vowel marks, sukuun, tanween and shaddah",
+    "coreIdea": "A mark sits on a letter, but you say the **consonant first, then the sound of the mark**: بَ = b + a = **ba**. Cut words into **beats**: a vowel letter starts one, a sukuun letter joins the one before.",
+    "coreIdeaNote": "Never read the vowel before its letter.",
+    "sections": [
+      {
+        "heading": "Three short vowels",
+        "note": "Say the consonant, then the vowel",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH",
+                "kicker": "above · a",
+                "ar": "بَ",
+                "translit": "ba",
+                "caption": "like \"cat\", short"
+              },
+              {
+                "title": "ḌAMMAH",
+                "kicker": "curl above · u",
+                "ar": "بُ",
+                "translit": "bu",
+                "caption": "like \"put\", short"
+              },
+              {
+                "title": "KASRAH",
+                "kicker": "below · i",
+                "ar": "بِ",
+                "translit": "bi",
+                "caption": "like \"sit\", short"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sukuun and beats",
+        "note": "A circle means no vowel",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SUKUUN",
+                "kicker": "closes the beat",
+                "ar": "مَنْ",
+                "translit": "man",
+                "caption": "m + a, then n"
+              },
+              {
+                "title": "OPEN BEATS",
+                "kicker": "consonant + vowel",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun",
+                "caption": "3 beats"
+              },
+              {
+                "title": "CLOSED BEAT",
+                "kicker": "sukuun joins the beat before",
+                "ar": "شَمْسٌ",
+                "translit": "sham sun",
+                "caption": "2 beats"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tanween",
+        "note": "A final n sound, never a letter",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TWO ḌAMMAHS",
+                "kicker": "-un",
+                "ar": "قَلَمٌ",
+                "translit": "qa la mun"
+              },
+              {
+                "title": "TWO FATḤAHS",
+                "kicker": "-an",
+                "ar": "قَلَمًا",
+                "translit": "qa la man",
+                "note": "Often with an extra alif (Chapter 4)."
+              },
+              {
+                "title": "TWO KASRAHS",
+                "kicker": "-in",
+                "ar": "قَلَمٍ",
+                "translit": "qa la min"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Shaddah",
+        "note": "Counted as two letters",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "AT THE END",
+                "kicker": "pause and push",
+                "ar": "قِطٌّ",
+                "translit": "qiṭ ṭun",
+                "caption": "ṭ closes, ṭ opens"
+              },
+              {
+                "title": "IN THE MIDDLE",
+                "kicker": "splits the word",
+                "ar": "مُعَلِّمٌ",
+                "translit": "mu ʿal li mun",
+                "caption": "ʿal | li"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Reading order",
+        "note": "Always the same",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Look",
+                "text": "Note the mark on each letter, from the right."
+              },
+              {
+                "title": "Group",
+                "text": "Vowel starts a beat; sukuun joins the one before."
+              },
+              {
+                "title": "Say",
+                "text": "Letter, doubling, vowel, then final n. Run it smoothly."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Avoid this mistake:",
+            "text": "Reading بَ as \"ab\", or لِّ as \"li l\". The consonant always comes first, then the doubling, then the vowel."
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Practice drills.",
+    "exerciseIntro": "Six short drills you can do from the lesson, with no extra material.",
+    "exerciseTips": [
+      {
+        "title": "Say it aloud",
+        "text": "Speak every answer before checking it with Listen."
+      },
+      {
+        "title": "Go slowly first",
+        "text": "Beat by beat is faster in the long run than guessing."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Name each mark and its sound",
+        "method": "Take a letter wearing a mark. Say the **name** (fatḥah, ḍammah, kasrah), then the **consonant + vowel** together. Check it against Listen.",
+        "example": {
+          "ar": "بِ",
+          "translit": "bi",
+          "note": "kasrah, below the letter · i"
+        },
+        "contrast": {
+          "ar": "بَ",
+          "translit": "ba",
+          "note": "fatḥah, above the letter · a"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Cut a word into beats",
+        "method": "Go right to left. **Each vowel letter starts a beat.** A **sukuun** letter joins the beat before it. Write the beats with spaces, then say them.",
+        "example": {
+          "ar": "مَكْتَبٌ",
+          "translit": "mak ta bun",
+          "note": "3 beats · ك joins the first beat"
+        },
+        "contrast": {
+          "ar": "مَكَتَبٌ",
+          "translit": "ma ka ta bun",
+          "note": "No sukuun: 4 beats"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Find the sukuun",
+        "method": "Look for the small circle. Mark it. It ends a beat, so the letter before it plus the circle letter is one closed beat. **Add no vowel.**",
+        "example": {
+          "ar": "نَهْرٌ",
+          "translit": "nah run",
+          "note": "YES · ه has a sukuun"
+        },
+        "contrast": {
+          "ar": "جَمَلٌ",
+          "translit": "ja ma lun",
+          "note": "NO · every letter has a vowel"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Read the tanween ending",
+        "method": "Look at the **last letter**. Two ḍammahs = **un**, two fatḥahs = **an**, two kasrahs = **in**. Always say the **n**.",
+        "example": {
+          "ar": "قَلَمٍ",
+          "translit": "qa la min",
+          "note": "two kasrahs · -in"
+        },
+        "contrast": {
+          "ar": "قَلَمًا",
+          "translit": "qa la man",
+          "note": "two fatḥahs · -an"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Spot and say the shaddah",
+        "method": "Find the doubled letter. Say it **twice**: first closing the beat before, then opening the next with its vowel. **Pause, then push.**",
+        "example": {
+          "ar": "دُبٌّ",
+          "translit": "dub bun",
+          "note": "ب twice · 2 beats"
+        },
+        "contrast": {
+          "ar": "دُبٌ",
+          "translit": "du bun",
+          "note": "No shaddah: wrong reading"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Write it from the sound",
+        "method": "Cover the Arabic and say a transliteration. Write the word in Arabic with **every mark**, then check it. Start with the consonants, add the marks last.",
+        "example": {
+          "ar": "سُلَّمٌ",
+          "translit": "sul la mun",
+          "note": "ladder · ل with shaddah + fatḥah"
+        }
+      }
+    ],
+    "exerciseFooter": "If a word feels hard, stop and cut it into beats. Almost every problem in this chapter is a grouping problem, not a sound problem."
+  },
+  "cards": [
+    {
+      "id": "ch02-c001",
+      "front": {
+        "ar": "بَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ba -- fatḥah: a small slanted stroke above the letter gives a short a"
+      },
+      "translit": "ba",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c002",
+      "front": {
+        "ar": "بُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bu -- ḍammah: a small curl above the letter gives a short u"
+      },
+      "translit": "bu",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c003",
+      "front": {
+        "ar": "بِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bi -- kasrah: a small slanted stroke below the letter gives a short i"
+      },
+      "translit": "bi",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c004",
+      "front": {
+        "ar": "",
+        "en": "Fatḥah: where is it written and what sound does it give?"
+      },
+      "back": {
+        "ar": "بَ",
+        "en": "A short slanted stroke above the letter. It gives a short a, as in \"cat\"."
+      },
+      "translit": "ba",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c005",
+      "front": {
+        "ar": "",
+        "en": "Ḍammah: where is it written and what sound does it give?"
+      },
+      "back": {
+        "ar": "بُ",
+        "en": "A small curl above the letter. It gives a short u, as in \"put\"."
+      },
+      "translit": "bu",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c006",
+      "front": {
+        "ar": "",
+        "en": "Kasrah: where is it written and what sound does it give?"
+      },
+      "back": {
+        "ar": "بِ",
+        "en": "A short slanted stroke below the letter. It gives a short i, as in \"sit\"."
+      },
+      "translit": "bi",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c007",
+      "front": {
+        "ar": "سَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sa -- fatḥah: consonant s, then short a"
+      },
+      "translit": "sa",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c008",
+      "front": {
+        "ar": "دُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "du -- ḍammah: consonant d, then short u"
+      },
+      "translit": "du",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c009",
+      "front": {
+        "ar": "رِ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ri -- kasrah: consonant r, then short i"
+      },
+      "translit": "ri",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c010",
+      "front": {
+        "ar": "قَ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa -- fatḥah on ق: a short a, usually a little deeper than in sa"
+      },
+      "translit": "qa",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c011",
+      "front": {
+        "ar": "مُ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu -- ḍammah: consonant m, then short u"
+      },
+      "translit": "mu",
+      "tags": [
+        "short-vowel"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c012",
+      "front": {
+        "ar": "",
+        "en": "In بَ, which comes first in sound: the consonant or the vowel?"
+      },
+      "back": {
+        "ar": "بَ",
+        "en": "The consonant. b, then a: ba, never ab. The mark finishes the letter it sits on."
+      },
+      "translit": "ba",
+      "tags": [
+        "short-vowel",
+        "common-mistake"
+      ],
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-c013",
+      "front": {
+        "ar": "",
+        "en": "Sukuun: what does it look like and what does it do?"
+      },
+      "back": {
+        "ar": "مَنْ",
+        "en": "A small circle above the letter. The consonant has no vowel after it: it closes the beat, as in man."
+      },
+      "translit": "man",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c014",
+      "front": {
+        "ar": "مَنْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "man -- who"
+      },
+      "translit": "man",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c015",
+      "front": {
+        "ar": "كَمْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "kam -- how many, how much"
+      },
+      "translit": "kam",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c016",
+      "front": {
+        "ar": "هَلْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hal -- a word that starts a yes/no question"
+      },
+      "translit": "hal",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c017",
+      "front": {
+        "ar": "مِنْ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "min -- from"
+      },
+      "translit": "min",
+      "tags": [
+        "sukuun"
+      ],
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-c018",
+      "front": {
+        "ar": "",
+        "en": "What is a closed syllable (beat)?"
+      },
+      "back": {
+        "ar": "كَلْ",
+        "en": "A consonant, a vowel, then one more consonant that wears a sukuun: man, kal, mak, sham."
+      },
+      "translit": "kal",
+      "tags": [
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c019",
+      "front": {
+        "ar": "",
+        "en": "Where does a letter with a sukuun go when you cut a word into beats?"
+      },
+      "back": {
+        "ar": "شَمْسٌ",
+        "en": "It stays with the beat before it: sham sun, not sha msun."
+      },
+      "translit": "sham sun",
+      "tags": [
+        "syllable",
+        "common-mistake"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c020",
+      "front": {
+        "ar": "قَلَمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa la mun -- pen"
+      },
+      "translit": "qa la mun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c021",
+      "front": {
+        "ar": "وَلَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dun -- boy"
+      },
+      "translit": "wa la dun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c022",
+      "front": {
+        "ar": "شَمْسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sham sun -- sun"
+      },
+      "translit": "sham sun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c023",
+      "front": {
+        "ar": "قَمَرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qa ma run -- moon"
+      },
+      "translit": "qa ma run",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c024",
+      "front": {
+        "ar": "جَمَلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ja ma lun -- camel"
+      },
+      "translit": "ja ma lun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c025",
+      "front": {
+        "ar": "نَهْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "nah run -- river"
+      },
+      "translit": "nah run",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c026",
+      "front": {
+        "ar": "كَلْبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "kal bun -- dog"
+      },
+      "translit": "kal bun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c027",
+      "front": {
+        "ar": "مَكْتَبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mak ta bun -- desk, office"
+      },
+      "translit": "mak ta bun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c028",
+      "front": {
+        "ar": "مَسْجِدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mas ji dun -- mosque"
+      },
+      "translit": "mas ji dun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c029",
+      "front": {
+        "ar": "خُبْزٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "khub zun -- bread"
+      },
+      "translit": "khub zun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c030",
+      "front": {
+        "ar": "ذَهَبٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dha ha bun -- gold"
+      },
+      "translit": "dha ha bun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c031",
+      "front": {
+        "ar": "بِنْتٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "bin tun -- girl"
+      },
+      "translit": "bin tun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-c032",
+      "front": {
+        "ar": "",
+        "en": "Tanween: what does it add, and where?"
+      },
+      "back": {
+        "ar": "قَلَمٌ",
+        "en": "A short n sound after the vowel, on the last letter of a word. It is never written as a separate letter nuun."
+      },
+      "translit": "qa la mun",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c033",
+      "front": {
+        "ar": "",
+        "en": "Two ḍammahs on the last letter: what is the ending?"
+      },
+      "back": {
+        "ar": "قَلَمٌ",
+        "en": "The ending is -un: qa la mun. Always say the n."
+      },
+      "translit": "qa la mun",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c034",
+      "front": {
+        "ar": "",
+        "en": "Two fatḥahs on the last letter (often with an extra alif): what is the ending?"
+      },
+      "back": {
+        "ar": "قَلَمًا",
+        "en": "The ending is -an: qa la man. The extra alif is explained in Chapter 4."
+      },
+      "translit": "qa la man",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c035",
+      "front": {
+        "ar": "",
+        "en": "Two kasrahs below the last letter: what is the ending?"
+      },
+      "back": {
+        "ar": "قَلَمٍ",
+        "en": "The ending is -in: qa la min."
+      },
+      "translit": "qa la min",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c036",
+      "front": {
+        "ar": "وَلَدًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "wa la dan -- boy, with the -an ending"
+      },
+      "translit": "wa la dan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c037",
+      "front": {
+        "ar": "فَمٍ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fa min -- mouth, with the -in ending"
+      },
+      "translit": "fa min",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-c038",
+      "front": {
+        "ar": "",
+        "en": "Shaddah: what does it look like and what does it do?"
+      },
+      "back": {
+        "ar": "قِطٌّ",
+        "en": "A small mark like a tiny w above a letter. The consonant is doubled: first copy closes a beat, second opens the next."
+      },
+      "translit": "qiṭ ṭun",
+      "tags": [
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c039",
+      "front": {
+        "ar": "",
+        "en": "What is the reading order for a letter with shaddah and a vowel?"
+      },
+      "back": {
+        "ar": "لِّ",
+        "en": "Consonant, then doubling, then vowel: لِّ is l li, never li l."
+      },
+      "translit": "l li",
+      "tags": [
+        "shaddah",
+        "common-mistake"
+      ],
+      "source": "lesson:stacking-marks"
+    },
+    {
+      "id": "ch02-c040",
+      "front": {
+        "ar": "قِطٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "qiṭ ṭun -- cat"
+      },
+      "translit": "qiṭ ṭun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c041",
+      "front": {
+        "ar": "دُبٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dub bun -- bear"
+      },
+      "translit": "dub bun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c042",
+      "front": {
+        "ar": "عَمٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ʿam mun -- paternal uncle"
+      },
+      "translit": "ʿam mun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c043",
+      "front": {
+        "ar": "جَدٌّ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "jad dun -- grandfather"
+      },
+      "translit": "jad dun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c044",
+      "front": {
+        "ar": "سُلَّمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "sul la mun -- ladder"
+      },
+      "translit": "sul la mun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c045",
+      "front": {
+        "ar": "مُعَلِّمٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu ʿal li mun -- teacher"
+      },
+      "translit": "mu ʿal li mun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c046",
+      "front": {
+        "ar": "مُدَرِّسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu dar ri sun -- instructor, teacher"
+      },
+      "translit": "mu dar ri sun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c047",
+      "front": {
+        "ar": "مُمَرِّضٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mu mar ri ḍun -- nurse"
+      },
+      "translit": "mu mar ri ḍun",
+      "tags": [
+        "word",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-c048",
+      "front": {
+        "ar": "رَجُلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ra ju lun -- man"
+      },
+      "translit": "ra ju lun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch02-c049",
+      "front": {
+        "ar": "طِفْلٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ṭif lun -- child"
+      },
+      "translit": "ṭif lun",
+      "tags": [
+        "word",
+        "syllable"
+      ],
+      "source": "lesson:put-it-together"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch02-q001",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "سِ"
+      },
+      "options": [
+        {
+          "en": "sa"
+        },
+        {
+          "en": "su"
+        },
+        {
+          "en": "si"
+        },
+        {
+          "en": "is"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The kasrah below the letter gives i, and the consonant comes first: s + i = si. \"is\" puts the vowel before the letter.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q002",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مُ"
+      },
+      "options": [
+        {
+          "en": "ma"
+        },
+        {
+          "en": "mi"
+        },
+        {
+          "en": "um"
+        },
+        {
+          "en": "mu"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The ḍammah gives u after the consonant: m + u = mu. \"um\" reverses the order.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q003",
+      "prompt": {
+        "en": "Which one is read \"ka\"?"
+      },
+      "options": [
+        {
+          "ar": "كُ"
+        },
+        {
+          "ar": "كِ"
+        },
+        {
+          "ar": "كَ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ka needs the fatḥah (a short stroke above). كُ is ku and كِ is ki.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q004",
+      "prompt": {
+        "en": "Which letter carries a kasrah?"
+      },
+      "options": [
+        {
+          "ar": "بَ"
+        },
+        {
+          "ar": "بُ"
+        },
+        {
+          "ar": "بِ"
+        },
+        {
+          "ar": "بْ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The kasrah is the short slanted stroke written below the letter. The others are fatḥah (above), ḍammah (curl) and sukuun (circle).",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q005",
+      "prompt": {
+        "en": "What is the correct order of sounds in رِ?",
+        "ar": "رِ"
+      },
+      "options": [
+        {
+          "en": "r, then i (ri)"
+        },
+        {
+          "en": "i, then r (ir)"
+        },
+        {
+          "en": "i only"
+        },
+        {
+          "en": "r only"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The consonant always comes first, then the vowel: ri. Reading the vowel first (ir) is the most common beginner mistake.",
+      "source": "lesson:three-short-vowels"
+    },
+    {
+      "id": "ch02-q006",
+      "prompt": {
+        "en": "What does a small circle above a letter tell you?"
+      },
+      "options": [
+        {
+          "en": "The vowel is long"
+        },
+        {
+          "en": "The consonant has no vowel after it"
+        },
+        {
+          "en": "The consonant is doubled"
+        },
+        {
+          "en": "An n sound is added"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The circle is the sukuun: say the consonant and stop. A doubled consonant is a shaddah, and an added n is tanween.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q007",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مَنْ"
+      },
+      "options": [
+        {
+          "en": "mana"
+        },
+        {
+          "en": "man"
+        },
+        {
+          "en": "min"
+        },
+        {
+          "en": "ma"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The sukuun on ن means no vowel after it: m + a, then n = man. \"mana\" adds a vowel that is not there.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q008",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "هَلْ"
+      },
+      "options": [
+        {
+          "en": "lah"
+        },
+        {
+          "en": "hul"
+        },
+        {
+          "en": "hal"
+        },
+        {
+          "en": "ha la"
+        }
+      ],
+      "correct": 2,
+      "explanation": "h + a, then l with sukuun = hal. \"lah\" reads the word from left to right: Arabic goes right to left.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q009",
+      "prompt": {
+        "en": "Which one is read \"kam\"?"
+      },
+      "options": [
+        {
+          "ar": "كُمْ"
+        },
+        {
+          "ar": "كِمْ"
+        },
+        {
+          "ar": "كَمْ"
+        },
+        {
+          "ar": "كَمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "kam is كَمْ: fatḥah on ك and a sukuun on م. كَمٌ would be ka mun, with tanween.",
+      "source": "lesson:sukuun"
+    },
+    {
+      "id": "ch02-q010",
+      "prompt": {
+        "en": "How many beats (syllables) does قَلَمٌ have?",
+        "ar": "قَلَمٌ"
+      },
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "3"
+        },
+        {
+          "en": "4"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Every letter has a vowel mark, so each starts a beat: qa | la | mun = 3.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q011",
+      "prompt": {
+        "en": "Which is the correct way to cut شَمْسٌ into beats?",
+        "ar": "شَمْسٌ"
+      },
+      "options": [
+        {
+          "en": "sha msun"
+        },
+        {
+          "en": "sham sun"
+        },
+        {
+          "en": "sh am sun"
+        },
+        {
+          "en": "sha mu sun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The م has a sukuun, so it stays with the beat before it: sham | sun.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q012",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مَكْتَبٌ"
+      },
+      "options": [
+        {
+          "en": "ma ka ta bun"
+        },
+        {
+          "en": "ma kat bun"
+        },
+        {
+          "en": "mak ta bun"
+        },
+        {
+          "en": "mak ta bin"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The sukuun on ك closes the first beat (mak). Then ta, then bun with the n of tanween.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q013",
+      "prompt": {
+        "en": "Three of these words have no sukuun. Which one has a sukuun?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "وَلَدٌ"
+        },
+        {
+          "ar": "نَهْرٌ"
+        },
+        {
+          "ar": "جَمَلٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "نَهْرٌ has a sukuun on ه (nah run). The other three give a vowel to every letter: qa la mun, wa la dun, ja ma lun.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q014",
+      "prompt": {
+        "en": "Which one is read \"kal bun\"?"
+      },
+      "options": [
+        {
+          "ar": "كَلَبٌ"
+        },
+        {
+          "ar": "كَلْبٌ"
+        },
+        {
+          "ar": "كُلْبٌ"
+        },
+        {
+          "ar": "كَلْبٍ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "kal bun needs fatḥah on ك, a sukuun on ل and ḍammah tanween. كَلَبٌ has no sukuun (ka la bun); كُلْبٌ has the wrong vowel; كَلْبٍ ends in -in.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q015",
+      "prompt": {
+        "en": "Which one is read \"ja ma lun\"?"
+      },
+      "options": [
+        {
+          "ar": "جَمْلٌ"
+        },
+        {
+          "ar": "جُمَلٌ"
+        },
+        {
+          "ar": "جَمَلٍ"
+        },
+        {
+          "ar": "جَمَلٌ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ja ma lun has three open beats and ends in ḍammah tanween. جَمْلٌ has a sukuun (jam lun), جُمَلٌ starts with u, and جَمَلٍ ends in -in.",
+      "source": "lesson:syllables"
+    },
+    {
+      "id": "ch02-q016",
+      "prompt": {
+        "en": "How does this word end?",
+        "ar": "قَلَمٌ"
+      },
+      "options": [
+        {
+          "en": "-un"
+        },
+        {
+          "en": "-an"
+        },
+        {
+          "en": "-in"
+        },
+        {
+          "en": "-u"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Two ḍammahs give -un: the vowel u plus a short n. The n is always pronounced.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q017",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "قَلَمٍ"
+      },
+      "options": [
+        {
+          "en": "qa la mun"
+        },
+        {
+          "en": "qa la man"
+        },
+        {
+          "en": "qa la min"
+        },
+        {
+          "en": "qa la mi"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Two kasrahs below the last letter give -in. \"mi\" drops the n.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q018",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "وَلَدًا"
+      },
+      "options": [
+        {
+          "en": "wa la dun"
+        },
+        {
+          "en": "wa la din"
+        },
+        {
+          "en": "wa la dan"
+        },
+        {
+          "en": "wa la da"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Two fatḥahs give -an. The alif after the last letter is very common with this ending; the word just ends in -an (Chapter 4 explains the alif).",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q019",
+      "prompt": {
+        "en": "What does tanween add at the end of a word?"
+      },
+      "options": [
+        {
+          "en": "A short n sound after the vowel"
+        },
+        {
+          "en": "A long vowel"
+        },
+        {
+          "en": "A doubled consonant"
+        },
+        {
+          "en": "A silent stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween adds an n sound after the vowel: un, an or in.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q020",
+      "prompt": {
+        "en": "Is the n of tanween written as a separate letter nuun?"
+      },
+      "options": [
+        {
+          "en": "No: it is only in the sound, shown by the doubled mark"
+        },
+        {
+          "en": "Yes: a nuun is written after the word"
+        },
+        {
+          "en": "Yes, but only with two fatḥahs"
+        },
+        {
+          "en": "No: and it is not pronounced either"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The n is only in the sound; the doubled mark tells you to say it. It is never a separate letter.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q021",
+      "prompt": {
+        "en": "Which of these words does NOT end in tanween?"
+      },
+      "options": [
+        {
+          "ar": "قَلَمٌ"
+        },
+        {
+          "ar": "وَلَدًا"
+        },
+        {
+          "ar": "فَمٍ"
+        },
+        {
+          "ar": "كَمْ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "كَمْ ends in a sukuun (kam). The other three end in two ḍammahs, two fatḥahs and two kasrahs.",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q022",
+      "prompt": {
+        "en": "Which one is read \"fa min\"?"
+      },
+      "options": [
+        {
+          "ar": "فَمٌ"
+        },
+        {
+          "ar": "فَمًا"
+        },
+        {
+          "ar": "فَمٍ"
+        },
+        {
+          "ar": "فِمٍ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "fa min needs two kasrahs under the last letter. فَمٌ is fa mun, فَمًا is fa man, and فِمٍ has kasrah on the first letter (fi min).",
+      "source": "lesson:tanween"
+    },
+    {
+      "id": "ch02-q023",
+      "prompt": {
+        "en": "What does the shaddah tell you?"
+      },
+      "options": [
+        {
+          "en": "The consonant is doubled"
+        },
+        {
+          "en": "The vowel is long"
+        },
+        {
+          "en": "There is no vowel"
+        },
+        {
+          "en": "An n sound is added"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The shaddah counts the consonant twice: the first copy closes a beat and the second opens the next.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q024",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "قِطٌّ"
+      },
+      "options": [
+        {
+          "en": "qi ṭun"
+        },
+        {
+          "en": "qiṭ ṭun"
+        },
+        {
+          "en": "qiṭ ṭan"
+        },
+        {
+          "en": "qi ṭu ṭun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The ط is doubled: qiṭ closes the first beat and ṭun opens the second, with -un from the tanween.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q025",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "دُبٌّ"
+      },
+      "options": [
+        {
+          "en": "du bun"
+        },
+        {
+          "en": "dub dun"
+        },
+        {
+          "en": "dub bun"
+        },
+        {
+          "en": "du bbun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The ب is doubled, so you get dub | bun. \"du bun\" skips the doubling.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q026",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مُعَلِّمٌ"
+      },
+      "options": [
+        {
+          "en": "mu ʿa li mun"
+        },
+        {
+          "en": "mu ʿal li mun"
+        },
+        {
+          "en": "mu ʿal mun"
+        },
+        {
+          "en": "mu ʿa lil mun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The ل is doubled: ʿal closes a beat, li opens the next. That makes four beats: mu | ʿal | li | mun.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q027",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مُدَرِّسٌ"
+      },
+      "options": [
+        {
+          "en": "mu da ri sun"
+        },
+        {
+          "en": "mud dar sun"
+        },
+        {
+          "en": "mu dar ris un"
+        },
+        {
+          "en": "mu dar ri sun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The ر is doubled: dar | ri. Four beats in all: mu | dar | ri | sun.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q028",
+      "prompt": {
+        "en": "Which one is read \"sul la mun\"?"
+      },
+      "options": [
+        {
+          "ar": "سُلَمٌ"
+        },
+        {
+          "ar": "سُلْمٌ"
+        },
+        {
+          "ar": "سُلَّمٌ"
+        },
+        {
+          "ar": "سَلَّمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "sul la mun needs ḍammah on س, then ل with shaddah and fatḥah. سُلَمٌ has no doubling, سُلْمٌ has a sukuun instead, and سَلَّمٌ starts with a.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q029",
+      "prompt": {
+        "en": "Which one is read \"jad dun\"?"
+      },
+      "options": [
+        {
+          "ar": "جَدٌ"
+        },
+        {
+          "ar": "جَدٌّ"
+        },
+        {
+          "ar": "جُدٌّ"
+        },
+        {
+          "ar": "جِدٌّ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "jad dun is جَدٌّ: fatḥah on ج, then د with shaddah and tanween. جَدٌ has no shaddah and would be ja dun; the others change the first vowel.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q030",
+      "prompt": {
+        "en": "Where is a kasrah written on a letter that also has a shaddah?"
+      },
+      "options": [
+        {
+          "en": "Below the letter"
+        },
+        {
+          "en": "Above the shaddah"
+        },
+        {
+          "en": "Inside the shaddah"
+        },
+        {
+          "en": "Before the letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The shaddah goes on top, a fatḥah or ḍammah above it, and a kasrah below the letter. In sound the order is still consonant, doubling, vowel.",
+      "source": "lesson:stacking-marks"
+    },
+    {
+      "id": "ch02-q031",
+      "prompt": {
+        "en": "A learner reads لِّ as \"li l\". What is wrong?",
+        "ar": "لِّ"
+      },
+      "options": [
+        {
+          "en": "Nothing, that is correct"
+        },
+        {
+          "en": "The doubling must come first: l li"
+        },
+        {
+          "en": "The vowel should be a"
+        },
+        {
+          "en": "It should be read with no doubling"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The order is always consonant, doubling, then vowel: l li. \"li l\" puts the vowel before the doubling.",
+      "source": "lesson:stacking-marks"
+    },
+    {
+      "id": "ch02-q032",
+      "prompt": {
+        "en": "Which word contains a doubled consonant?"
+      },
+      "options": [
+        {
+          "ar": "مَكْتَبٌ"
+        },
+        {
+          "ar": "شَمْسٌ"
+        },
+        {
+          "ar": "مُعَلِّمٌ"
+        },
+        {
+          "ar": "قَلَمٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Only مُعَلِّمٌ has a shaddah (on ل). The others have a sukuun or no extra mark.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch02-q033",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بِنْتٌ"
+      },
+      "options": [
+        {
+          "en": "bi ni tun"
+        },
+        {
+          "en": "bin tun"
+        },
+        {
+          "en": "bin tin"
+        },
+        {
+          "en": "bi na tun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ب has a kasrah, ن has a sukuun, ت has ḍammah tanween: bin | tun, girl.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch02-q034",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "طِفْلٌ"
+      },
+      "options": [
+        {
+          "en": "ṭi fa lun"
+        },
+        {
+          "en": "ṭif lin"
+        },
+        {
+          "en": "ṭif lun"
+        },
+        {
+          "en": "ṭi fil un"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ط has a kasrah, ف has a sukuun, and ل has ḍammah tanween: ṭif | lun, child.",
+      "source": "lesson:put-it-together"
+    }
+  ]
+}

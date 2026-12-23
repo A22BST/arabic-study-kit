@@ -1,0 +1,2603 @@
+{
+  "chapter": 4,
+  "title": "Special Letters and Hamzah",
+  "sheet": {
+    "title": "Special letters, made simple.",
+    "subtitle": "Hamzah and its seats, alif maddah, taa marbuuṭah, alif maqṣuurah and tanween fatḥah",
+    "coreIdea": "Five shapes need a second look. Say the **catch** for ء, let the **strongest vowel** choose the seat, and **count the dots** to tell ت ة ه and ى ي apart.",
+    "coreIdeaNote": "A seat letter is never read: only the hamzah and its vowel are heard.",
+    "sections": [
+      {
+        "heading": "Hamzah and its seats",
+        "note": "ʔ = a quick stop in the throat",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Shape",
+              "Seat",
+              "Example",
+              "Read"
+            ],
+            "rows": [
+              [
+                "ء",
+                "on the line",
+                "مَاءٌ",
+                "maa ʔun"
+              ],
+              [
+                "أ",
+                "alif, sign above",
+                "أَخٌ",
+                "ʔa khun"
+              ],
+              [
+                "إ",
+                "alif, sign below",
+                "إِنْسَانٌ",
+                "ʔin saa nun"
+              ],
+              [
+                "ؤ",
+                "waaw",
+                "سُؤَالٌ",
+                "su ʔaa lun"
+              ],
+              [
+                "ئ",
+                "yaaʔ, no dots",
+                "بِئْرٌ",
+                "biʔ run"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      },
+      {
+        "heading": "Pick the seat",
+        "note": "reading aid: kasrah > ḍammah > fatḥah",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Compare",
+                "text": "Vowel on the hamzah and vowel before it. A sukuun counts for nothing."
+              },
+              {
+                "title": "Rank",
+                "text": "Kasrah is strongest, then ḍammah, then fatḥah."
+              },
+              {
+                "title": "Seat",
+                "text": "Kasrah -> ئ. Ḍammah -> ؤ. Fatḥah -> أ."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Alif maddah and tanween alif",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALIF MADDAH",
+                "kicker": "آ = ʔ + aa",
+                "ar": "آخِرٌ",
+                "translit": "ʔaa khi run"
+              },
+              {
+                "title": "TANWEEN FATḤAH",
+                "kicker": "ـًا = an, alif silent",
+                "ar": "بَيْتًا",
+                "translit": "bay tan"
+              },
+              {
+                "title": "AFTER ة",
+                "kicker": "ـةً = tan, no alif",
+                "ar": "شَجَرَةً",
+                "translit": "sha ja ra tan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Count the dots",
+        "note": "dots first, then the sound",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Letter",
+              "Dots",
+              "Sound",
+              "Example"
+            ],
+            "rows": [
+              [
+                "ت",
+                "two above",
+                "t",
+                "تَمْرٌ tam run"
+              ],
+              [
+                "ة",
+                "two above, word end only",
+                "t + ending",
+                "تَمْرَةٌ tam ra tun"
+              ],
+              [
+                "ه",
+                "none",
+                "h",
+                "نَهْرٌ nah run"
+              ],
+              [
+                "ي",
+                "two below",
+                "ii",
+                "فِي fii"
+              ],
+              [
+                "ى",
+                "none, word end only",
+                "aa",
+                "عَلَى ʿa laa"
+              ]
+            ],
+            "compact": true
+          }
+        ]
+      }
+    ],
+    "exerciseTitle": "Practice drills.",
+    "exerciseIntro": "Seven short drills. Use the words in the lesson, or any Arabic text with full vowel marks.",
+    "exerciseTips": [
+      {
+        "title": "Say the catch",
+        "text": "Begin every hamzah with a tiny stop in the throat."
+      },
+      {
+        "title": "Count, then read",
+        "text": "Check the dots first, then name the letter, then say the sound."
+      },
+      {
+        "title": "Use Listen",
+        "text": "Compare your reading with the audio before you move on."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "task": "Name the hamzah seat",
+        "method": "Find each hamzah. Decide: on the line, alif, waaw or yaaʔ seat? Then read the word with a tiny stop at the ʔ.",
+        "example": {
+          "ar": "سُؤَالٌ",
+          "translit": "su ʔaa lun",
+          "note": "ؤ is a waaw seat: su, stop, aa, lun"
+        },
+        "contrast": {
+          "ar": "مَاءٌ",
+          "translit": "maa ʔun",
+          "note": "on the line, no seat"
+        }
+      },
+      {
+        "exercise": 2,
+        "task": "Predict the seat",
+        "method": "Write the vowel on the hamzah and the vowel on the letter before it. The strongest wins: kasrah, then ḍammah, then fatḥah. A sukuun counts for nothing.",
+        "example": {
+          "ar": "رَئِيسٌ",
+          "translit": "ra ʔii sun",
+          "note": "kasrah beats fatḥah: yaaʔ seat ئ"
+        },
+        "contrast": {
+          "ar": "فُؤَادٌ",
+          "translit": "fu ʔaa dun",
+          "note": "ḍammah beats fatḥah: waaw seat ؤ"
+        }
+      },
+      {
+        "exercise": 3,
+        "task": "Read the alif maddah",
+        "method": "Look for the wavy dash on an alif. Say the catch, then hold the aa for two beats.",
+        "example": {
+          "ar": "آلَةٌ",
+          "translit": "ʔaa la tun",
+          "note": "ʔ + aa: two beats"
+        },
+        "contrast": {
+          "ar": "أَخٌ",
+          "translit": "ʔa khun",
+          "note": "plain أَ: one beat after the catch"
+        }
+      },
+      {
+        "exercise": 4,
+        "task": "Count the dots",
+        "method": "Two dots above or none? A round haaʔ-shaped body at the end of the word? Then it is ة. Otherwise it is ت (two dots) or ه (none).",
+        "example": {
+          "ar": "تَمْرَةٌ",
+          "translit": "tam ra tun",
+          "note": "ة at the end: t + the ending"
+        },
+        "contrast": {
+          "ar": "تَمْرٌ",
+          "translit": "tam run",
+          "note": "plain ت: no marbuuṭah"
+        }
+      },
+      {
+        "exercise": 5,
+        "task": "Final ى or ي?",
+        "method": "Look under the last letter. Two dots below means ii. No dots, with a fatḥah before it, means aa.",
+        "example": {
+          "ar": "عَلَى",
+          "translit": "ʿa laa",
+          "note": "no dots: aa"
+        },
+        "contrast": {
+          "ar": "فِي",
+          "translit": "fii",
+          "note": "two dots below: ii"
+        }
+      },
+      {
+        "exercise": 6,
+        "task": "Read tanween fatḥah",
+        "method": "Read the letter plus ً as -an. The alif after it is silent. After ة, or a hamzah on the line after a long aa, there is no alif.",
+        "example": {
+          "ar": "بَيْتًا",
+          "translit": "bay tan",
+          "note": "bay + tan, the alif is silent"
+        },
+        "contrast": {
+          "ar": "شَجَرَةً",
+          "translit": "sha ja ra tan",
+          "note": "ة takes ً without an alif"
+        }
+      },
+      {
+        "exercise": 7,
+        "task": "Read whole words",
+        "method": "Name each special shape in the word first. Then read it syllable by syllable, saying every ʔ and every t.",
+        "example": {
+          "ar": "فَاكِهَةٌ",
+          "translit": "faa ki ha tun",
+          "note": "ه inside, ة at the end"
+        },
+        "contrast": {
+          "ar": "مِرْآةٌ",
+          "translit": "mir ʔaa tun",
+          "note": "آ = ʔaa, ة = tun"
+        }
+      }
+    ],
+    "exerciseFooter": "Recognition comes from repetition: shapes and dots first, sounds second."
+  },
+  "lesson": {
+    "intro": "After this chapter you will recognise the five special shapes that make beginners hesitate: hamzah with its seats, alif maddah, taa marbuuṭah, alif maqṣuurah, and the alif that carries tanween fatḥah. You will read each one correctly and tell the look-alikes apart by counting dots.",
+    "sections": [
+      {
+        "id": "hamzah-sound",
+        "heading": "Hamzah: the catch in the throat",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The **hamzah** (ء) is a full consonant, and it is the one sound in this course that English hides from you. It is a tiny stop in the throat: your vocal cords close for an instant and then let go. You already make it. Say 'uh-oh' slowly and notice the small break between the two halves; that break is a hamzah. Some accents use it in the middle of 'button', and most speakers use it without noticing at the start of an emphatic 'Out!' or 'Apple!'."
+          },
+          {
+            "type": "text",
+            "text": "In the reading help of this course the hamzah is written **ʔ**. Keep it light and quick, like a tiny hiccup rather than a cough. It is not the deep squeeze of ʿayn (ع) and not the breathy h of haaʔ (ه). One habit will save you many mistakes: an Arabic word in this chapter that sounds as if it begins with a vowel really begins with a hamzah, so أَخٌ is ʔa khun (brother), never just 'a khun'."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "START OF A WORD",
+                "ar": "أَخٌ",
+                "translit": "ʔa khun",
+                "caption": "brother",
+                "kicker": "ʔ + a"
+              },
+              {
+                "title": "MIDDLE OF A WORD",
+                "ar": "سُؤَالٌ",
+                "translit": "su ʔaa lun",
+                "caption": "question",
+                "kicker": "su + ʔ + aa"
+              },
+              {
+                "title": "END OF A WORD",
+                "ar": "مَاءٌ",
+                "translit": "maa ʔun",
+                "caption": "water",
+                "kicker": "aa + ʔ"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Because the hamzah is a consonant, it carries its own vowel or sukuun like any other letter. In أَخٌ it has a fatḥah (ʔa), in سُؤَالٌ it has a fatḥah too (ʔaa, stretched by the alif after it), and in مَاءٌ it carries the tanween ḍammah, so the word ends in ʔun."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Gliding over the hamzah. سُؤَالٌ is su-ʔaa-lun with a tiny stop after su, not 'swaa-lun' and not 'su-aa-lun' run together. Tap Listen and copy the stop."
+          }
+        ]
+      },
+      {
+        "id": "hamzah-seats",
+        "heading": "Hamzah on the line and on seats",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The hamzah is drawn as a small **ء**. In the middle or at the start of a word it often sits on a **seat**: a carrier letter that gives it something to stand on. The seat is an alif, a waaw, or a yaaʔ drawn without its dots. When there is no seat, the hamzah stands alone **on the line**, like any other small letter."
+          },
+          {
+            "type": "text",
+            "text": "The seat is only a place to sit. It is **not read** as its own sound: you hear the hamzah and its vowel, nothing more. Here are all five shapes."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Shape",
+              "What it is",
+              "Example",
+              "Read",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "ء",
+                "hamzah on the line, no seat",
+                "مَاءٌ",
+                "maa ʔun",
+                "water"
+              ],
+              [
+                "أ",
+                "hamzah on alif, sign above",
+                "أَخٌ",
+                "ʔa khun",
+                "brother"
+              ],
+              [
+                "إ",
+                "hamzah on alif, sign below",
+                "إِنْسَانٌ",
+                "ʔin saa nun",
+                "human being"
+              ],
+              [
+                "ؤ",
+                "hamzah on a waaw seat",
+                "سُؤَالٌ",
+                "su ʔaa lun",
+                "question"
+              ],
+              [
+                "ئ",
+                "hamzah on a yaaʔ seat (no dots)",
+                "بِئْرٌ",
+                "biʔ run",
+                "well"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "At the start of a word the seat is always an alif. The hamzah sign sits above the alif when the hamzah has fatḥah or ḍammah (أَ and أُ), and below it, together with the kasrah, when the hamzah has kasrah (إِ)."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FATḤAH",
+                "ar": "أَسَدٌ",
+                "translit": "ʔa sa dun",
+                "caption": "lion",
+                "kicker": "أَ = ʔa"
+              },
+              {
+                "title": "ḌAMMAH",
+                "ar": "أُذُنٌ",
+                "translit": "ʔu dhu nun",
+                "caption": "ear",
+                "kicker": "أُ = ʔu"
+              },
+              {
+                "title": "KASRAH",
+                "ar": "إِبْرِيقٌ",
+                "translit": "ʔib rii qun",
+                "caption": "jug",
+                "kicker": "إِ = ʔi"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading the seat as a vowel. In سُؤَالٌ the ؤ is not a long uu, and in بِئْرٌ the ئ is not a long ii. The seat is silent; only the ʔ and its own vowel are heard."
+          }
+        ]
+      },
+      {
+        "id": "choose-seat",
+        "heading": "A shortcut for recognising the seat",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Inside a word the seat is not random. You do not need the full spelling rules to read, but a simple **reading aid** helps your eye recognise the pattern and see why a hamzah sits where it does. It uses the two vowels around the hamzah."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Look at two vowels",
+                "text": "The vowel on the hamzah, and the vowel on the letter just before it. A sukuun counts as nothing."
+              },
+              {
+                "title": "Find the strongest",
+                "text": "Kasrah (i) is the strongest, then ḍammah (u), then fatḥah (a)."
+              },
+              {
+                "title": "Pick the seat",
+                "text": "Kasrah -> yaaʔ seat ئ. Ḍammah -> waaw seat ؤ. Fatḥah -> alif seat أ."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Word",
+              "On the hamzah",
+              "On the letter before",
+              "Strongest",
+              "Seat",
+              "Read"
+            ],
+            "rows": [
+              [
+                "رَأْسٌ",
+                "sukuun",
+                "fatḥah",
+                "fatḥah",
+                "alif أ",
+                "raʔ sun"
+              ],
+              [
+                "بِئْرٌ",
+                "sukuun",
+                "kasrah",
+                "kasrah",
+                "yaaʔ ئ",
+                "biʔ run"
+              ],
+              [
+                "فُؤَادٌ",
+                "fatḥah",
+                "ḍammah",
+                "ḍammah",
+                "waaw ؤ",
+                "fu ʔaa dun"
+              ],
+              [
+                "رَئِيسٌ",
+                "kasrah",
+                "fatḥah",
+                "kasrah",
+                "yaaʔ ئ",
+                "ra ʔii sun"
+              ],
+              [
+                "مِئَةٌ",
+                "fatḥah",
+                "kasrah",
+                "kasrah",
+                "yaaʔ ئ",
+                "mi ʔa tun"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "Notice how a sukuun is ignored: in رَأْسٌ the hamzah has a sukuun, so the fatḥah on the letter before it decides, and the seat is an alif. In رَئِيسٌ and مِئَةٌ the kasrah wins over a fatḥah, wherever it stands, so both use the yaaʔ seat."
+          },
+          {
+            "type": "text",
+            "text": "There is one more pattern to recognise. At the very end of a word, after a long vowel or after a letter with a sukuun, the hamzah usually stands **on the line** with no seat."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AFTER LONG AA",
+                "ar": "مَاءٌ",
+                "translit": "maa ʔun",
+                "caption": "water",
+                "kicker": "aa + ʔ"
+              },
+              {
+                "title": "AFTER LONG UU",
+                "ar": "هُدُوءٌ",
+                "translit": "hu duu ʔun",
+                "caption": "calm, quiet",
+                "kicker": "uu + ʔ"
+              },
+              {
+                "title": "AFTER A SUKUUN",
+                "ar": "جُزْءٌ",
+                "translit": "juz ʔun",
+                "caption": "part",
+                "kicker": "z + ʔ"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "A reading aid, not the whole law:",
+            "text": "Written Arabic has more detailed hamzah rules and a few exceptions. For example, a hamzah with fatḥah right after a long aa stands on the line (قِرَاءَةٌ, qi raa ʔa tun), although a hamzah with kasrah in the same place sits on a yaaʔ (مَائِدَةٌ, maa ʔi da tun). Another exception: شَيْءٌ (shay ʔun, thing) has its hamzah on the line, but with tanween fatḥah it is written شَيْئًا (shay ʔan) with a yaaʔ seat. To read, you only need to recognise the shape and say ʔ."
+          }
+        ]
+      },
+      {
+        "id": "alif-maddah",
+        "heading": "Alif maddah آ",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Look at the first letter of آخِرٌ. It is an alif with a small wavy dash on top, the **maddah** (a word meaning 'stretching'). The shape **آ** is a short way of writing **hamzah with fatḥah, followed by a long aa**: ʔ + aa. Two sounds sit in one shape. Make the quick catch, then hold the aa for two beats."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AT THE START",
+                "ar": "آخِرٌ",
+                "translit": "ʔaa khi run",
+                "caption": "last",
+                "kicker": "آ = ʔaa"
+              },
+              {
+                "title": "AT THE START",
+                "ar": "آلَةٌ",
+                "translit": "ʔaa la tun",
+                "caption": "tool, machine",
+                "kicker": "آ = ʔaa"
+              },
+              {
+                "title": "IN THE MIDDLE",
+                "ar": "مِرْآةٌ",
+                "translit": "mir ʔaa tun",
+                "caption": "mirror",
+                "kicker": "آ = ʔaa",
+                "note": "The letter before it, ر, has a sukuun."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "A plain alif (ا) has no sign on it. The alif maddah always carries the wavy dash, and it needs no fatḥah on top because the maddah already supplies one. Do not confuse it with the shaddah: the shaddah looks like a small w and sits over a consonant to double it, while the maddah is a wavy dash and sits only on an alif."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading آ as a plain aa. آخِرٌ is ʔaa khi run, not 'aa khi run'. Start with the catch, then stretch."
+          }
+        ]
+      },
+      {
+        "id": "taa-marbuutah",
+        "heading": "Taa marbuuṭah ة and its look-alikes",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The letter **ة** is called **taa marbuuṭah**, 'the tied taa'. It looks like haaʔ (ه) with two dots on top, and it appears only at the very end of a word. It joins to the letter before it when that letter joins (شَجَرَةٌ), and stands apart after a letter that never joins forward, such as alif (مِشْكَاةٌ). You will meet it in many everyday words."
+          },
+          {
+            "type": "text",
+            "text": "When its ending is pronounced (ة carries a vowel or a tanween), it sounds like **t**. That is why شَجَرَةٌ is sha ja ra **t**un. When you stop speaking on such a word, the ending changes; Chapter 5 covers that. For now, read ة as t and finish the ending."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TREE",
+                "ar": "شَجَرَةٌ",
+                "translit": "sha ja ra tun",
+                "caption": "tree",
+                "kicker": "ـَةٌ = ra tun"
+              },
+              {
+                "title": "SCHOOL",
+                "ar": "مَدْرَسَةٌ",
+                "translit": "mad ra sa tun",
+                "caption": "school",
+                "kicker": "ـَةٌ = sa tun"
+              },
+              {
+                "title": "FRUIT",
+                "ar": "فَاكِهَةٌ",
+                "translit": "faa ki ha tun",
+                "caption": "fruit",
+                "kicker": "ه inside, ة at the end",
+                "note": "Two look-alikes in one word: ha, then tun."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Three letters look alike. Count the dots and look at where the letter stands:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Letter",
+              "Dots",
+              "Where it stands",
+              "Sound",
+              "Example",
+              "Read"
+            ],
+            "rows": [
+              [
+                "ت",
+                "two above",
+                "anywhere in a word",
+                "t",
+                "تَمْرٌ",
+                "tam run"
+              ],
+              [
+                "ة",
+                "two above, on a haaʔ-shaped body",
+                "only at the end of a word",
+                "t (with the ending)",
+                "تَمْرَةٌ",
+                "tam ra tun"
+              ],
+              [
+                "ه",
+                "none",
+                "anywhere in a word",
+                "h",
+                "نَهْرٌ",
+                "nah run"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Compare بَقَرٌ (ba qa run, cows) with بَقَرَةٌ (ba qa ra tun, a cow). The ة adds the extra sounds ra tun at the end, and you can see it before you read it: a round body with two dots, closing the word."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading ة as h, as in 'mad ra sa hun', or skipping it altogether. When an ending follows, the ة is a t. And do not treat a plain ت at the end of a word as a marbuuṭah: check the shape."
+          }
+        ]
+      },
+      {
+        "id": "alif-maqsuurah",
+        "heading": "Alif maqṣuurah ى versus yaaʔ ي",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Some words end in a shape that looks like a yaaʔ but has no dots: **ى**. It is called **alif maqṣuurah**, 'the shortened alif', and it sounds like a long **aa**, exactly like an alif. It is never read ii. It stands only at the end of a word, and the letter before it has a fatḥah."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TO",
+                "ar": "إِلَى",
+                "translit": "ʔi laa",
+                "caption": "to",
+                "kicker": "ـِلَى = laa"
+              },
+              {
+                "title": "ON",
+                "ar": "عَلَى",
+                "translit": "ʿa laa",
+                "caption": "on",
+                "kicker": "ـَلَى = laa"
+              },
+              {
+                "title": "WHEN",
+                "ar": "مَتَى",
+                "translit": "ma taa",
+                "caption": "when",
+                "kicker": "ـَتَى = taa"
+              },
+              {
+                "title": "A NAME",
+                "ar": "مُوسَى",
+                "translit": "muu saa",
+                "caption": "Musa (Moses), a name",
+                "kicker": "ـُوسَى = saa"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The real yaaʔ (ي) has two dots below it. At the end of a word it normally sounds ii after a kasrah. Use the dots as your test, and use the vowel before the letter as a second check:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Letter",
+              "Dots",
+              "Sound",
+              "Example",
+              "Read"
+            ],
+            "rows": [
+              [
+                "ى",
+                "none",
+                "aa (fatḥah before it)",
+                "عَلَى",
+                "ʿa laa"
+              ],
+              [
+                "ي",
+                "two below",
+                "ii (kasrah before it)",
+                "فِي",
+                "fii"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Good to know:",
+            "text": "Some printed texts, many of them Egyptian, leave the dots off a final yaaʔ. Then the vowel before it tells you: a kasrah before it means ii. Also keep ى apart from the hamzah seat ئ: the seat always carries a small hamzah, while ى carries nothing."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Reading the undotted ى as ii or as ya. If there are no dots and the letter before has a fatḥah, say aa: عَلَى is ʿa laa, not 'ʿa lii'."
+          }
+        ]
+      },
+      {
+        "id": "tanween-fathah",
+        "heading": "Tanween fatḥah and its alif",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "You already know tanween: a doubled vowel mark at the end of a word that sounds like an extra n. **Tanween fatḥah** (ً) sounds **an**. It is usually written together with an extra **alif** after the letter: بَيْتًا is bay tan (house; the 'bay' is like the 'bay' in 'bay window'). Depending on the font and printing style, the mark sits either on the letter before the alif (بَيْتًا) or on the alif itself (بَيْتاً). The sound is the same."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "WITH AN ALIF",
+                "ar": "بَيْتًا",
+                "translit": "bay tan",
+                "caption": "house",
+                "kicker": "ـًا = an"
+              },
+              {
+                "title": "WITH AN ALIF",
+                "ar": "بَابًا",
+                "translit": "baa ban",
+                "caption": "door",
+                "kicker": "ـًا = an"
+              },
+              {
+                "title": "THANK YOU",
+                "ar": "شُكْرًا",
+                "translit": "shuk ran",
+                "caption": "thank you",
+                "kicker": "ـًا = an"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "This alif is only a spelling helper. When you read on without stopping, it is **silent**: بَيْتًا ends in -tan, not -taa and not -taan. (Chapter 5 shows what happens when you stop on it.) There are two cases with no extra alif. After a taa marbuuṭah, the tanween fatḥah sits on the ة alone. And after a hamzah that stands on the line right after a long aa, it sits on the hamzah alone."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "AFTER ة",
+                "ar": "شَجَرَةً",
+                "translit": "sha ja ra tan",
+                "caption": "tree",
+                "kicker": "ـةً = tan",
+                "note": "No extra alif."
+              },
+              {
+                "title": "AFTER HAMZAH ON THE LINE",
+                "ar": "مَاءً",
+                "translit": "maa ʔan",
+                "caption": "water",
+                "kicker": "ءً = ʔan",
+                "note": "No extra alif."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tanween fatḥah is common at the end of everyday greetings: مَرْحَبًا (mar ḥa ban, hello), شُكْرًا (shuk ran, thank you) and أَهْلًا (ʔah lan, welcome)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Common mistake:",
+            "text": "Stretching the alif into a long aa. Read the ending as a short a plus n, never as 'baa' or 'taa'."
+          }
+        ]
+      },
+      {
+        "id": "put-it-together",
+        "heading": "Put it together",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "You now know the five special shapes: the **hamzah** with its seats, the **alif maddah**, the **taa marbuuṭah**, the **alif maqṣuurah** and the **alif that carries tanween fatḥah**. Reading fast means recognising each one at a glance. Use this routine on every word:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Spot",
+                "text": "Find any special shape: a hamzah, a wavy dash, a ة, a final ى or ي, or a tanween with an alif."
+              },
+              {
+                "title": "Count",
+                "text": "Count the dots on look-alikes: ت ة ه and ى ي."
+              },
+              {
+                "title": "Say",
+                "text": "Say the catch for ʔ, t for ة, aa for ى, and silence for the alif after tanween."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Word or phrase",
+              "Special shapes",
+              "Read",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "مَرْحَبًا",
+                "tanween fatḥah with alif",
+                "mar ḥa ban",
+                "hello"
+              ],
+              [
+                "قِرَاءَةٌ",
+                "hamzah on the line, ة",
+                "qi raa ʔa tun",
+                "reading"
+              ],
+              [
+                "مَائِدَةٌ",
+                "hamzah on a yaaʔ seat, ة",
+                "maa ʔi da tun",
+                "table"
+              ],
+              [
+                "مِرْآةٌ",
+                "alif maddah, ة",
+                "mir ʔaa tun",
+                "mirror"
+              ],
+              [
+                "فَاكِهَةٌ",
+                "ه inside, ة at the end",
+                "faa ki ha tun",
+                "fruit"
+              ],
+              [
+                "أَهْلًا وَسَهْلًا",
+                "two tanween fatḥah with alif",
+                "ʔah lan wa sah lan",
+                "welcome (a greeting)"
+              ],
+              [
+                "مَاءٌ بَارِدٌ",
+                "hamzah on the line",
+                "maa ʔun baa ri dun",
+                "cold water"
+              ],
+              [
+                "عَلَى مَائِدَةٍ",
+                "ى, hamzah on a yaaʔ seat, ة",
+                "ʿa laa maa ʔi da tin",
+                "on a table"
+              ]
+            ],
+            "compact": true
+          },
+          {
+            "type": "text",
+            "text": "Cover the Read column and say each line aloud, then tap Listen to check. If one stumbles you, ask which of the five shapes it contains and apply its rule."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Hamzah (ء, written ʔ) is a quick stop in the throat, like the break in 'uh-oh'; it is a full consonant with its own vowel.",
+      "A hamzah stands on the line or on a seat: alif (أ إ), waaw (ؤ) or a dotless yaaʔ (ئ). The seat is silent.",
+      "Reading aid: the strongest neighbouring vowel picks the seat. Kasrah gives the yaaʔ seat, ḍammah the waaw seat, fatḥah the alif seat.",
+      "آ (alif maddah) is hamzah plus a long aa: ʔaa.",
+      "ة (taa marbuuṭah) comes only at the end of a word, has two dots on a haaʔ shape, and sounds t when an ending follows. ه has no dots.",
+      "ى (alif maqṣuurah) has no dots and sounds aa; ي has two dots below and sounds ii.",
+      "Tanween fatḥah sounds an; the alif written with it is silent, and ة or a hamzah on the line after a long aa takes the mark without an alif."
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch04-c001",
+      "front": {
+        "ar": "ء",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hamzah (ʔ): a quick stop in the throat, like the break in uh-oh"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c002",
+      "front": {
+        "ar": "",
+        "en": "Which Arabic letter makes the little break in 'uh-oh'?"
+      },
+      "back": {
+        "ar": "ء",
+        "en": "hamzah (ʔ)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c003",
+      "front": {
+        "ar": "",
+        "en": "Hamzah or ʿayn: which one is the light, quick stop in the throat?"
+      },
+      "back": {
+        "ar": "ء",
+        "en": "hamzah. The ع (ʿayn) is a different, deeper squeeze."
+      },
+      "translit": "ʔ",
+      "tags": [
+        "hamzah",
+        "look-alike"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c004",
+      "front": {
+        "ar": "أَخٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "brother -- ʔ at the start of a word"
+      },
+      "translit": "ʔa khun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c005",
+      "front": {
+        "ar": "سُؤَالٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "question -- ʔ in the middle: su, tiny stop, aa, lun"
+      },
+      "translit": "su ʔaa lun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c006",
+      "front": {
+        "ar": "مَاءٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "water -- ʔ at the end of a word"
+      },
+      "translit": "maa ʔun",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-c007",
+      "front": {
+        "ar": "أَسَدٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "lion -- hamzah on alif, sign above"
+      },
+      "translit": "ʔa sa dun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c008",
+      "front": {
+        "ar": "أُذُنٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "ear -- hamzah on alif, sign above (ḍammah)"
+      },
+      "translit": "ʔu dhu nun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c009",
+      "front": {
+        "ar": "إِبْرِيقٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "jug -- hamzah on alif, sign below (kasrah)"
+      },
+      "translit": "ʔib rii qun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c010",
+      "front": {
+        "ar": "إِنْسَانٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "human being -- hamzah on alif, sign below (kasrah)"
+      },
+      "translit": "ʔin saa nun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c011",
+      "front": {
+        "ar": "سُؤَالٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "question -- hamzah on a waaw seat"
+      },
+      "translit": "su ʔaa lun",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c012",
+      "front": {
+        "ar": "بِئْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "well -- hamzah on a yaaʔ seat (no dots)"
+      },
+      "translit": "biʔ run",
+      "tags": [
+        "hamzah",
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c013",
+      "front": {
+        "ar": "",
+        "en": "Hamzah on alif with the sign above"
+      },
+      "back": {
+        "ar": "أ",
+        "en": "alif seat, for fatḥah or ḍammah"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c014",
+      "front": {
+        "ar": "",
+        "en": "Hamzah on alif with the sign below"
+      },
+      "back": {
+        "ar": "إ",
+        "en": "alif seat, for kasrah"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c015",
+      "front": {
+        "ar": "",
+        "en": "Hamzah on a waaw"
+      },
+      "back": {
+        "ar": "ؤ",
+        "en": "waaw seat. Only ʔ is heard, not a long uu."
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c016",
+      "front": {
+        "ar": "",
+        "en": "Hamzah on a yaaʔ without dots"
+      },
+      "back": {
+        "ar": "ئ",
+        "en": "yaaʔ seat. Only ʔ is heard, not a long ii."
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c017",
+      "front": {
+        "ar": "سُؤَالٌ",
+        "en": "Is the ؤ read as a long uu?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No. The seat is silent; you hear su, ʔ, aa."
+      },
+      "translit": "su ʔaa lun",
+      "tags": [
+        "seat"
+      ],
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-c018",
+      "front": {
+        "ar": "",
+        "en": "Kasrah is the strongest vowel next to a hamzah. Which seat does it pick?"
+      },
+      "back": {
+        "ar": "ئ",
+        "en": "the yaaʔ seat (kasrah -> yaaʔ)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c019",
+      "front": {
+        "ar": "",
+        "en": "Ḍammah is the strongest vowel next to a hamzah. Which seat does it pick?"
+      },
+      "back": {
+        "ar": "ؤ",
+        "en": "the waaw seat (ḍammah -> waaw)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c020",
+      "front": {
+        "ar": "",
+        "en": "Fatḥah is the strongest vowel next to a hamzah. Which seat does it pick?"
+      },
+      "back": {
+        "ar": "أ",
+        "en": "the alif seat (fatḥah -> alif)"
+      },
+      "translit": "ʔ",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c021",
+      "front": {
+        "ar": "رَأْسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "head -- sukuun counts for nothing; the fatḥah before it picks alif"
+      },
+      "translit": "raʔ sun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c022",
+      "front": {
+        "ar": "رَئِيسٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "chief, president -- kasrah beats the fatḥah before it, so yaaʔ seat"
+      },
+      "translit": "ra ʔii sun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c023",
+      "front": {
+        "ar": "مَاءٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "water -- on the line after a long aa"
+      },
+      "translit": "maa ʔun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c024",
+      "front": {
+        "ar": "جُزْءٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "part -- on the line after a sukuun letter"
+      },
+      "translit": "juz ʔun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c025",
+      "front": {
+        "ar": "قِرَاءَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "reading -- fatḥah hamzah after a long aa stands on the line"
+      },
+      "translit": "qi raa ʔa tun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c026",
+      "front": {
+        "ar": "مَائِدَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "table -- kasrah hamzah after a long aa sits on a yaaʔ"
+      },
+      "translit": "maa ʔi da tun",
+      "tags": [
+        "seat",
+        "rule"
+      ],
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-c027",
+      "front": {
+        "ar": "آ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "alif maddah: hamzah + long aa (ʔaa)"
+      },
+      "translit": "ʔaa",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c028",
+      "front": {
+        "ar": "",
+        "en": "The wavy dash on an alif: what is it called, and what does it add?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The maddah. It adds a hamzah and a long aa: ʔaa."
+      },
+      "translit": "ʔaa",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c029",
+      "front": {
+        "ar": "آخِرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "last -- آ = ʔaa at the start"
+      },
+      "translit": "ʔaa khi run",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c030",
+      "front": {
+        "ar": "آلَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "tool, machine -- آ = ʔaa at the start"
+      },
+      "translit": "ʔaa la tun",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c031",
+      "front": {
+        "ar": "مِرْآةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "mirror -- آ = ʔaa in the middle"
+      },
+      "translit": "mir ʔaa tun",
+      "tags": [
+        "alif-maddah"
+      ],
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-c032",
+      "front": {
+        "ar": "ة",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "taa marbuuṭah: two dots on a haaʔ shape, only at the end of a word; t when an ending follows"
+      },
+      "translit": "t",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c033",
+      "front": {
+        "ar": "",
+        "en": "Two dots on top of a round haaʔ-shaped body, at the end of a word"
+      },
+      "back": {
+        "ar": "ة",
+        "en": "taa marbuuṭah"
+      },
+      "translit": "t",
+      "tags": [
+        "taa-marbuutah",
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c034",
+      "front": {
+        "ar": "",
+        "en": "A round haaʔ-shaped letter with no dots"
+      },
+      "back": {
+        "ar": "ه",
+        "en": "haaʔ (h)"
+      },
+      "translit": "h",
+      "tags": [
+        "taa-marbuutah",
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c035",
+      "front": {
+        "ar": "شَجَرَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "tree -- ة = t before the ending: sha ja ra tun"
+      },
+      "translit": "sha ja ra tun",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c036",
+      "front": {
+        "ar": "مَدْرَسَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "school -- ة = t before the ending"
+      },
+      "translit": "mad ra sa tun",
+      "tags": [
+        "taa-marbuutah"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c037",
+      "front": {
+        "ar": "فَاكِهَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "fruit -- ه inside the word, ة at the end"
+      },
+      "translit": "faa ki ha tun",
+      "tags": [
+        "taa-marbuutah",
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c038",
+      "front": {
+        "ar": "تَمْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "dates (the fruit) -- plain ت, no marbuuṭah"
+      },
+      "translit": "tam run",
+      "tags": [
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c039",
+      "front": {
+        "ar": "تَمْرَةٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "a single date -- the ة adds ra tun at the end"
+      },
+      "translit": "tam ra tun",
+      "tags": [
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c040",
+      "front": {
+        "ar": "نَهْرٌ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "river -- ه has no dots"
+      },
+      "translit": "nah run",
+      "tags": [
+        "look-alike"
+      ],
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-c041",
+      "front": {
+        "ar": "ى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "alif maqṣuurah: no dots, only at the end of a word, sounds a long aa"
+      },
+      "translit": "aa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c042",
+      "front": {
+        "ar": "إِلَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "to -- final ى = aa"
+      },
+      "translit": "ʔi laa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c043",
+      "front": {
+        "ar": "عَلَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "on -- final ى = aa, not ii"
+      },
+      "translit": "ʿa laa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c044",
+      "front": {
+        "ar": "مَتَى",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "when -- final ى = aa"
+      },
+      "translit": "ma taa",
+      "tags": [
+        "alif-maqsuurah"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c045",
+      "front": {
+        "ar": "فِي",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "in -- final ي has two dots below: ii"
+      },
+      "translit": "fii",
+      "tags": [
+        "alif-maqsuurah",
+        "look-alike"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c046",
+      "front": {
+        "ar": "",
+        "en": "A final yaaʔ with two dots below: which sound?"
+      },
+      "back": {
+        "ar": "ي",
+        "en": "ii, as in fii"
+      },
+      "translit": "ii",
+      "tags": [
+        "alif-maqsuurah",
+        "look-alike"
+      ],
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-c047",
+      "front": {
+        "ar": "بَيْتًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "house -- ـًا = an; the alif is silent"
+      },
+      "translit": "bay tan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c048",
+      "front": {
+        "ar": "بَابًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "door -- ـًا = an; the alif is silent"
+      },
+      "translit": "baa ban",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c049",
+      "front": {
+        "ar": "شَجَرَةً",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "tree -- no extra alif after ة"
+      },
+      "translit": "sha ja ra tan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c050",
+      "front": {
+        "ar": "مَاءً",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "water -- no extra alif after a hamzah on the line"
+      },
+      "translit": "maa ʔan",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c051",
+      "front": {
+        "ar": "مَرْحَبًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "hello -- a common greeting"
+      },
+      "translit": "mar ḥa ban",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-c052",
+      "front": {
+        "ar": "شُكْرًا",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "thank you -- a common word of thanks"
+      },
+      "translit": "shuk ran",
+      "tags": [
+        "tanween"
+      ],
+      "source": "lesson:tanween-fathah"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch04-q001",
+      "prompt": {
+        "en": "Which of these letters is the hamzah?"
+      },
+      "options": [
+        {
+          "ar": "ء"
+        },
+        {
+          "ar": "ع"
+        },
+        {
+          "ar": "ه"
+        },
+        {
+          "ar": "ح"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ء is the hamzah. ع is ʿayn, ه is haaʔ and ح is ḥaaʔ.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q002",
+      "prompt": {
+        "en": "Which English sound is closest to a hamzah?"
+      },
+      "options": [
+        {
+          "en": "The h in 'hat'"
+        },
+        {
+          "en": "The small break between the two halves of 'uh-oh'"
+        },
+        {
+          "en": "The k in 'key'"
+        },
+        {
+          "en": "A long aa as in 'father'"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The hamzah is a quick stop of the voice in the throat, like the break in 'uh-oh'.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q003",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "أَخٌ"
+      },
+      "options": [
+        {
+          "en": "a khun (no stop)"
+        },
+        {
+          "en": "ʿa khun"
+        },
+        {
+          "en": "ʔa khun"
+        },
+        {
+          "en": "ʔaa khun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The word starts with a hamzah (ʔ) with a short fatḥah, then kh, then ḍammah + n: ʔa khun.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q004",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "سُؤَالٌ"
+      },
+      "options": [
+        {
+          "en": "suu aa lun"
+        },
+        {
+          "en": "su waa lun"
+        },
+        {
+          "en": "sa ʔaa lun"
+        },
+        {
+          "en": "su ʔaa lun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ḍammah on the sin gives su; then the hamzah (on a waaw seat) and the long aa: su ʔaa lun.",
+      "source": "lesson:hamzah-sound"
+    },
+    {
+      "id": "ch04-q005",
+      "prompt": {
+        "en": "What is the ؤ in this word?",
+        "ar": "سُؤَالٌ"
+      },
+      "options": [
+        {
+          "en": "A hamzah sitting on a waaw seat"
+        },
+        {
+          "en": "A long vowel uu"
+        },
+        {
+          "en": "A plain waaw consonant"
+        },
+        {
+          "en": "A taa marbuuṭah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ؤ is a hamzah on a waaw seat. The waaw is only the seat and is not read.",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q006",
+      "prompt": {
+        "en": "Where does the hamzah in this word sit?",
+        "ar": "مَاءٌ"
+      },
+      "options": [
+        {
+          "en": "On an alif"
+        },
+        {
+          "en": "On the line, with no seat"
+        },
+        {
+          "en": "On a waaw"
+        },
+        {
+          "en": "On a yaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "After a long aa at the end of a word, the hamzah stands on the line: maa ʔun.",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q007",
+      "prompt": {
+        "en": "Three of these words have the hamzah on an alif seat. Which one is the odd one out?"
+      },
+      "options": [
+        {
+          "ar": "أَخٌ"
+        },
+        {
+          "ar": "أُذُنٌ"
+        },
+        {
+          "ar": "سُؤَالٌ"
+        },
+        {
+          "ar": "إِنْسَانٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "سُؤَالٌ has its hamzah on a waaw seat. The other three have it on an alif (أ or إ).",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q008",
+      "prompt": {
+        "en": "Three of these words have the hamzah on the line. Which one has a seat?"
+      },
+      "options": [
+        {
+          "ar": "مَاءٌ"
+        },
+        {
+          "ar": "جُزْءٌ"
+        },
+        {
+          "ar": "هُدُوءٌ"
+        },
+        {
+          "ar": "بِئْرٌ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "بِئْرٌ has its hamzah on a yaaʔ seat (ئ). In the other three the hamzah stands alone on the line.",
+      "source": "lesson:hamzah-seats"
+    },
+    {
+      "id": "ch04-q009",
+      "prompt": {
+        "en": "The strongest vowel next to a hamzah is a kasrah. Which seat does the hamzah take?"
+      },
+      "options": [
+        {
+          "ar": "ئ"
+        },
+        {
+          "ar": "ؤ"
+        },
+        {
+          "ar": "أ"
+        },
+        {
+          "ar": "ء"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kasrah is strongest and goes with the yaaʔ seat (ئ).",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q010",
+      "prompt": {
+        "en": "The strongest vowel next to a hamzah is a ḍammah. Which seat does the hamzah take?"
+      },
+      "options": [
+        {
+          "ar": "ئ"
+        },
+        {
+          "ar": "ؤ"
+        },
+        {
+          "ar": "أ"
+        },
+        {
+          "ar": "ء"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ḍammah (u) goes with the waaw seat (ؤ).",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q011",
+      "prompt": {
+        "en": "Which spelling is raʔ sun (head)?"
+      },
+      "options": [
+        {
+          "ar": "رَؤْسٌ"
+        },
+        {
+          "ar": "رَئْسٌ"
+        },
+        {
+          "ar": "رَأْسٌ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The hamzah has a sukuun, so the fatḥah on the raa decides: alif seat, رَأْسٌ.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q012",
+      "prompt": {
+        "en": "Which spelling is biʔ run (well)?"
+      },
+      "options": [
+        {
+          "ar": "بِئْرٌ"
+        },
+        {
+          "ar": "بِأْرٌ"
+        },
+        {
+          "ar": "بِؤْرٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The kasrah on the baa decides: yaaʔ seat, بِئْرٌ.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q013",
+      "prompt": {
+        "en": "Which spelling is fu ʔaa dun (heart)?"
+      },
+      "options": [
+        {
+          "ar": "فُئَادٌ"
+        },
+        {
+          "ar": "فُؤَادٌ"
+        },
+        {
+          "ar": "فُأَادٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The ḍammah on the faa is stronger than the fatḥah on the hamzah: waaw seat, فُؤَادٌ.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q014",
+      "prompt": {
+        "en": "Why does رَئِيسٌ (ra ʔii sun) have a yaaʔ seat?"
+      },
+      "options": [
+        {
+          "en": "The fatḥah before it is stronger than the kasrah"
+        },
+        {
+          "en": "Every hamzah in the middle of a word uses a yaaʔ seat"
+        },
+        {
+          "en": "A sukuun is the strongest vowel"
+        },
+        {
+          "en": "The kasrah on the hamzah is stronger than the fatḥah before it"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Kasrah beats fatḥah, so the seat is a yaaʔ. A sukuun counts for nothing.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q015",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بِئْرٌ"
+      },
+      "options": [
+        {
+          "en": "biʔ run"
+        },
+        {
+          "en": "bii run"
+        },
+        {
+          "en": "biʔ ran"
+        },
+        {
+          "en": "buʔ run"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The ئ is only a seat: you hear the hamzah with a sukuun, not a long ii. Biʔ run.",
+      "source": "lesson:choose-seat"
+    },
+    {
+      "id": "ch04-q016",
+      "prompt": {
+        "en": "What does آ stand for?"
+      },
+      "options": [
+        {
+          "en": "A hamzah followed by a short a"
+        },
+        {
+          "en": "A hamzah followed by a long aa"
+        },
+        {
+          "en": "A plain alif with a shaddah"
+        },
+        {
+          "en": "An alif followed by a hamzah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The maddah on an alif means ʔ + long aa.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q017",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "آخِرٌ"
+      },
+      "options": [
+        {
+          "en": "ʔa khi run"
+        },
+        {
+          "en": "aa khi run"
+        },
+        {
+          "en": "ʔaa khi run"
+        },
+        {
+          "en": "ʔaa khi ran"
+        }
+      ],
+      "correct": 2,
+      "explanation": "آ starts with the catch and holds the aa: ʔaa khi run.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q018",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مِرْآةٌ"
+      },
+      "options": [
+        {
+          "en": "mi raa tun"
+        },
+        {
+          "en": "mir ʔa tun"
+        },
+        {
+          "en": "mir ʔaa hun"
+        },
+        {
+          "en": "mir ʔaa tun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The ر has a sukuun, then آ = ʔaa, then ة = t + un: mir ʔaa tun.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q019",
+      "prompt": {
+        "en": "Which of these words contains an alif maddah?"
+      },
+      "options": [
+        {
+          "ar": "آلَةٌ"
+        },
+        {
+          "ar": "أَخٌ"
+        },
+        {
+          "ar": "إِنْسَانٌ"
+        },
+        {
+          "ar": "أُذُنٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only آلَةٌ has the wavy dash on its alif.",
+      "source": "lesson:alif-maddah"
+    },
+    {
+      "id": "ch04-q020",
+      "prompt": {
+        "en": "Which letter is taa marbuuṭah?"
+      },
+      "options": [
+        {
+          "ar": "ت"
+        },
+        {
+          "ar": "ة"
+        },
+        {
+          "ar": "ه"
+        },
+        {
+          "ar": "ط"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ة has two dots and a haaʔ-shaped body. ت is a plain taa, ه is haaʔ and ط is a different letter.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q021",
+      "prompt": {
+        "en": "Which of these letters has no dots at all?"
+      },
+      "options": [
+        {
+          "ar": "ت"
+        },
+        {
+          "ar": "ة"
+        },
+        {
+          "ar": "ه"
+        },
+        {
+          "ar": "ي"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ه has no dots. ت and ة have two above, and ي has two below.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q022",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "شَجَرَةٌ"
+      },
+      "options": [
+        {
+          "en": "sha ja ra hun"
+        },
+        {
+          "en": "sha ja ra nun"
+        },
+        {
+          "en": "sha ja ra tan"
+        },
+        {
+          "en": "sha ja ra tun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ة sounds t before its ending, and the tanween ḍammah gives -un: sha ja ra tun.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q023",
+      "prompt": {
+        "en": "Which word ends in a taa marbuuṭah?"
+      },
+      "options": [
+        {
+          "ar": "تَمْرَةٌ"
+        },
+        {
+          "ar": "تَمْرٌ"
+        },
+        {
+          "ar": "نَهْرٌ"
+        },
+        {
+          "ar": "وَجْهٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "تَمْرَةٌ ends in ة. The other three end in plain letters: تَمْرٌ and نَهْرٌ in ر, وَجْهٌ in ه (which has no dots).",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q024",
+      "prompt": {
+        "en": "Which word contains a haaʔ (ه) as well as a taa marbuuṭah?"
+      },
+      "options": [
+        {
+          "ar": "مَدْرَسَةٌ"
+        },
+        {
+          "ar": "فَاكِهَةٌ"
+        },
+        {
+          "ar": "شَجَرَةٌ"
+        },
+        {
+          "ar": "مَكْتَبَةٌ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "فَاكِهَةٌ has ه in the middle (ha) and ة at the end (tun). The other three have only a ة.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q025",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "تَمْرَةٌ"
+      },
+      "options": [
+        {
+          "en": "tam run"
+        },
+        {
+          "en": "tam ra hun"
+        },
+        {
+          "en": "tam ra tun"
+        },
+        {
+          "en": "ta ma ra tun"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ت then م with a sukuun gives tam; then ر + ة with its ending: tam ra tun.",
+      "source": "lesson:taa-marbuutah"
+    },
+    {
+      "id": "ch04-q026",
+      "prompt": {
+        "en": "What sound does the final ى in this word make?",
+        "ar": "عَلَى"
+      },
+      "options": [
+        {
+          "en": "A long ii"
+        },
+        {
+          "en": "A y sound as in 'yes'"
+        },
+        {
+          "en": "A short a"
+        },
+        {
+          "en": "A long aa"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The undotted ى is alif maqṣuurah and sounds aa.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q027",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "عَلَى"
+      },
+      "options": [
+        {
+          "en": "ʿa laa"
+        },
+        {
+          "en": "ʿa lii"
+        },
+        {
+          "en": "ʿi laa"
+        },
+        {
+          "en": "ʔa laa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ع then fatḥah, ل then ى = aa: ʿa laa.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q028",
+      "prompt": {
+        "en": "Which of these is the dotted yaaʔ?"
+      },
+      "options": [
+        {
+          "ar": "ى"
+        },
+        {
+          "ar": "ي"
+        },
+        {
+          "ar": "ئ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ي has two dots below. ى has none, and ئ carries a hamzah.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q029",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "فِي"
+      },
+      "options": [
+        {
+          "en": "faa"
+        },
+        {
+          "en": "fay"
+        },
+        {
+          "en": "fii"
+        },
+        {
+          "en": "fi"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The final ي has two dots below, after a kasrah: a long ii. Fii.",
+      "source": "lesson:alif-maqsuurah"
+    },
+    {
+      "id": "ch04-q030",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "بَيْتًا"
+      },
+      "options": [
+        {
+          "en": "bay taa"
+        },
+        {
+          "en": "bay taan"
+        },
+        {
+          "en": "bay tun"
+        },
+        {
+          "en": "bay tan"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The tanween fatḥah sounds an, and the alif written with it is silent: bay tan.",
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-q031",
+      "prompt": {
+        "en": "How is the final alif of this word pronounced?",
+        "ar": "قَلَمًا"
+      },
+      "options": [
+        {
+          "en": "It is silent; the ending sounds -an"
+        },
+        {
+          "en": "As a long aa"
+        },
+        {
+          "en": "As a hamzah"
+        },
+        {
+          "en": "As a waaw"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The alif after tanween fatḥah is only a spelling helper: qa la man.",
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-q032",
+      "prompt": {
+        "en": "Which word has tanween fatḥah without an extra alif, because it ends in ة?"
+      },
+      "options": [
+        {
+          "ar": "بَيْتًا"
+        },
+        {
+          "ar": "شَجَرَةً"
+        },
+        {
+          "ar": "بَابًا"
+        },
+        {
+          "ar": "شُكْرًا"
+        }
+      ],
+      "correct": 1,
+      "explanation": "After ة the tanween fatḥah sits on the ة alone: sha ja ra tan.",
+      "source": "lesson:tanween-fathah"
+    },
+    {
+      "id": "ch04-q033",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "مَرْحَبًا"
+      },
+      "options": [
+        {
+          "en": "mar ha ban"
+        },
+        {
+          "en": "mar ḥa baa"
+        },
+        {
+          "en": "mar ḥa ban"
+        },
+        {
+          "en": "mur ḥa ban"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ر has a sukuun (mar), ح is the deep ḥ with fatḥah (ḥa), and ب carries tanween fatḥah: ban. The final alif is silent: mar ḥa ban.",
+      "source": "lesson:put-it-together"
+    },
+    {
+      "id": "ch04-q034",
+      "prompt": {
+        "en": "How is this read?",
+        "ar": "عَلَى مَائِدَةٍ"
+      },
+      "options": [
+        {
+          "en": "ʿa lii maa ʔi da tin"
+        },
+        {
+          "en": "ʿa laa maa ʔi da hin"
+        },
+        {
+          "en": "ʿa laa maa yi da tin"
+        },
+        {
+          "en": "ʿa laa maa ʔi da tin"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ى = aa, the hamzah on its yaaʔ seat = ʔi, ة = t, and the tanween kasrah = in.",
+      "source": "lesson:put-it-together"
+    }
+  ]
+}

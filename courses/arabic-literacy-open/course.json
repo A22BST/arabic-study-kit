@@ -1,0 +1,17 @@
+{
+  "id": "arabic-literacy-open",
+  "title": "Arabic Reading Basics",
+  "author": "Arabic Study Kit",
+  "edition": "open",
+  "credit": "Original lessons, flashcards and quizzes. No textbook needed.",
+  "chapters": [
+    { "n": 1, "title": "The Arabic Alphabet" },
+    { "n": 2, "title": "Short Vowels and Other Marks" },
+    { "n": 3, "title": "Long Vowels" },
+    { "n": 4, "title": "Special Letters and Hamzah" },
+    { "n": 5, "title": "Word Endings: Linking and Stopping" },
+    { "n": 6, "title": "Letter Combinations and the Article" },
+    { "n": 7, "title": "Arabic Numbers" },
+    { "n": 8, "title": "Reading Quranic Marks" }
+  ]
+}

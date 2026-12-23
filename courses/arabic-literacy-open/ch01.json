@@ -1,0 +1,5237 @@
+{
+ "chapter": 1,
+ "title": "The Arabic Alphabet",
+ "lesson": {
+  "intro": "After this chapter you will know all 28 Arabic letters by name, sound and shape, understand how letters join, and be able to spell short words one letter at a time, from right to left.",
+  "sections": [
+   {
+    "id": "direction-and-words",
+    "heading": "Which way Arabic goes",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Arabic is written and read from **right to left**. You start at the right edge of a line and move toward the left, the opposite of English. Lines still go from the top of the page downward."
+     },
+     {
+      "type": "text",
+      "text": "Three words to know. A **letter** is one written symbol, usually standing for one consonant sound. A **word** is a chain of letters, and words are separated by a clear space. A **line** is a row of words, read from its right end to its left end. Arabic is written in a joined, handwriting-like style (**cursive**), even in print, and it has **no capital letters**: a letter never changes size to mark a name or the start of a sentence."
+     },
+     {
+      "type": "cards",
+      "columns": 4,
+      "items": [
+       {
+        "title": "1st letter (right end)",
+        "ar": "ب",
+        "translit": "b",
+        "caption": "start here"
+       },
+       {
+        "title": "2nd letter",
+        "ar": "ي",
+        "translit": "y",
+        "caption": "move left"
+       },
+       {
+        "title": "3rd letter (left end)",
+        "ar": "ت",
+        "translit": "t",
+        "caption": "the word ends here"
+       },
+       {
+        "title": "The whole word",
+        "ar": "بيت",
+        "translit": "b-y-t",
+        "caption": "means house; the letters are joined",
+        "plain": true
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "The word بيت (house) is read ب, then ي, then ت. The first letter you read is the one at the right end, and the word finishes at the left end. Spelling a word like this, one letter after another, is how you will start reading in this chapter. (Vowel signs come in chapter 2.)"
+     },
+     {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Common mistake:",
+      "text": "Reading from the left. If you read بيت from the left you get t-y-b, which is not a word. Always put your eye on the right end of the word first, then move left."
+     },
+     {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Tip:",
+      "text": "Tap Listen next to any Arabic in the app to hear it. Listen to a letter several times while you look at its shape."
+     }
+    ]
+   },
+   {
+    "id": "the-alphabet",
+    "heading": "The 28 letters",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "The Arabic alphabet has **28 letters**. Each one has a **name** (like English \"bee\" for B), a **sound**, and a **shape**. Learn the three together. The Latin spelling that shows a name or a sound is called the **transliteration**. It uses a few extra marks: **ʔ** is a tiny catch of the breath (it ends many names, such as baaʔ, and chapter 4 explains it fully), **ʿ** is the squeezed throat sound of ع, and a dot under a letter (**ḥ ṣ ḍ ṭ ẓ**) marks a deeper, heavier cousin of h, s, d, t and dh. A long sound is written by doubling the vowel: **aa**, **ii**, **uu**."
+     },
+     {
+      "type": "table",
+      "columns": [
+       "Letter",
+       "Name",
+       "Translit",
+       "Sound"
+      ],
+      "rows": [
+       [
+        "ا",
+        "alif",
+        "(none)",
+        "no consonant sound of its own; later it writes a long aa (chapter 3)"
+       ],
+       [
+        "ب",
+        "baaʔ",
+        "b",
+        "b as in bat"
+       ],
+       [
+        "ت",
+        "taaʔ",
+        "t",
+        "t as in top"
+       ],
+       [
+        "ث",
+        "thaaʔ",
+        "th",
+        "th as in think"
+       ],
+       [
+        "ج",
+        "jiim",
+        "j",
+        "j as in jam"
+       ],
+       [
+        "ح",
+        "ḥaaʔ",
+        "ḥ",
+        "no English twin: a tight, whispered h from the middle of the throat"
+       ],
+       [
+        "خ",
+        "khaaʔ",
+        "kh",
+        "no English twin: like ch in Scottish loch"
+       ],
+       [
+        "د",
+        "daal",
+        "d",
+        "d as in day"
+       ],
+       [
+        "ذ",
+        "dhaal",
+        "dh",
+        "th as in this"
+       ],
+       [
+        "ر",
+        "raaʔ",
+        "r",
+        "rolled or tapped r, as in Spanish pero"
+       ],
+       [
+        "ز",
+        "zaay",
+        "z",
+        "z as in zoo"
+       ],
+       [
+        "س",
+        "siin",
+        "s",
+        "s as in sun"
+       ],
+       [
+        "ش",
+        "shiin",
+        "sh",
+        "sh as in ship"
+       ],
+       [
+        "ص",
+        "ṣaad",
+        "ṣ",
+        "heavy s (no English twin)"
+       ],
+       [
+        "ض",
+        "ḍaad",
+        "ḍ",
+        "heavy d (no English twin)"
+       ],
+       [
+        "ط",
+        "ṭaaʔ",
+        "ṭ",
+        "heavy t (no English twin)"
+       ],
+       [
+        "ظ",
+        "ẓaaʔ",
+        "ẓ",
+        "heavy dh (no English twin)"
+       ],
+       [
+        "ع",
+        "ʿayn",
+        "ʿ",
+        "no English twin: a squeezed, voiced throat sound"
+       ],
+       [
+        "غ",
+        "ghayn",
+        "gh",
+        "no English twin: a gargled gh, like the French r"
+       ],
+       [
+        "ف",
+        "faaʔ",
+        "f",
+        "f as in fan"
+       ],
+       [
+        "ق",
+        "qaaf",
+        "q",
+        "no English twin: a k made far back in the throat"
+       ],
+       [
+        "ك",
+        "kaaf",
+        "k",
+        "k as in kite"
+       ],
+       [
+        "ل",
+        "laam",
+        "l",
+        "l as in leaf"
+       ],
+       [
+        "م",
+        "miim",
+        "m",
+        "m as in moon"
+       ],
+       [
+        "ن",
+        "nuun",
+        "n",
+        "n as in net"
+       ],
+       [
+        "ه",
+        "haaʔ",
+        "h",
+        "h as in hat"
+       ],
+       [
+        "و",
+        "waaw",
+        "w",
+        "w as in water"
+       ],
+       [
+        "ي",
+        "yaaʔ",
+        "y",
+        "y as in yes"
+       ]
+      ],
+      "compact": true
+     },
+     {
+      "type": "text",
+      "text": "Where the Sound column says \"no English twin\" or \"heavy\", English has no matching sound. Do not worry yet: a later section is devoted to those nine letters, with mouth positions and pairs of sounds to compare."
+     },
+     {
+      "type": "callout",
+      "tone": "info",
+      "title": "Three letters with a double life:",
+      "text": "ا (alif), و (waaw) and ي (yaaʔ) are real letters, but later they also write long vowels (chapter 3). For now learn them as letters: alif has no consonant sound by itself, waaw is w, yaaʔ is y. There is also a sound called hamzah, written ء, the glottal stop (the catch in the middle of \"uh-oh\"). It is taught fully in chapter 4 and is not one of the 28 letters you learn here."
+     },
+     {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Common mistake:",
+      "text": "Learning only the English look-alike sound. Several letters sound similar to English ones but are different letters (for example ت and ط, or س and ص). Learn each name together with its shape."
+     }
+    ]
+   },
+   {
+    "id": "four-forms",
+    "heading": "One letter, four shapes",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "In English, a letter keeps the same shape wherever it stands in a word. Arabic letters join, so most letters have slightly different shapes depending on where they stand. A **chain** is a run of letters joined together, and a word is made of one or more chains. There are four places: **isolated** (the letter stands alone), **initial** (the letter starts a joined chain), **medial** (in the middle of a chain, joined on both sides) and **final** (the letter ends a chain, joined only to the letter before it)."
+     },
+     {
+      "type": "text",
+      "text": "To draw a shape on its own we add a short stretch line **ـ**, called a **tatweel**, on the side where the letter joins. Because you read right to left, a line on the **left** of the letter (بـ) joins it to the **next** letter, the one you read after it. A line on the **right** (ـب) joins it to the **previous** letter, the one you just read. A line on both sides (ـبـ) means it joins both ways."
+     },
+     {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+       {
+        "title": "Initial",
+        "ar": "بـ",
+        "translit": "b",
+        "caption": "ب starts بيت and reaches left",
+        "plain": true
+       },
+       {
+        "title": "Medial",
+        "ar": "ـيـ",
+        "translit": "y",
+        "caption": "ي sits in the middle of بيت",
+        "plain": true
+       },
+       {
+        "title": "Final",
+        "ar": "ـت",
+        "translit": "t",
+        "caption": "ت ends بيت and joins the one before",
+        "plain": true
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "Put the three shapes together and you get بيت. The table below lists all four shapes of all 28 letters. The tatweel is only a teaching device: it does not appear in normal writing."
+     },
+     {
+      "type": "table",
+      "columns": [
+       "Letter",
+       "Name",
+       "Isolated",
+       "Initial",
+       "Medial",
+       "Final"
+      ],
+      "rows": [
+       [
+        "ا",
+        "alif",
+        "ا",
+        "ا",
+        "ـا",
+        "ـا"
+       ],
+       [
+        "ب",
+        "baaʔ",
+        "ب",
+        "بـ",
+        "ـبـ",
+        "ـب"
+       ],
+       [
+        "ت",
+        "taaʔ",
+        "ت",
+        "تـ",
+        "ـتـ",
+        "ـت"
+       ],
+       [
+        "ث",
+        "thaaʔ",
+        "ث",
+        "ثـ",
+        "ـثـ",
+        "ـث"
+       ],
+       [
+        "ج",
+        "jiim",
+        "ج",
+        "جـ",
+        "ـجـ",
+        "ـج"
+       ],
+       [
+        "ح",
+        "ḥaaʔ",
+        "ح",
+        "حـ",
+        "ـحـ",
+        "ـح"
+       ],
+       [
+        "خ",
+        "khaaʔ",
+        "خ",
+        "خـ",
+        "ـخـ",
+        "ـخ"
+       ],
+       [
+        "د",
+        "daal",
+        "د",
+        "د",
+        "ـد",
+        "ـد"
+       ],
+       [
+        "ذ",
+        "dhaal",
+        "ذ",
+        "ذ",
+        "ـذ",
+        "ـذ"
+       ],
+       [
+        "ر",
+        "raaʔ",
+        "ر",
+        "ر",
+        "ـر",
+        "ـر"
+       ],
+       [
+        "ز",
+        "zaay",
+        "ز",
+        "ز",
+        "ـز",
+        "ـز"
+       ],
+       [
+        "س",
+        "siin",
+        "س",
+        "سـ",
+        "ـسـ",
+        "ـس"
+       ],
+       [
+        "ش",
+        "shiin",
+        "ش",
+        "شـ",
+        "ـشـ",
+        "ـش"
+       ],
+       [
+        "ص",
+        "ṣaad",
+        "ص",
+        "صـ",
+        "ـصـ",
+        "ـص"
+       ],
+       [
+        "ض",
+        "ḍaad",
+        "ض",
+        "ضـ",
+        "ـضـ",
+        "ـض"
+       ],
+       [
+        "ط",
+        "ṭaaʔ",
+        "ط",
+        "طـ",
+        "ـطـ",
+        "ـط"
+       ],
+       [
+        "ظ",
+        "ẓaaʔ",
+        "ظ",
+        "ظـ",
+        "ـظـ",
+        "ـظ"
+       ],
+       [
+        "ع",
+        "ʿayn",
+        "ع",
+        "عـ",
+        "ـعـ",
+        "ـع"
+       ],
+       [
+        "غ",
+        "ghayn",
+        "غ",
+        "غـ",
+        "ـغـ",
+        "ـغ"
+       ],
+       [
+        "ف",
+        "faaʔ",
+        "ف",
+        "فـ",
+        "ـفـ",
+        "ـف"
+       ],
+       [
+        "ق",
+        "qaaf",
+        "ق",
+        "قـ",
+        "ـقـ",
+        "ـق"
+       ],
+       [
+        "ك",
+        "kaaf",
+        "ك",
+        "كـ",
+        "ـكـ",
+        "ـك"
+       ],
+       [
+        "ل",
+        "laam",
+        "ل",
+        "لـ",
+        "ـلـ",
+        "ـل"
+       ],
+       [
+        "م",
+        "miim",
+        "م",
+        "مـ",
+        "ـمـ",
+        "ـم"
+       ],
+       [
+        "ن",
+        "nuun",
+        "ن",
+        "نـ",
+        "ـنـ",
+        "ـن"
+       ],
+       [
+        "ه",
+        "haaʔ",
+        "ه",
+        "هـ",
+        "ـهـ",
+        "ـه"
+       ],
+       [
+        "و",
+        "waaw",
+        "و",
+        "و",
+        "ـو",
+        "ـو"
+       ],
+       [
+        "ي",
+        "yaaʔ",
+        "ي",
+        "يـ",
+        "ـيـ",
+        "ـي"
+       ]
+      ],
+      "compact": true
+     },
+     {
+      "type": "text",
+      "text": "Look at how the shapes change. The main \"body\" stays recognisable and the **dots never change**. Usually only a tail or a curve is added or dropped. Six letters (ا د ذ ر ز و) have only two different shapes, because they never reach to the next letter: their initial shape looks like their isolated one, and their medial shape looks like their final one. The next section explains why."
+     },
+     {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Tip:",
+      "text": "Do not try to memorise 112 shapes at once. Learn the isolated shapes first, then watch how each one changes inside the words you read."
+     },
+     {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Common mistake:",
+      "text": "Thinking a changed shape is a new letter. بـ, ـبـ and ـب are all baaʔ. To identify a letter, look at the body shape and count the dots."
+     }
+    ]
+   },
+   {
+    "id": "joining-rules",
+    "heading": "How letters join",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "**Rule 1.** Most letters (22 of the 28) join to the letter on both sides, when there is a neighbour there."
+     },
+     {
+      "type": "text",
+      "text": "**Rule 2.** Six letters join only to the letter **before** them (the one on their right) and **never to the letter after** them (the one on their left). They are, in alphabet order, **ا د ذ ر ز و**: alif, daal, dhaal, raaʔ, zaay, waaw. Call them the **one-way letters**. After a one-way letter the chain **breaks**, and the next letter starts a new chain in its initial shape (or its isolated shape, if it is the last letter)."
+     },
+     {
+      "type": "steps",
+      "items": [
+       {
+        "title": "Look right",
+        "text": "Check the letter you just read. If it is one of ا د ذ ر ز و, it did not reach out to this letter."
+       },
+       {
+        "title": "Pick the shape",
+        "text": "If the previous letter did not reach out, use the initial shape (or the isolated shape if this is the last letter). Otherwise use medial or final."
+       },
+       {
+        "title": "Check yourself",
+        "text": "Does this letter reach to the next one? Not if it is a one-way letter. That is where the next break comes."
+       }
+      ]
+     },
+     {
+      "type": "cards",
+      "columns": 2,
+      "items": [
+       {
+        "title": "ذهب",
+        "ar": "ذهب",
+        "translit": "dh-h-b",
+        "caption": "gold. ذ is one-way, so it stands alone. ه and ب form a second chain: 2 chains.",
+        "plain": true
+       },
+       {
+        "title": "باب",
+        "ar": "باب",
+        "translit": "b-alif-b",
+        "caption": "door. ب joins ا, but ا is one-way, so the last ب stands alone: 2 chains.",
+        "plain": true
+       },
+       {
+        "title": "ورد",
+        "ar": "ورد",
+        "translit": "w-r-d",
+        "caption": "roses. Every letter is one-way, so nothing joins: 3 chains.",
+        "plain": true
+       },
+       {
+        "title": "بيت",
+        "ar": "بيت",
+        "translit": "b-y-t",
+        "caption": "house. No one-way letter inside, so the whole word is 1 chain.",
+        "plain": true
+       }
+      ]
+     },
+     {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Common mistake:",
+      "text": "Thinking a gap inside a word means the word has ended. After a one-way letter you often see a small gap inside a single word (as in ذهب). Real gaps between words are wider. Count the letters, not the gaps."
+     }
+    ]
+   },
+   {
+    "id": "dot-families",
+    "heading": "Same body, different dots",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Many Arabic letters share one basic body and are told apart **only by their dots**. The dots are part of the letter, not decoration. Their **number** (one, two or three) and their **place** (above or below) decide which letter you have. In the middle of a word, five letters (ب ت ث ن ي) are nearly identical: each is a small bump, like a tooth, so you must look at the dots."
+     },
+     {
+      "type": "table",
+      "columns": [
+       "Letters",
+       "How the dots differ"
+      ],
+      "rows": [
+       [
+        "ب ت ث ن ي",
+        "same \"tooth\" body in the middle of a word. ب one dot below · ت two dots above · ث three dots above · ن one dot above · ي two dots below"
+       ],
+       [
+        "ج ح خ",
+        "same hook body. ج one dot below the top stroke, inside the curve · ح no dot · خ one dot above"
+       ],
+       [
+        "د ذ",
+        "ذ is د plus one dot above"
+       ],
+       [
+        "ر ز",
+        "ز is ر plus one dot above"
+       ],
+       [
+        "س ش",
+        "ش is س plus three dots above"
+       ],
+       [
+        "ص ض",
+        "ض is ص plus one dot above"
+       ],
+       [
+        "ط ظ",
+        "ظ is ط plus one dot above"
+       ],
+       [
+        "ع غ",
+        "غ is ع plus one dot above"
+       ],
+       [
+        "ف ق",
+        "ف one dot above · ق two dots above"
+       ]
+      ],
+      "compact": true
+     },
+     {
+      "type": "cards",
+      "columns": 2,
+      "items": [
+       {
+        "title": "ا vs ل",
+        "ar": "ا ل",
+        "caption": "ا is a plain upright stick. ل is also tall, but it has a curved foot.",
+        "plain": true
+       },
+       {
+        "title": "د vs ر",
+        "ar": "د ر",
+        "caption": "د sits on the line with a sharp angle. ر sweeps down below the line.",
+        "plain": true
+       },
+       {
+        "title": "ر vs و",
+        "ar": "ر و",
+        "caption": "ر is a simple curve. و has a small closed loop on top.",
+        "plain": true
+       },
+       {
+        "title": "ك vs ل",
+        "ar": "ك ل",
+        "caption": "ك has a small slanted stroke inside its shape. ل has none.",
+        "plain": true
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "The four pairs above have **no dots** to help you. They differ only by shape, so study the shapes slowly."
+     },
+     {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Common mistake:",
+      "text": "Skimming past the dots. A word like بيت becomes a different word if one dot moves. Name the dot count and the position (above or below) before you name the letter."
+     }
+    ]
+   },
+   {
+    "id": "hard-sounds",
+    "heading": "Sounds English does not have",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "English has a close match for most Arabic letters, but **nine letters have no English twin**: ح خ ع غ ق ص ض ط ظ. You cannot learn them from spelling alone. For each one below you get the mouth position and a contrast with a nearby sound. Tap Listen, say it aloud, and repeat."
+     },
+     {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+       {
+        "title": "ḥaaʔ · ḥ",
+        "ar": "ح",
+        "translit": "ḥ",
+        "caption": "Squeeze the middle of your throat and push out a whispered, breathy h, like fogging a window while your throat is tight.",
+        "note": "Contrast: ه is a light, relaxed h as in hat. ح has friction in the throat."
+       },
+       {
+        "title": "khaaʔ · kh",
+        "ar": "خ",
+        "translit": "kh",
+        "caption": "Raise the back of your tongue toward the roof of your mouth and let the air rub through, as in Scottish loch or German Bach.",
+        "note": "Contrast: ك (k) stops the air completely. خ lets it rub through."
+       },
+       {
+        "title": "ghayn · gh",
+        "ar": "غ",
+        "translit": "gh",
+        "caption": "The same mouth position as خ, but add your voice. It sounds like a soft gargle, or the French r in Paris.",
+        "note": "Contrast: خ is whispered with no voice. غ is voiced; touch your throat to feel the buzz."
+       },
+       {
+        "title": "qaaf · q",
+        "ar": "ق",
+        "translit": "q",
+        "caption": "A k made much further back, where the back of the tongue meets the soft roof of the mouth near the throat. It sounds deeper and hollower than k.",
+        "note": "Contrast: ك is made higher and further forward. قلب (heart) and كلب (dog) differ only here."
+       },
+       {
+        "title": "ʿayn · ʿ",
+        "ar": "ع",
+        "translit": "ʿ",
+        "caption": "Tighten the muscles of your throat, as if about to lift something heavy, and say a steady, voiced \"aah\" through the narrowed space. English has nothing like it, so tap Listen and copy it many times.",
+        "note": "Contrast: ع is a continuous squeezed sound, not a quick catch like ء."
+       },
+       {
+        "title": "ṣaad · ṣ",
+        "ar": "ص",
+        "translit": "ṣ",
+        "caption": "Make an s, then pull the back of your tongue toward your throat so the mouth feels fuller and darker.",
+        "note": "Contrast: سيف (sword) and صيف (summer) differ only in the first letter."
+       },
+       {
+        "title": "ḍaad · ḍ",
+        "ar": "ض",
+        "translit": "ḍ",
+        "caption": "Make a d, then pull the back of your tongue back and up. It is a heavy d with a full, dark sound.",
+        "note": "Contrast: د is light; ض is heavy and dark."
+       },
+       {
+        "title": "ṭaaʔ · ṭ",
+        "ar": "ط",
+        "translit": "ṭ",
+        "caption": "Make a t, then pull the back of your tongue back and up. It is a heavy t, without the puff of air an English t has.",
+        "note": "Contrast: تين (figs) and طين (mud) differ only in the first letter."
+       },
+       {
+        "title": "ẓaaʔ · ẓ",
+        "ar": "ظ",
+        "translit": "ẓ",
+        "caption": "Make the dh of ذ (th as in this), then pull the back of your tongue back and up. A heavy dh.",
+        "note": "Contrast: ذ is light; ظ is heavy and dark."
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "**The four heavy letters** (ص ض ط ظ) are the heavy partners of four light letters. To make a heavy letter, say its light partner, but pull the back of your tongue back and up toward your throat at the same time, so your mouth feels full and hollow."
+     },
+     {
+      "type": "table",
+      "columns": [
+       "Light",
+       "Heavy",
+       "How to hear the difference"
+      ],
+      "rows": [
+       [
+        "س (s)",
+        "ص (ṣ)",
+        "an s said with a full, hollow mouth"
+       ],
+       [
+        "د (d)",
+        "ض (ḍ)",
+        "dark, full d"
+       ],
+       [
+        "ت (t)",
+        "ط (ṭ)",
+        "dark, full t"
+       ],
+       [
+        "ذ (dh)",
+        "ظ (ẓ)",
+        "dark, full dh"
+       ]
+      ]
+     },
+     {
+      "type": "text",
+      "text": "Here are three pairs of real words that differ only by a light or heavy letter, or by q and k. Each is shown without vowel signs, as Arabic is usually written."
+     },
+     {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+       {
+        "title": "k vs q",
+        "ar": "كلب",
+        "translit": "k-l-b",
+        "caption": "dog. Change ك to ق and you get قلب (q-l-b), heart.",
+        "plain": true
+       },
+       {
+        "title": "t vs ṭ",
+        "ar": "تين",
+        "translit": "t-y-n",
+        "caption": "figs. Change ت to ط and you get طين (ṭ-y-n), mud.",
+        "plain": true
+       },
+       {
+        "title": "s vs ṣ",
+        "ar": "سيف",
+        "translit": "s-y-f",
+        "caption": "sword. Change س to ص and you get صيف (ṣ-y-f), summer.",
+        "plain": true
+       }
+      ]
+     },
+     {
+      "type": "callout",
+      "tone": "info",
+      "title": "The hamzah in one line:",
+      "text": "ء is the glottal stop, the catch in the middle of \"uh-oh\". It is not one of the 28 letters here, and chapter 4 teaches it fully, together with where it is written."
+     },
+     {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Common mistake:",
+      "text": "Replacing a hard sound with the nearest English one: ح with ه, خ with ك, ق with ك, a heavy letter with its light partner. In Arabic these are different letters and can make a different word, as the pairs above show."
+     }
+    ]
+   },
+   {
+    "id": "reading-words",
+    "heading": "Reading a word letter by letter",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Ordinary Arabic is written with the **consonant letters** only. The small signs that show short vowels are the topic of chapter 2. Until then, you read a word by **naming its letters in order**, for example b-y-t. This is not yet the full pronunciation. It is the necessary first half: knowing exactly which letters are there, in which order. The vowels come next."
+     },
+     {
+      "type": "steps",
+      "items": [
+       {
+        "title": "Find the chains",
+        "text": "Start at the right end. Split the word into chains wherever you see a break after a one-way letter."
+       },
+       {
+        "title": "Name each letter",
+        "text": "Go right to left. Use the shape and the dots to name every letter. Do not guess from the first letters."
+       },
+       {
+        "title": "Say the letters",
+        "text": "Say the consonants in order: b, y, t. Then tap Listen to hear the word."
+       }
+      ]
+     },
+     {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+       {
+        "title": "بيت",
+        "ar": "بيت",
+        "translit": "b-y-t",
+        "caption": "house. 1 chain: ب then ي then ت.",
+        "plain": true
+       },
+       {
+        "title": "ولد",
+        "ar": "ولد",
+        "translit": "w-l-d",
+        "caption": "boy. و stands alone; لد is a chain: ل then د.",
+        "plain": true
+       },
+       {
+        "title": "شمس",
+        "ar": "شمس",
+        "translit": "sh-m-s",
+        "caption": "sun. 1 chain: ش then م then س.",
+        "plain": true
+       }
+      ]
+     },
+     {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Common mistake:",
+      "text": "Reading a word from its overall shape instead of letter by letter. At this stage, a single missed dot gives you a wrong word. Name every letter, from the right."
+     }
+    ]
+   },
+   {
+    "id": "put-it-together",
+    "heading": "Put it together",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Now use everything: the shapes, the dots, the joining rule and the right-to-left habit. For each word below, cover the other columns and do the three steps from the last section: find the chains, name each letter from the right, say the letters. Then check yourself against the table."
+     },
+     {
+      "type": "table",
+      "columns": [
+       "Word",
+       "Chains",
+       "Letters, right to left",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "بيت",
+        "1: بيت",
+        "b-y-t",
+        "house"
+       ],
+       [
+        "باب",
+        "2: با + ب",
+        "b-alif-b",
+        "door"
+       ],
+       [
+        "ولد",
+        "2: و + لد",
+        "w-l-d",
+        "boy"
+       ],
+       [
+        "ورد",
+        "3: و + ر + د",
+        "w-r-d",
+        "roses"
+       ],
+       [
+        "شمس",
+        "1: شمس",
+        "sh-m-s",
+        "sun"
+       ],
+       [
+        "قمر",
+        "1: قمر",
+        "q-m-r",
+        "moon"
+       ],
+       [
+        "نهر",
+        "1: نهر",
+        "n-h-r",
+        "river"
+       ],
+       [
+        "كلب",
+        "1: كلب",
+        "k-l-b",
+        "dog"
+       ],
+       [
+        "جبل",
+        "1: جبل",
+        "j-b-l",
+        "mountain"
+       ],
+       [
+        "بحر",
+        "1: بحر",
+        "b-ḥ-r",
+        "sea"
+       ],
+       [
+        "ذهب",
+        "2: ذ + هب",
+        "dh-h-b",
+        "gold"
+       ],
+       [
+        "زيت",
+        "2: ز + يت",
+        "z-y-t",
+        "oil"
+       ],
+       [
+        "ثوب",
+        "2: ثو + ب",
+        "th-w-b",
+        "garment"
+       ],
+       [
+        "خبز",
+        "1: خبز",
+        "kh-b-z",
+        "bread"
+       ],
+       [
+        "صبر",
+        "1: صبر",
+        "ṣ-b-r",
+        "patience"
+       ],
+       [
+        "ضيف",
+        "1: ضيف",
+        "ḍ-y-f",
+        "guest"
+       ],
+       [
+        "طير",
+        "1: طير",
+        "ṭ-y-r",
+        "birds"
+       ],
+       [
+        "ظهر",
+        "1: ظهر",
+        "ẓ-h-r",
+        "back"
+       ],
+       [
+        "عين",
+        "1: عين",
+        "ʿ-y-n",
+        "eye"
+       ],
+       [
+        "غيم",
+        "1: غيم",
+        "gh-y-m",
+        "clouds"
+       ],
+       [
+        "فيل",
+        "1: فيل",
+        "f-y-l",
+        "elephant"
+       ],
+       [
+        "ليل",
+        "1: ليل",
+        "l-y-l",
+        "night"
+       ],
+       [
+        "دار",
+        "3: د + ا + ر",
+        "d-alif-r",
+        "home"
+       ],
+       [
+        "تين",
+        "1: تين",
+        "t-y-n",
+        "figs"
+       ],
+       [
+        "سمك",
+        "1: سمك",
+        "s-m-k",
+        "fish"
+       ],
+       [
+        "نور",
+        "2: نو + ر",
+        "n-w-r",
+        "light"
+       ],
+       [
+        "وقت",
+        "2: و + قت",
+        "w-q-t",
+        "time"
+       ],
+       [
+        "يوم",
+        "2: يو + م",
+        "y-w-m",
+        "day"
+       ]
+      ],
+      "compact": true
+     },
+     {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Spot the one-way letters:",
+      "text": "In each word, find every ا د ذ ر ز و. The chain breaks right after each one, and the next letter starts fresh. For example, in نهر the ر is last, so the break comes at the end; in ذهب the break comes after the first letter."
+     },
+     {
+      "type": "text",
+      "text": "These words are shown without vowel signs because the vowel signs have not been taught yet. The reading column spells the word as a chain of consonant letters, which is exactly what you can already do. The full pronunciation arrives in chapter 2."
+     }
+    ]
+   }
+  ],
+  "recap": [
+   "Arabic is read from right to left, and it has no capital letters.",
+   "There are 28 letters; learn each one's name, sound and shape together.",
+   "Most letters have four shapes (isolated, initial, medial, final); the dots never change.",
+   "Six one-way letters (ا د ذ ر ز و) join only the letter before them, and the chain breaks after them.",
+   "Many letters share a body and differ only by the number and place of dots (ب ت ث ن ي, ج ح خ, ف ق and more).",
+   "Nine letters have no English twin (ح خ ع غ ق ص ض ط ظ); use mouth position and contrast pairs, and listen often.",
+   "Without vowel signs, read a word by naming its letters from the right: b-y-t. Vowel signs come in chapter 2."
+  ]
+ },
+ "sheet": {
+  "title": "The Arabic alphabet, made simple.",
+  "subtitle": "28 letters, four shapes each, one joining rule · read right to left",
+  "coreIdea": "Read **right to left**. Letters change shape by position, **six letters (ا د ذ ر ز و) join only to the letter before them**, and **dots** tell look-alike letters apart.",
+  "coreIdeaNote": "Vowel signs come in chapter 2, so for now you read a word as a chain of consonant letters.",
+  "sections": [
+   {
+    "heading": "28 letters, 4 shapes",
+    "note": "name · sound · alone · start · middle · end",
+    "blocks": [
+     {
+      "type": "table",
+      "columns": [
+       "Name",
+       "Sound",
+       "Alone",
+       "Start",
+       "Mid",
+       "End",
+       "Name",
+       "Sound",
+       "Alone",
+       "Start",
+       "Mid",
+       "End"
+      ],
+      "rows": [
+       [
+        "alif",
+        "–",
+        "ا",
+        "ا",
+        "ـا",
+        "ـا",
+        "ḍaad",
+        "ḍ",
+        "ض",
+        "ضـ",
+        "ـضـ",
+        "ـض"
+       ],
+       [
+        "baaʔ",
+        "b",
+        "ب",
+        "بـ",
+        "ـبـ",
+        "ـب",
+        "ṭaaʔ",
+        "ṭ",
+        "ط",
+        "طـ",
+        "ـطـ",
+        "ـط"
+       ],
+       [
+        "taaʔ",
+        "t",
+        "ت",
+        "تـ",
+        "ـتـ",
+        "ـت",
+        "ẓaaʔ",
+        "ẓ",
+        "ظ",
+        "ظـ",
+        "ـظـ",
+        "ـظ"
+       ],
+       [
+        "thaaʔ",
+        "th",
+        "ث",
+        "ثـ",
+        "ـثـ",
+        "ـث",
+        "ʿayn",
+        "ʿ",
+        "ع",
+        "عـ",
+        "ـعـ",
+        "ـع"
+       ],
+       [
+        "jiim",
+        "j",
+        "ج",
+        "جـ",
+        "ـجـ",
+        "ـج",
+        "ghayn",
+        "gh",
+        "غ",
+        "غـ",
+        "ـغـ",
+        "ـغ"
+       ],
+       [
+        "ḥaaʔ",
+        "ḥ",
+        "ح",
+        "حـ",
+        "ـحـ",
+        "ـح",
+        "faaʔ",
+        "f",
+        "ف",
+        "فـ",
+        "ـفـ",
+        "ـف"
+       ],
+       [
+        "khaaʔ",
+        "kh",
+        "خ",
+        "خـ",
+        "ـخـ",
+        "ـخ",
+        "qaaf",
+        "q",
+        "ق",
+        "قـ",
+        "ـقـ",
+        "ـق"
+       ],
+       [
+        "daal",
+        "d",
+        "د",
+        "د",
+        "ـد",
+        "ـد",
+        "kaaf",
+        "k",
+        "ك",
+        "كـ",
+        "ـكـ",
+        "ـك"
+       ],
+       [
+        "dhaal",
+        "dh",
+        "ذ",
+        "ذ",
+        "ـذ",
+        "ـذ",
+        "laam",
+        "l",
+        "ل",
+        "لـ",
+        "ـلـ",
+        "ـل"
+       ],
+       [
+        "raaʔ",
+        "r",
+        "ر",
+        "ر",
+        "ـر",
+        "ـر",
+        "miim",
+        "m",
+        "م",
+        "مـ",
+        "ـمـ",
+        "ـم"
+       ],
+       [
+        "zaay",
+        "z",
+        "ز",
+        "ز",
+        "ـز",
+        "ـز",
+        "nuun",
+        "n",
+        "ن",
+        "نـ",
+        "ـنـ",
+        "ـن"
+       ],
+       [
+        "siin",
+        "s",
+        "س",
+        "سـ",
+        "ـسـ",
+        "ـس",
+        "haaʔ",
+        "h",
+        "ه",
+        "هـ",
+        "ـهـ",
+        "ـه"
+       ],
+       [
+        "shiin",
+        "sh",
+        "ش",
+        "شـ",
+        "ـشـ",
+        "ـش",
+        "waaw",
+        "w",
+        "و",
+        "و",
+        "ـو",
+        "ـو"
+       ],
+       [
+        "ṣaad",
+        "ṣ",
+        "ص",
+        "صـ",
+        "ـصـ",
+        "ـص",
+        "yaaʔ",
+        "y",
+        "ي",
+        "يـ",
+        "ـيـ",
+        "ـي"
+       ]
+      ],
+      "compact": true
+     }
+    ]
+   },
+   {
+    "heading": "How letters join",
+    "note": "the chain breaks after a one-way letter",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "**22 letters** join on both sides (بـ ـبـ ـب)."
+     },
+     {
+      "type": "text",
+      "text": "**6 one-way letters ا د ذ ر ز و** join only the letter before them. After one, the chain breaks and the next letter starts fresh. Example: **ذهب** (dh-h-b) = ذ alone + هب = 2 chains."
+     }
+    ]
+   },
+   {
+    "heading": "Dots decide the letter",
+    "note": "count them · above or below",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "**ب ت ث ن ي**: 1 dot below · 2 above · 3 above · 1 above · 2 below. **ج ح خ**: 1 below · none · 1 above. **ف ق**: 1 above · 2 above."
+     },
+     {
+      "type": "text",
+      "text": "**د ذ · ر ز · ص ض · ط ظ · ع غ**: the second letter adds 1 dot above. **س ش**: the second adds 3 dots above."
+     },
+     {
+      "type": "text",
+      "text": "No dots, only body shape: **ا / ل** · **د / ر** · **ر / و** · **ك / ل**."
+     }
+    ]
+   },
+   {
+    "heading": "Sounds English lacks",
+    "note": "tap Listen and copy",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "**ح ḥ** whispered h, tight throat · **خ kh** ch in loch · **غ gh** voiced gargle · **ق q** k from far back · **ع ʿ** squeezed, voiced throat sound · **ص ض ط ظ** heavy s, d, t, dh: say the light letter with the back of the tongue pulled up."
+     }
+    ]
+   },
+   {
+    "heading": "Reading a word",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "**1** Find the chains (break after ا د ذ ر ز و). **2** Name each letter from the right and check the dots. **3** Say the letters in order, b-y-t, then tap Listen."
+     }
+    ]
+   }
+  ],
+  "exerciseTitle": "Practice drills.",
+  "exerciseIntro": "Seven drills you can do with the lesson alone. Say every answer out loud.",
+  "exerciseTips": [
+   {
+    "title": "Right first",
+    "text": "Put your finger on the right end of the word."
+   },
+   {
+    "title": "Count dots",
+    "text": "Name the dot count and place before the letter."
+   },
+   {
+    "title": "Use Listen",
+    "text": "Hear every hard sound, then copy it."
+   }
+  ],
+  "exerciseGuide": [
+   {
+    "exercise": 1,
+    "task": "Name the letter from its shape",
+    "plain": true,
+    "method": "Cover the table. Look at an isolated letter, say its name and its sound, then check. Do all 28 in alphabet order, then in random order.",
+    "example": {
+     "ar": "ث",
+     "translit": "th",
+     "note": "thaaʔ · th as in think · three dots above"
+    }
+   },
+   {
+    "exercise": 2,
+    "task": "Name the shape and position",
+    "plain": true,
+    "method": "Look for the tatweel ـ. A line on the left means it joins the next letter; on the right, the previous letter. Both sides means medial.",
+    "example": {
+     "ar": "ـعـ",
+     "translit": "",
+     "note": "ʿayn · medial (joined both sides)"
+    },
+    "contrast": {
+     "ar": "ـع",
+     "translit": "",
+     "note": "ʿayn · final (joined to the previous letter only)"
+    }
+   },
+   {
+    "exercise": 3,
+    "task": "Find the one-way letters",
+    "plain": true,
+    "method": "Underline every ا د ذ ر ز و in a word. Draw a break after each. Count the chains.",
+    "example": {
+     "ar": "ذهب",
+     "translit": "dh-h-b",
+     "note": "YES · break after ذ, 2 chains"
+    },
+    "contrast": {
+     "ar": "بيت",
+     "translit": "b-y-t",
+     "note": "NO · no one-way letter, 1 chain"
+    }
+   },
+   {
+    "exercise": 4,
+    "task": "Tell dot families apart",
+    "plain": true,
+    "method": "Cover the dots mentally. Say the family, then count dots above and below to choose the letter.",
+    "example": {
+     "ar": "ث",
+     "translit": "th",
+     "note": "tooth family · three dots above"
+    },
+    "contrast": {
+     "ar": "ن",
+     "translit": "n",
+     "note": "tooth family · one dot above"
+    }
+   },
+   {
+    "exercise": 5,
+    "task": "Contrast the hard sounds",
+    "plain": true,
+    "method": "Say each pair aloud with Listen: light then heavy (س ص), k then q (ك ق), h then ḥ (ه ح). Feel where your tongue and throat move.",
+    "example": {
+     "ar": "قلب",
+     "translit": "q-l-b",
+     "note": "heart · deep q"
+    },
+    "contrast": {
+     "ar": "كلب",
+     "translit": "k-l-b",
+     "note": "dog · k"
+    }
+   },
+   {
+    "exercise": 6,
+    "task": "Spell a word right to left",
+    "plain": true,
+    "method": "Start at the right, name each letter, and write them in order with hyphens. Reading from the left gives the wrong answer.",
+    "example": {
+     "ar": "نهر",
+     "translit": "n-h-r",
+     "note": "river · start at ن on the right"
+    },
+    "contrast": {
+     "ar": "نهر",
+     "translit": "r-h-n",
+     "note": "NO · read from the left"
+    }
+   },
+   {
+    "exercise": 7,
+    "task": "Chains plus spelling",
+    "plain": true,
+    "method": "Pick any word from the Put it together table. Mark the chains, spell it, then check meaning. Aim for under ten seconds.",
+    "example": {
+     "ar": "ورد",
+     "translit": "w-r-d",
+     "note": "roses · 3 chains, nothing joins"
+    }
+   }
+  ],
+  "exerciseFooter": "Not sure which letter it is? Check the body shape, then the dots, then the position in the word."
+ },
+ "cards": [
+  {
+   "id": "ch01-c001",
+   "front": {
+    "ar": "",
+    "en": "Which way is Arabic read?"
+   },
+   "back": {
+    "ar": "",
+    "en": "Right to left: start at the right end of the line"
+   },
+   "translit": "",
+   "tags": [
+    "direction"
+   ],
+   "source": "lesson:direction-and-words"
+  },
+  {
+   "id": "ch01-c002",
+   "front": {
+    "ar": "",
+    "en": "Does Arabic have capital letters?"
+   },
+   "back": {
+    "ar": "",
+    "en": "No -- a letter never changes size to mark a name or sentence start"
+   },
+   "translit": "",
+   "tags": [
+    "direction"
+   ],
+   "source": "lesson:direction-and-words"
+  },
+  {
+   "id": "ch01-c003",
+   "front": {
+    "ar": "بيت",
+    "en": "Which letter do you read first?"
+   },
+   "back": {
+    "ar": "ب",
+    "en": "baaʔ -- the letter at the right end"
+   },
+   "translit": "b",
+   "tags": [
+    "direction"
+   ],
+   "source": "lesson:direction-and-words",
+   "plain": true
+  },
+  {
+   "id": "ch01-c004",
+   "front": {
+    "ar": "",
+    "en": "What is cursive writing, and is Arabic cursive?"
+   },
+   "back": {
+    "ar": "",
+    "en": "Letters join to their neighbours inside a word; yes, Arabic is cursive (only six letters refuse to join the letter after them)"
+   },
+   "translit": "",
+   "tags": [
+    "direction"
+   ],
+   "source": "lesson:direction-and-words"
+  },
+  {
+   "id": "ch01-c005",
+   "front": {
+    "ar": "ا",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "alif -- long aa vowel letter (chapter 3)"
+   },
+   "translit": "aa",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c006",
+   "front": {
+    "ar": "ب",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "baaʔ -- b as in bat"
+   },
+   "translit": "b",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c007",
+   "front": {
+    "ar": "ت",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "taaʔ -- t as in top"
+   },
+   "translit": "t",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c008",
+   "front": {
+    "ar": "ث",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "thaaʔ -- th as in think"
+   },
+   "translit": "th",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c009",
+   "front": {
+    "ar": "ج",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "jiim -- j as in jam"
+   },
+   "translit": "j",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c010",
+   "front": {
+    "ar": "ح",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ḥaaʔ -- ḥ, tight whispered h"
+   },
+   "translit": "ḥ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c011",
+   "front": {
+    "ar": "خ",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "khaaʔ -- kh as in Scottish loch"
+   },
+   "translit": "kh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c012",
+   "front": {
+    "ar": "د",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "daal -- d as in day"
+   },
+   "translit": "d",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c013",
+   "front": {
+    "ar": "ذ",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "dhaal -- dh as th in this"
+   },
+   "translit": "dh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c014",
+   "front": {
+    "ar": "ر",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "raaʔ -- rolled r as in Spanish pero"
+   },
+   "translit": "r",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c015",
+   "front": {
+    "ar": "ز",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "zaay -- z as in zoo"
+   },
+   "translit": "z",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c016",
+   "front": {
+    "ar": "س",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "siin -- s as in sun"
+   },
+   "translit": "s",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c017",
+   "front": {
+    "ar": "ش",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "shiin -- sh as in ship"
+   },
+   "translit": "sh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c018",
+   "front": {
+    "ar": "ص",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ṣaad -- ṣ, heavy s"
+   },
+   "translit": "ṣ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c019",
+   "front": {
+    "ar": "ض",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ḍaad -- ḍ, heavy d"
+   },
+   "translit": "ḍ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c020",
+   "front": {
+    "ar": "ط",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ṭaaʔ -- ṭ, heavy t"
+   },
+   "translit": "ṭ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c021",
+   "front": {
+    "ar": "ظ",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ẓaaʔ -- ẓ, heavy dh"
+   },
+   "translit": "ẓ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c022",
+   "front": {
+    "ar": "ع",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ʿayn -- ʿ, squeezed throat sound"
+   },
+   "translit": "ʿ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c023",
+   "front": {
+    "ar": "غ",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ghayn -- gh, gargled sound like a French r"
+   },
+   "translit": "gh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c024",
+   "front": {
+    "ar": "ف",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "faaʔ -- f as in fan"
+   },
+   "translit": "f",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c025",
+   "front": {
+    "ar": "ق",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "qaaf -- q, a k from far back in the throat"
+   },
+   "translit": "q",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c026",
+   "front": {
+    "ar": "ك",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "kaaf -- k as in kite"
+   },
+   "translit": "k",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c027",
+   "front": {
+    "ar": "ل",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "laam -- l as in leaf"
+   },
+   "translit": "l",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c028",
+   "front": {
+    "ar": "م",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "miim -- m as in moon"
+   },
+   "translit": "m",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c029",
+   "front": {
+    "ar": "ن",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "nuun -- n as in net"
+   },
+   "translit": "n",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c030",
+   "front": {
+    "ar": "ه",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "haaʔ -- h as in hat"
+   },
+   "translit": "h",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c031",
+   "front": {
+    "ar": "و",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "waaw -- w as in water"
+   },
+   "translit": "w",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c032",
+   "front": {
+    "ar": "ي",
+    "en": "Name and sound?"
+   },
+   "back": {
+    "ar": "",
+    "en": "yaaʔ -- y as in yes"
+   },
+   "translit": "y",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c033",
+   "front": {
+    "ar": "",
+    "en": "Which letter is alif? (long aa vowel letter (chapter 3))"
+   },
+   "back": {
+    "ar": "ا",
+    "en": "alif"
+   },
+   "translit": "aa",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c034",
+   "front": {
+    "ar": "",
+    "en": "Which letter is baaʔ? (b as in bat)"
+   },
+   "back": {
+    "ar": "ب",
+    "en": "baaʔ"
+   },
+   "translit": "b",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c035",
+   "front": {
+    "ar": "",
+    "en": "Which letter is taaʔ? (t as in top)"
+   },
+   "back": {
+    "ar": "ت",
+    "en": "taaʔ"
+   },
+   "translit": "t",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c036",
+   "front": {
+    "ar": "",
+    "en": "Which letter is thaaʔ? (th as in think)"
+   },
+   "back": {
+    "ar": "ث",
+    "en": "thaaʔ"
+   },
+   "translit": "th",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c037",
+   "front": {
+    "ar": "",
+    "en": "Which letter is jiim? (j as in jam)"
+   },
+   "back": {
+    "ar": "ج",
+    "en": "jiim"
+   },
+   "translit": "j",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c038",
+   "front": {
+    "ar": "",
+    "en": "Which letter is ḥaaʔ? (ḥ, tight whispered h)"
+   },
+   "back": {
+    "ar": "ح",
+    "en": "ḥaaʔ"
+   },
+   "translit": "ḥ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c039",
+   "front": {
+    "ar": "",
+    "en": "Which letter is khaaʔ? (kh as in Scottish loch)"
+   },
+   "back": {
+    "ar": "خ",
+    "en": "khaaʔ"
+   },
+   "translit": "kh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c040",
+   "front": {
+    "ar": "",
+    "en": "Which letter is daal? (d as in day)"
+   },
+   "back": {
+    "ar": "د",
+    "en": "daal"
+   },
+   "translit": "d",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c041",
+   "front": {
+    "ar": "",
+    "en": "Which letter is dhaal? (dh as th in this)"
+   },
+   "back": {
+    "ar": "ذ",
+    "en": "dhaal"
+   },
+   "translit": "dh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c042",
+   "front": {
+    "ar": "",
+    "en": "Which letter is raaʔ? (rolled r as in Spanish pero)"
+   },
+   "back": {
+    "ar": "ر",
+    "en": "raaʔ"
+   },
+   "translit": "r",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c043",
+   "front": {
+    "ar": "",
+    "en": "Which letter is zaay? (z as in zoo)"
+   },
+   "back": {
+    "ar": "ز",
+    "en": "zaay"
+   },
+   "translit": "z",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c044",
+   "front": {
+    "ar": "",
+    "en": "Which letter is siin? (s as in sun)"
+   },
+   "back": {
+    "ar": "س",
+    "en": "siin"
+   },
+   "translit": "s",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c045",
+   "front": {
+    "ar": "",
+    "en": "Which letter is shiin? (sh as in ship)"
+   },
+   "back": {
+    "ar": "ش",
+    "en": "shiin"
+   },
+   "translit": "sh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c046",
+   "front": {
+    "ar": "",
+    "en": "Which letter is ṣaad? (ṣ, heavy s)"
+   },
+   "back": {
+    "ar": "ص",
+    "en": "ṣaad"
+   },
+   "translit": "ṣ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c047",
+   "front": {
+    "ar": "",
+    "en": "Which letter is ḍaad? (ḍ, heavy d)"
+   },
+   "back": {
+    "ar": "ض",
+    "en": "ḍaad"
+   },
+   "translit": "ḍ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c048",
+   "front": {
+    "ar": "",
+    "en": "Which letter is ṭaaʔ? (ṭ, heavy t)"
+   },
+   "back": {
+    "ar": "ط",
+    "en": "ṭaaʔ"
+   },
+   "translit": "ṭ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c049",
+   "front": {
+    "ar": "",
+    "en": "Which letter is ẓaaʔ? (ẓ, heavy dh)"
+   },
+   "back": {
+    "ar": "ظ",
+    "en": "ẓaaʔ"
+   },
+   "translit": "ẓ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c050",
+   "front": {
+    "ar": "",
+    "en": "Which letter is ʿayn? (ʿ, squeezed throat sound)"
+   },
+   "back": {
+    "ar": "ع",
+    "en": "ʿayn"
+   },
+   "translit": "ʿ",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c051",
+   "front": {
+    "ar": "",
+    "en": "Which letter is ghayn? (gh, gargled sound like a French r)"
+   },
+   "back": {
+    "ar": "غ",
+    "en": "ghayn"
+   },
+   "translit": "gh",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c052",
+   "front": {
+    "ar": "",
+    "en": "Which letter is faaʔ? (f as in fan)"
+   },
+   "back": {
+    "ar": "ف",
+    "en": "faaʔ"
+   },
+   "translit": "f",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c053",
+   "front": {
+    "ar": "",
+    "en": "Which letter is qaaf? (q, a k from far back in the throat)"
+   },
+   "back": {
+    "ar": "ق",
+    "en": "qaaf"
+   },
+   "translit": "q",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c054",
+   "front": {
+    "ar": "",
+    "en": "Which letter is kaaf? (k as in kite)"
+   },
+   "back": {
+    "ar": "ك",
+    "en": "kaaf"
+   },
+   "translit": "k",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c055",
+   "front": {
+    "ar": "",
+    "en": "Which letter is laam? (l as in leaf)"
+   },
+   "back": {
+    "ar": "ل",
+    "en": "laam"
+   },
+   "translit": "l",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c056",
+   "front": {
+    "ar": "",
+    "en": "Which letter is miim? (m as in moon)"
+   },
+   "back": {
+    "ar": "م",
+    "en": "miim"
+   },
+   "translit": "m",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c057",
+   "front": {
+    "ar": "",
+    "en": "Which letter is nuun? (n as in net)"
+   },
+   "back": {
+    "ar": "ن",
+    "en": "nuun"
+   },
+   "translit": "n",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c058",
+   "front": {
+    "ar": "",
+    "en": "Which letter is haaʔ? (h as in hat)"
+   },
+   "back": {
+    "ar": "ه",
+    "en": "haaʔ"
+   },
+   "translit": "h",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c059",
+   "front": {
+    "ar": "",
+    "en": "Which letter is waaw? (w as in water)"
+   },
+   "back": {
+    "ar": "و",
+    "en": "waaw"
+   },
+   "translit": "w",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c060",
+   "front": {
+    "ar": "",
+    "en": "Which letter is yaaʔ? (y as in yes)"
+   },
+   "back": {
+    "ar": "ي",
+    "en": "yaaʔ"
+   },
+   "translit": "y",
+   "tags": [
+    "letter",
+    "name"
+   ],
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-c061",
+   "front": {
+    "ar": "بـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "baaʔ -- initial (joins the next letter)"
+   },
+   "translit": "b",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c062",
+   "front": {
+    "ar": "ـبـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "baaʔ -- medial (joins both sides)"
+   },
+   "translit": "b",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c063",
+   "front": {
+    "ar": "ـب",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "baaʔ -- final (joins the previous letter)"
+   },
+   "translit": "b",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c064",
+   "front": {
+    "ar": "عـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ʿayn -- initial (joins the next letter)"
+   },
+   "translit": "ʿ",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c065",
+   "front": {
+    "ar": "ـعـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ʿayn -- medial (joins both sides)"
+   },
+   "translit": "ʿ",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c066",
+   "front": {
+    "ar": "ـع",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ʿayn -- final (joins the previous letter)"
+   },
+   "translit": "ʿ",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c067",
+   "front": {
+    "ar": "هـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "haaʔ -- initial (joins the next letter)"
+   },
+   "translit": "h",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c068",
+   "front": {
+    "ar": "ـهـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "haaʔ -- medial (joins both sides)"
+   },
+   "translit": "h",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c069",
+   "front": {
+    "ar": "ـه",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "haaʔ -- final (joins the previous letter)"
+   },
+   "translit": "h",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c070",
+   "front": {
+    "ar": "يـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "yaaʔ -- initial (joins the next letter)"
+   },
+   "translit": "y",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c071",
+   "front": {
+    "ar": "ـيـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "yaaʔ -- medial (joins both sides)"
+   },
+   "translit": "y",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c072",
+   "front": {
+    "ar": "ـي",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "yaaʔ -- final (joins the previous letter)"
+   },
+   "translit": "y",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c073",
+   "front": {
+    "ar": "سـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "siin -- initial (joins the next letter)"
+   },
+   "translit": "s",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c074",
+   "front": {
+    "ar": "ـسـ",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "siin -- medial (joins both sides)"
+   },
+   "translit": "s",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c075",
+   "front": {
+    "ar": "ـس",
+    "en": "Which letter, which shape?"
+   },
+   "back": {
+    "ar": "",
+    "en": "siin -- final (joins the previous letter)"
+   },
+   "translit": "s",
+   "tags": [
+    "form"
+   ],
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-c076",
+   "front": {
+    "ar": "ا",
+    "en": "Does it join the letter after it?"
+   },
+   "back": {
+    "ar": "",
+    "en": "No -- alif joins only the letter before it"
+   },
+   "translit": "aa",
+   "tags": [
+    "joining",
+    "one-way"
+   ],
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-c077",
+   "front": {
+    "ar": "د",
+    "en": "Does it join the letter after it?"
+   },
+   "back": {
+    "ar": "",
+    "en": "No -- daal joins only the letter before it"
+   },
+   "translit": "d",
+   "tags": [
+    "joining",
+    "one-way"
+   ],
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-c078",
+   "front": {
+    "ar": "ذ",
+    "en": "Does it join the letter after it?"
+   },
+   "back": {
+    "ar": "",
+    "en": "No -- dhaal joins only the letter before it"
+   },
+   "translit": "dh",
+   "tags": [
+    "joining",
+    "one-way"
+   ],
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-c079",
+   "front": {
+    "ar": "ر",
+    "en": "Does it join the letter after it?"
+   },
+   "back": {
+    "ar": "",
+    "en": "No -- raaʔ joins only the letter before it"
+   },
+   "translit": "r",
+   "tags": [
+    "joining",
+    "one-way"
+   ],
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-c080",
+   "front": {
+    "ar": "ز",
+    "en": "Does it join the letter after it?"
+   },
+   "back": {
+    "ar": "",
+    "en": "No -- zaay joins only the letter before it"
+   },
+   "translit": "z",
+   "tags": [
+    "joining",
+    "one-way"
+   ],
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-c081",
+   "front": {
+    "ar": "و",
+    "en": "Does it join the letter after it?"
+   },
+   "back": {
+    "ar": "",
+    "en": "No -- waaw joins only the letter before it"
+   },
+   "translit": "w",
+   "tags": [
+    "joining",
+    "one-way"
+   ],
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-c082",
+   "front": {
+    "ar": "",
+    "en": "Which six letters never join the letter after them?"
+   },
+   "back": {
+    "ar": "ا د ذ ر ز و",
+    "en": "alif, daal, dhaal, raaʔ, zaay, waaw"
+   },
+   "translit": "",
+   "tags": [
+    "joining",
+    "one-way"
+   ],
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-c083",
+   "front": {
+    "ar": "",
+    "en": "What happens right after a one-way letter?"
+   },
+   "back": {
+    "ar": "",
+    "en": "The chain breaks; the next letter starts a new chain"
+   },
+   "translit": "",
+   "tags": [
+    "joining"
+   ],
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-c084",
+   "front": {
+    "ar": "ذهب",
+    "en": "How many chains?"
+   },
+   "back": {
+    "ar": "",
+    "en": "2 chains -- ذ stands alone, then هب"
+   },
+   "translit": "dh-h-b",
+   "tags": [
+    "joining"
+   ],
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-c085",
+   "front": {
+    "ar": "باب",
+    "en": "How many chains?"
+   },
+   "back": {
+    "ar": "",
+    "en": "2 chains -- با, then the last ب alone"
+   },
+   "translit": "b-alif-b",
+   "tags": [
+    "joining"
+   ],
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-c086",
+   "front": {
+    "ar": "ورد",
+    "en": "How many chains?"
+   },
+   "back": {
+    "ar": "",
+    "en": "3 chains -- nothing joins"
+   },
+   "translit": "w-r-d",
+   "tags": [
+    "joining"
+   ],
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-c087",
+   "front": {
+    "ar": "ب ت ث ن ي",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ب 1 below · ت 2 above · ث 3 above · ن 1 above · ي 2 below"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c088",
+   "front": {
+    "ar": "ج ح خ",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ج 1 dot below · ح no dot · خ 1 dot above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c089",
+   "front": {
+    "ar": "د ذ",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "د no dot · ذ 1 dot above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c090",
+   "front": {
+    "ar": "ر ز",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ر no dot · ز 1 dot above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c091",
+   "front": {
+    "ar": "س ش",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "س no dot · ش 3 dots above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c092",
+   "front": {
+    "ar": "ص ض",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ص no dot · ض 1 dot above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c093",
+   "front": {
+    "ar": "ط ظ",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ط no dot · ظ 1 dot above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c094",
+   "front": {
+    "ar": "ع غ",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ع no dot · غ 1 dot above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c095",
+   "front": {
+    "ar": "ف ق",
+    "en": "Same body: how do the dots differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ف 1 dot above · ق 2 dots above"
+   },
+   "translit": "",
+   "tags": [
+    "dots"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c096",
+   "front": {
+    "ar": "ا ل",
+    "en": "No dots: how do they differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ا plain stick · ل has a curved foot"
+   },
+   "translit": "",
+   "tags": [
+    "look-alike"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c097",
+   "front": {
+    "ar": "د ر",
+    "en": "No dots: how do they differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "د sits on the line, angled · ر sweeps below the line"
+   },
+   "translit": "",
+   "tags": [
+    "look-alike"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c098",
+   "front": {
+    "ar": "ر و",
+    "en": "No dots: how do they differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ر simple curve · و has a closed loop"
+   },
+   "translit": "",
+   "tags": [
+    "look-alike"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c099",
+   "front": {
+    "ar": "ك ل",
+    "en": "No dots: how do they differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ك has a slanted stroke inside · ل has none"
+   },
+   "translit": "",
+   "tags": [
+    "look-alike"
+   ],
+   "source": "lesson:dot-families",
+   "plain": true
+  },
+  {
+   "id": "ch01-c100",
+   "front": {
+    "ar": "ح ه",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ح tight whispered throat h · ه light h as in hat"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c101",
+   "front": {
+    "ar": "خ ك",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "خ air rubs through (loch) · ك stops the air (k)"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c102",
+   "front": {
+    "ar": "غ خ",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "غ voiced gargle · خ whispered, no voice"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c103",
+   "front": {
+    "ar": "ق ك",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ق k from far back, deep · ك k further forward"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c104",
+   "front": {
+    "ar": "ع غ",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ع squeezed voiced throat sound · غ gargle"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c105",
+   "front": {
+    "ar": "س ص",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ص is heavy s: tongue back and up"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c106",
+   "front": {
+    "ar": "د ض",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ض is heavy d: tongue back and up"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c107",
+   "front": {
+    "ar": "ت ط",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ط is heavy t: tongue back and up"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c108",
+   "front": {
+    "ar": "ذ ظ",
+    "en": "How do these two sounds differ?"
+   },
+   "back": {
+    "ar": "",
+    "en": "ظ is heavy dh: tongue back and up"
+   },
+   "translit": "",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds",
+   "plain": true
+  },
+  {
+   "id": "ch01-c109",
+   "front": {
+    "ar": "",
+    "en": "What is ء (hamzah)?"
+   },
+   "back": {
+    "ar": "",
+    "en": "The glottal stop, a catch like uh-oh; taught fully in chapter 4"
+   },
+   "translit": "ʔ",
+   "tags": [
+    "hard-sound"
+   ],
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-c110",
+   "front": {
+    "ar": "بيت",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "b-y-t -- house"
+   },
+   "translit": "b-y-t",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c111",
+   "front": {
+    "ar": "باب",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "b-alif-b -- door"
+   },
+   "translit": "b-alif-b",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c112",
+   "front": {
+    "ar": "ولد",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "w-l-d -- boy"
+   },
+   "translit": "w-l-d",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c113",
+   "front": {
+    "ar": "ورد",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "w-r-d -- roses"
+   },
+   "translit": "w-r-d",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c114",
+   "front": {
+    "ar": "شمس",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "sh-m-s -- sun"
+   },
+   "translit": "sh-m-s",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c115",
+   "front": {
+    "ar": "قمر",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "q-m-r -- moon"
+   },
+   "translit": "q-m-r",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c116",
+   "front": {
+    "ar": "نهر",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "n-h-r -- river"
+   },
+   "translit": "n-h-r",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c117",
+   "front": {
+    "ar": "كلب",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "k-l-b -- dog"
+   },
+   "translit": "k-l-b",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c118",
+   "front": {
+    "ar": "جبل",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "j-b-l -- mountain"
+   },
+   "translit": "j-b-l",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c119",
+   "front": {
+    "ar": "بحر",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "b-ḥ-r -- sea"
+   },
+   "translit": "b-ḥ-r",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c120",
+   "front": {
+    "ar": "ذهب",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "dh-h-b -- gold"
+   },
+   "translit": "dh-h-b",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-c121",
+   "front": {
+    "ar": "زيت",
+    "en": "Spell it letter by letter"
+   },
+   "back": {
+    "ar": "",
+    "en": "z-y-t -- oil"
+   },
+   "translit": "z-y-t",
+   "tags": [
+    "word"
+   ],
+   "source": "lesson:put-it-together",
+   "plain": true
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ch01-q001",
+   "prompt": {
+    "en": "In which direction is Arabic read?"
+   },
+   "options": [
+    {
+     "en": "Right to left"
+    },
+    {
+     "en": "Left to right"
+    },
+    {
+     "en": "Top to bottom only"
+    },
+    {
+     "en": "It depends on the letter"
+    }
+   ],
+   "correct": 0,
+   "explanation": "Arabic is read from the right end of the line toward the left.",
+   "source": "lesson:direction-and-words"
+  },
+  {
+   "id": "ch01-q002",
+   "prompt": {
+    "en": "Which statement about Arabic letters is true?"
+   },
+   "options": [
+    {
+     "en": "Names start with a capital letter"
+    },
+    {
+     "en": "Arabic has no capital letters"
+    },
+    {
+     "en": "Every sentence starts with a capital letter"
+    },
+    {
+     "en": "Capital letters are written with extra dots"
+    }
+   ],
+   "correct": 1,
+   "explanation": "Arabic letters do not change size to mark names or sentence starts.",
+   "source": "lesson:direction-and-words"
+  },
+  {
+   "id": "ch01-q003",
+   "prompt": {
+    "en": "You are reading this word. Which letter do you read first?",
+    "ar": "بيت"
+   },
+   "options": [
+    {
+     "ar": "ي"
+    },
+    {
+     "ar": "ت"
+    },
+    {
+     "ar": "ب"
+    }
+   ],
+   "correct": 2,
+   "explanation": "You start at the right end, so the first letter is ب (baaʔ). The word is b-y-t.",
+   "source": "lesson:direction-and-words",
+   "plain": true
+  },
+  {
+   "id": "ch01-q004",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "ث"
+   },
+   "options": [
+    {
+     "en": "taaʔ"
+    },
+    {
+     "en": "baaʔ"
+    },
+    {
+     "en": "nuun"
+    },
+    {
+     "en": "thaaʔ"
+    }
+   ],
+   "correct": 3,
+   "explanation": "Three dots above a tooth shape is thaaʔ. Two dots would be taaʔ.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q005",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "ج"
+   },
+   "options": [
+    {
+     "en": "jiim"
+    },
+    {
+     "en": "ḥaaʔ"
+    },
+    {
+     "en": "khaaʔ"
+    },
+    {
+     "en": "ʿayn"
+    }
+   ],
+   "correct": 0,
+   "explanation": "One dot inside the hook is jiim. ح has no dot and خ has a dot above.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q006",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "ز"
+   },
+   "options": [
+    {
+     "en": "raaʔ"
+    },
+    {
+     "en": "zaay"
+    },
+    {
+     "en": "daal"
+    },
+    {
+     "en": "dhaal"
+    }
+   ],
+   "correct": 1,
+   "explanation": "zaay is raaʔ with one dot above.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q007",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "ش"
+   },
+   "options": [
+    {
+     "en": "siin"
+    },
+    {
+     "en": "ṣaad"
+    },
+    {
+     "en": "shiin"
+    },
+    {
+     "en": "ḍaad"
+    }
+   ],
+   "correct": 2,
+   "explanation": "shiin is siin with three dots above.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q008",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "غ"
+   },
+   "options": [
+    {
+     "en": "ʿayn"
+    },
+    {
+     "en": "faaʔ"
+    },
+    {
+     "en": "qaaf"
+    },
+    {
+     "en": "ghayn"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ghayn is ʿayn with one dot above.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q009",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "ق"
+   },
+   "options": [
+    {
+     "en": "qaaf"
+    },
+    {
+     "en": "faaʔ"
+    },
+    {
+     "en": "kaaf"
+    },
+    {
+     "en": "waaw"
+    }
+   ],
+   "correct": 0,
+   "explanation": "qaaf has two dots above its loop. faaʔ has only one.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q010",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "ن"
+   },
+   "options": [
+    {
+     "en": "baaʔ"
+    },
+    {
+     "en": "nuun"
+    },
+    {
+     "en": "yaaʔ"
+    },
+    {
+     "en": "taaʔ"
+    }
+   ],
+   "correct": 1,
+   "explanation": "nuun has one dot above its bowl.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q011",
+   "prompt": {
+    "en": "What is this letter called?",
+    "ar": "ظ"
+   },
+   "options": [
+    {
+     "en": "ṭaaʔ"
+    },
+    {
+     "en": "ḍaad"
+    },
+    {
+     "en": "ẓaaʔ"
+    },
+    {
+     "en": "dhaal"
+    }
+   ],
+   "correct": 2,
+   "explanation": "ẓaaʔ is ṭaaʔ with one dot above.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q012",
+   "prompt": {
+    "en": "What sound does this letter make?",
+    "ar": "ذ"
+   },
+   "options": [
+    {
+     "en": "d as in day"
+    },
+    {
+     "en": "th as in think"
+    },
+    {
+     "en": "z as in zoo"
+    },
+    {
+     "en": "dh as th in this"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ذ is the voiced th of this; ث is the th of think.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q013",
+   "prompt": {
+    "en": "What sound does this letter make?",
+    "ar": "ث"
+   },
+   "options": [
+    {
+     "en": "th as in think"
+    },
+    {
+     "en": "dh as th in this"
+    },
+    {
+     "en": "t as in top"
+    },
+    {
+     "en": "s as in sun"
+    }
+   ],
+   "correct": 0,
+   "explanation": "ث is the voiceless th of think.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q014",
+   "prompt": {
+    "en": "What sound does this letter make?",
+    "ar": "ج"
+   },
+   "options": [
+    {
+     "en": "sh as in ship"
+    },
+    {
+     "en": "j as in jam"
+    },
+    {
+     "en": "g as in go"
+    },
+    {
+     "en": "ch as in chair"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ج is the j of jam.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q015",
+   "prompt": {
+    "en": "What sound does this letter make?",
+    "ar": "ك"
+   },
+   "options": [
+    {
+     "en": "q, a deeper k"
+    },
+    {
+     "en": "kh as in loch"
+    },
+    {
+     "en": "k as in kite"
+    },
+    {
+     "en": "g as in go"
+    }
+   ],
+   "correct": 2,
+   "explanation": "ك is the ordinary k; ق is the deeper one.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q016",
+   "prompt": {
+    "en": "What sound does this letter make?",
+    "ar": "ش"
+   },
+   "options": [
+    {
+     "en": "s as in sun"
+    },
+    {
+     "en": "heavy s"
+    },
+    {
+     "en": "ch as in chair"
+    },
+    {
+     "en": "sh as in ship"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ش is sh.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q017",
+   "prompt": {
+    "en": "What sound does this letter make?",
+    "ar": "و"
+   },
+   "options": [
+    {
+     "en": "w as in water"
+    },
+    {
+     "en": "y as in yes"
+    },
+    {
+     "en": "rolled r"
+    },
+    {
+     "en": "h as in hat"
+    }
+   ],
+   "correct": 0,
+   "explanation": "و is w as a consonant.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q018",
+   "prompt": {
+    "en": "Which letter makes the sound sh as in ship?"
+   },
+   "options": [
+    {
+     "ar": "س"
+    },
+    {
+     "ar": "ش"
+    },
+    {
+     "ar": "ص"
+    },
+    {
+     "ar": "ث"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ش is shiin; the others are s, heavy s and th.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q019",
+   "prompt": {
+    "en": "Which letter makes kh as in Scottish loch?"
+   },
+   "options": [
+    {
+     "ar": "ح"
+    },
+    {
+     "ar": "ك"
+    },
+    {
+     "ar": "خ"
+    },
+    {
+     "ar": "غ"
+    }
+   ],
+   "correct": 2,
+   "explanation": "خ is khaaʔ; ح is the tight whispered h and غ is voiced.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q020",
+   "prompt": {
+    "en": "Which letter makes j as in jam?"
+   },
+   "options": [
+    {
+     "ar": "ح"
+    },
+    {
+     "ar": "خ"
+    },
+    {
+     "ar": "ز"
+    },
+    {
+     "ar": "ج"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ج is jiim.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q021",
+   "prompt": {
+    "en": "Which letter makes th as in think?"
+   },
+   "options": [
+    {
+     "ar": "ث"
+    },
+    {
+     "ar": "ذ"
+    },
+    {
+     "ar": "ت"
+    },
+    {
+     "ar": "س"
+    }
+   ],
+   "correct": 0,
+   "explanation": "ث is thaaʔ; ذ is the th of this.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q022",
+   "prompt": {
+    "en": "Which letter makes th as in this?"
+   },
+   "options": [
+    {
+     "ar": "ث"
+    },
+    {
+     "ar": "ذ"
+    },
+    {
+     "ar": "د"
+    },
+    {
+     "ar": "ز"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ذ is dhaal, the voiced th.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q023",
+   "prompt": {
+    "en": "Which letter makes f as in fan?"
+   },
+   "options": [
+    {
+     "ar": "ق"
+    },
+    {
+     "ar": "ب"
+    },
+    {
+     "ar": "ف"
+    },
+    {
+     "ar": "و"
+    }
+   ],
+   "correct": 2,
+   "explanation": "ف is faaʔ, one dot above; ق has two dots and is the deep k.",
+   "source": "lesson:the-alphabet"
+  },
+  {
+   "id": "ch01-q024",
+   "prompt": {
+    "en": "In the tooth family, which letter has one dot below?"
+   },
+   "options": [
+    {
+     "ar": "ت"
+    },
+    {
+     "ar": "ث"
+    },
+    {
+     "ar": "ي"
+    },
+    {
+     "ar": "ب"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ب (baaʔ) has one dot below. ي has two below.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q025",
+   "prompt": {
+    "en": "Which tooth-family letter has three dots above?"
+   },
+   "options": [
+    {
+     "ar": "ث"
+    },
+    {
+     "ar": "ب"
+    },
+    {
+     "ar": "ت"
+    },
+    {
+     "ar": "ن"
+    }
+   ],
+   "correct": 0,
+   "explanation": "ث (thaaʔ) has three dots above.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q026",
+   "prompt": {
+    "en": "Which letter has two dots below?"
+   },
+   "options": [
+    {
+     "ar": "ب"
+    },
+    {
+     "ar": "ي"
+    },
+    {
+     "ar": "ت"
+    },
+    {
+     "ar": "ن"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ي (yaaʔ) has two dots below. ت has two dots above.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q027",
+   "prompt": {
+    "en": "Which of ج ح خ has no dot at all?"
+   },
+   "options": [
+    {
+     "ar": "ج"
+    },
+    {
+     "ar": "خ"
+    },
+    {
+     "ar": "ح"
+    }
+   ],
+   "correct": 2,
+   "explanation": "ح (ḥaaʔ) is the plain one; ج has a dot below and خ above.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q028",
+   "prompt": {
+    "en": "Which letter is د plus one dot above?"
+   },
+   "options": [
+    {
+     "ar": "ر"
+    },
+    {
+     "ar": "ز"
+    },
+    {
+     "ar": "ل"
+    },
+    {
+     "ar": "ذ"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ذ (dhaal) is د with one dot above.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q029",
+   "prompt": {
+    "en": "Which letter is ر plus one dot above?"
+   },
+   "options": [
+    {
+     "ar": "ز"
+    },
+    {
+     "ar": "ذ"
+    },
+    {
+     "ar": "ن"
+    },
+    {
+     "ar": "و"
+    }
+   ],
+   "correct": 0,
+   "explanation": "ز (zaay) is ر with one dot above.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q030",
+   "prompt": {
+    "en": "Which letter is س plus three dots above?"
+   },
+   "options": [
+    {
+     "ar": "ث"
+    },
+    {
+     "ar": "ش"
+    },
+    {
+     "ar": "س"
+    },
+    {
+     "ar": "ص"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ش (shiin) is س with three dots above.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q031",
+   "prompt": {
+    "en": "Which letter has two dots above and sounds like a deep k?"
+   },
+   "options": [
+    {
+     "ar": "ف"
+    },
+    {
+     "ar": "ك"
+    },
+    {
+     "ar": "ق"
+    },
+    {
+     "ar": "ن"
+    }
+   ],
+   "correct": 2,
+   "explanation": "ق (qaaf) has two dots; ف has one.",
+   "source": "lesson:dot-families"
+  },
+  {
+   "id": "ch01-q032",
+   "prompt": {
+    "en": "Which of these letters does NOT join the letter after it?"
+   },
+   "options": [
+    {
+     "ar": "ب"
+    },
+    {
+     "ar": "س"
+    },
+    {
+     "ar": "م"
+    },
+    {
+     "ar": "ر"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ر is one of the six one-way letters.",
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-q033",
+   "prompt": {
+    "en": "Which of these letters does NOT join the letter after it?"
+   },
+   "options": [
+    {
+     "ar": "ا"
+    },
+    {
+     "ar": "ك"
+    },
+    {
+     "ar": "ل"
+    },
+    {
+     "ar": "ن"
+    }
+   ],
+   "correct": 0,
+   "explanation": "alif is a one-way letter.",
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-q034",
+   "prompt": {
+    "en": "Which of these letters joins the letter after it?"
+   },
+   "options": [
+    {
+     "ar": "ا"
+    },
+    {
+     "ar": "س"
+    },
+    {
+     "ar": "د"
+    },
+    {
+     "ar": "و"
+    }
+   ],
+   "correct": 1,
+   "explanation": "س joins both ways; the other three are one-way letters.",
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-q035",
+   "prompt": {
+    "en": "How many letters join only the letter before them?"
+   },
+   "options": [
+    {
+     "en": "Four"
+    },
+    {
+     "en": "Eight"
+    },
+    {
+     "en": "Six"
+    },
+    {
+     "en": "Twenty-two"
+    }
+   ],
+   "correct": 2,
+   "explanation": "Six: alif, daal, dhaal, raaʔ, zaay, waaw.",
+   "source": "lesson:joining-rules"
+  },
+  {
+   "id": "ch01-q036",
+   "prompt": {
+    "en": "Which list is exactly the six one-way letters?"
+   },
+   "options": [
+    {
+     "ar": "ا د ر ز و ل"
+    },
+    {
+     "ar": "ا ب د ذ ر ز"
+    },
+    {
+     "ar": "د ذ ر ز و س"
+    },
+    {
+     "ar": "ا د ذ ر ز و"
+    }
+   ],
+   "correct": 3,
+   "explanation": "The six are alif, daal, dhaal, raaʔ, zaay and waaw. The other lists include a letter that joins both ways (ل, ب, س) or leave one out.",
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-q037",
+   "prompt": {
+    "en": "How many unbroken chains does this word have?",
+    "ar": "بيت"
+   },
+   "options": [
+    {
+     "en": "1"
+    },
+    {
+     "en": "2"
+    },
+    {
+     "en": "3"
+    },
+    {
+     "en": "4"
+    }
+   ],
+   "correct": 0,
+   "explanation": "No one-way letter, so all three letters join: 1 chain.",
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-q038",
+   "prompt": {
+    "en": "How many unbroken chains does this word have?",
+    "ar": "باب"
+   },
+   "options": [
+    {
+     "en": "1"
+    },
+    {
+     "en": "2"
+    },
+    {
+     "en": "3"
+    },
+    {
+     "en": "4"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ب joins ا, then the chain breaks after ا; the last ب stands alone: 2 chains.",
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-q039",
+   "prompt": {
+    "en": "How many unbroken chains does this word have?",
+    "ar": "ورد"
+   },
+   "options": [
+    {
+     "en": "1"
+    },
+    {
+     "en": "2"
+    },
+    {
+     "en": "3"
+    },
+    {
+     "en": "4"
+    }
+   ],
+   "correct": 2,
+   "explanation": "و, ر and د are all one-way letters, so nothing joins: 3 chains.",
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-q040",
+   "prompt": {
+    "en": "How many unbroken chains does this word have?",
+    "ar": "ذهب"
+   },
+   "options": [
+    {
+     "en": "1"
+    },
+    {
+     "en": "3"
+    },
+    {
+     "en": "4"
+    },
+    {
+     "en": "2"
+    }
+   ],
+   "correct": 3,
+   "explanation": "The chain breaks after ذ; هب is a second chain.",
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-q041",
+   "prompt": {
+    "en": "How many unbroken chains does this word have?",
+    "ar": "دار"
+   },
+   "options": [
+    {
+     "en": "3"
+    },
+    {
+     "en": "1"
+    },
+    {
+     "en": "2"
+    },
+    {
+     "en": "4"
+    }
+   ],
+   "correct": 0,
+   "explanation": "د and ا and ر are all one-way letters: 3 chains.",
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-q042",
+   "prompt": {
+    "en": "How many unbroken chains does this word have?",
+    "ar": "وقت"
+   },
+   "options": [
+    {
+     "en": "1"
+    },
+    {
+     "en": "2"
+    },
+    {
+     "en": "3"
+    },
+    {
+     "en": "4"
+    }
+   ],
+   "correct": 1,
+   "explanation": "و stands alone; قت is a chain.",
+   "source": "lesson:joining-rules",
+   "plain": true
+  },
+  {
+   "id": "ch01-q043",
+   "prompt": {
+    "en": "Which shape position is this?",
+    "ar": "ـبـ"
+   },
+   "options": [
+    {
+     "en": "Isolated"
+    },
+    {
+     "en": "Initial"
+    },
+    {
+     "en": "Medial"
+    },
+    {
+     "en": "Final"
+    }
+   ],
+   "correct": 2,
+   "explanation": "A tatweel on both sides means joined on both sides: medial.",
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-q044",
+   "prompt": {
+    "en": "Which shape position is this?",
+    "ar": "بـ"
+   },
+   "options": [
+    {
+     "en": "Isolated"
+    },
+    {
+     "en": "Medial"
+    },
+    {
+     "en": "Final"
+    },
+    {
+     "en": "Initial"
+    }
+   ],
+   "correct": 3,
+   "explanation": "A tatweel on the left only: it starts a chain and joins the next letter.",
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-q045",
+   "prompt": {
+    "en": "Which shape position is this?",
+    "ar": "ـب"
+   },
+   "options": [
+    {
+     "en": "Final"
+    },
+    {
+     "en": "Isolated"
+    },
+    {
+     "en": "Initial"
+    },
+    {
+     "en": "Medial"
+    }
+   ],
+   "correct": 0,
+   "explanation": "A tatweel on the right only: it ends a chain and joins the previous letter.",
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-q046",
+   "prompt": {
+    "en": "Which shape position is this?",
+    "ar": "ـعـ"
+   },
+   "options": [
+    {
+     "en": "Isolated"
+    },
+    {
+     "en": "Medial"
+    },
+    {
+     "en": "Initial"
+    },
+    {
+     "en": "Final"
+    }
+   ],
+   "correct": 1,
+   "explanation": "Both sides joined: medial form of ʿayn.",
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-q047",
+   "prompt": {
+    "en": "Which shape position is this?",
+    "ar": "هـ"
+   },
+   "options": [
+    {
+     "en": "Isolated"
+    },
+    {
+     "en": "Medial"
+    },
+    {
+     "en": "Initial"
+    },
+    {
+     "en": "Final"
+    }
+   ],
+   "correct": 2,
+   "explanation": "A line on the left only: initial form of haaʔ.",
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-q048",
+   "prompt": {
+    "en": "Which shape position is this?",
+    "ar": "ـي"
+   },
+   "options": [
+    {
+     "en": "Isolated"
+    },
+    {
+     "en": "Initial"
+    },
+    {
+     "en": "Medial"
+    },
+    {
+     "en": "Final"
+    }
+   ],
+   "correct": 3,
+   "explanation": "A line on the right only: final form of yaaʔ.",
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-q049",
+   "prompt": {
+    "en": "Which shape of baaʔ do you use at the start of a word when it joins the next letter?"
+   },
+   "options": [
+    {
+     "ar": "بـ"
+    },
+    {
+     "ar": "ـبـ"
+    },
+    {
+     "ar": "ـب"
+    }
+   ],
+   "correct": 0,
+   "explanation": "Initial: a line on the left, joining the next letter.",
+   "source": "lesson:four-forms",
+   "plain": true
+  },
+  {
+   "id": "ch01-q050",
+   "prompt": {
+    "en": "Which letter is the heavy partner of س?"
+   },
+   "options": [
+    {
+     "ar": "ش"
+    },
+    {
+     "ar": "ص"
+    },
+    {
+     "ar": "ث"
+    },
+    {
+     "ar": "ز"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ص (ṣaad) is the heavy s.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q051",
+   "prompt": {
+    "en": "Which letter is the heavy partner of ت?"
+   },
+   "options": [
+    {
+     "ar": "ث"
+    },
+    {
+     "ar": "ظ"
+    },
+    {
+     "ar": "ط"
+    },
+    {
+     "ar": "ض"
+    }
+   ],
+   "correct": 2,
+   "explanation": "ط (ṭaaʔ) is the heavy t.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q052",
+   "prompt": {
+    "en": "Which letter is the heavy partner of د?"
+   },
+   "options": [
+    {
+     "ar": "ط"
+    },
+    {
+     "ar": "ذ"
+    },
+    {
+     "ar": "ظ"
+    },
+    {
+     "ar": "ض"
+    }
+   ],
+   "correct": 3,
+   "explanation": "ض (ḍaad) is the heavy d.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q053",
+   "prompt": {
+    "en": "Which letter is the heavy partner of ذ?"
+   },
+   "options": [
+    {
+     "ar": "ظ"
+    },
+    {
+     "ar": "ز"
+    },
+    {
+     "ar": "ض"
+    },
+    {
+     "ar": "ط"
+    }
+   ],
+   "correct": 0,
+   "explanation": "ظ (ẓaaʔ) is the heavy dh.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q054",
+   "prompt": {
+    "en": "The words قلب (heart) and كلب (dog) differ in which sounds?"
+   },
+   "options": [
+    {
+     "en": "kh against k"
+    },
+    {
+     "en": "q (deep k) against k"
+    },
+    {
+     "en": "ṭ against t"
+    },
+    {
+     "en": "gh against ʿ"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ق is the k from far back; ك is the ordinary k.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q055",
+   "prompt": {
+    "en": "Which letter is the light, relaxed h as in hat?"
+   },
+   "options": [
+    {
+     "ar": "ح"
+    },
+    {
+     "ar": "خ"
+    },
+    {
+     "ar": "ه"
+    },
+    {
+     "ar": "ع"
+    }
+   ],
+   "correct": 2,
+   "explanation": "ه is the soft h; ح is tight and whispered.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q056",
+   "prompt": {
+    "en": "Which letter is the voiced, gargle-like partner of خ?"
+   },
+   "options": [
+    {
+     "ar": "ع"
+    },
+    {
+     "ar": "ق"
+    },
+    {
+     "ar": "ح"
+    },
+    {
+     "ar": "غ"
+    }
+   ],
+   "correct": 3,
+   "explanation": "غ is خ with voice added.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q057",
+   "prompt": {
+    "en": "Which letter is the squeezed throat sound with no English twin?"
+   },
+   "options": [
+    {
+     "ar": "ع"
+    },
+    {
+     "ar": "ا"
+    },
+    {
+     "ar": "ه"
+    },
+    {
+     "ar": "غ"
+    }
+   ],
+   "correct": 0,
+   "explanation": "ع (ʿayn) is a voiced, squeezed throat sound.",
+   "source": "lesson:hard-sounds"
+  },
+  {
+   "id": "ch01-q058",
+   "prompt": {
+    "en": "Spell this word letter by letter, starting at the right.",
+    "ar": "بيت"
+   },
+   "options": [
+    {
+     "en": "t-y-b"
+    },
+    {
+     "en": "b-y-t"
+    },
+    {
+     "en": "b-t-y"
+    },
+    {
+     "en": "y-b-t"
+    }
+   ],
+   "correct": 1,
+   "explanation": "Start at the right: b-y-t (house). Reading from the left gives the wrong order.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q059",
+   "prompt": {
+    "en": "Spell this word letter by letter, starting at the right.",
+    "ar": "نهر"
+   },
+   "options": [
+    {
+     "en": "r-h-n"
+    },
+    {
+     "en": "n-r-h"
+    },
+    {
+     "en": "n-h-r"
+    },
+    {
+     "en": "h-n-r"
+    }
+   ],
+   "correct": 2,
+   "explanation": "Start at the right: n-h-r (river). Reading from the left gives the wrong order.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q060",
+   "prompt": {
+    "en": "Spell this word letter by letter, starting at the right.",
+    "ar": "ولد"
+   },
+   "options": [
+    {
+     "en": "d-l-w"
+    },
+    {
+     "en": "w-d-l"
+    },
+    {
+     "en": "l-w-d"
+    },
+    {
+     "en": "w-l-d"
+    }
+   ],
+   "correct": 3,
+   "explanation": "Start at the right: w-l-d (boy). Reading from the left gives the wrong order.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q061",
+   "prompt": {
+    "en": "Spell this word letter by letter, starting at the right.",
+    "ar": "شمس"
+   },
+   "options": [
+    {
+     "en": "sh-m-s"
+    },
+    {
+     "en": "s-m-sh"
+    },
+    {
+     "en": "sh-s-m"
+    },
+    {
+     "en": "m-sh-s"
+    }
+   ],
+   "correct": 0,
+   "explanation": "Start at the right: sh-m-s (sun). Reading from the left gives the wrong order.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q062",
+   "prompt": {
+    "en": "Spell this word letter by letter, starting at the right.",
+    "ar": "ذهب"
+   },
+   "options": [
+    {
+     "en": "b-h-dh"
+    },
+    {
+     "en": "dh-h-b"
+    },
+    {
+     "en": "z-h-b"
+    },
+    {
+     "en": "dh-b-h"
+    }
+   ],
+   "correct": 1,
+   "explanation": "Start at the right: dh-h-b (gold). Reading from the left gives the wrong order.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q063",
+   "prompt": {
+    "en": "Spell this word letter by letter, starting at the right.",
+    "ar": "زيت"
+   },
+   "options": [
+    {
+     "en": "r-y-t"
+    },
+    {
+     "en": "z-t-y"
+    },
+    {
+     "en": "z-y-t"
+    },
+    {
+     "en": "t-y-z"
+    }
+   ],
+   "correct": 2,
+   "explanation": "Start at the right: z-y-t (oil). Reading from the left gives the wrong order.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q064",
+   "prompt": {
+    "en": "Which Arabic word is spelled k-l-b?"
+   },
+   "options": [
+    {
+     "ar": "كلب"
+    },
+    {
+     "ar": "قلب"
+    },
+    {
+     "ar": "كتب"
+    }
+   ],
+   "correct": 0,
+   "explanation": "ك (k) then ل (l) then ب (b). قلب starts with q; كتب has ت in the middle.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q065",
+   "prompt": {
+    "en": "Which Arabic word is spelled b-y-t?"
+   },
+   "options": [
+    {
+     "ar": "بنت"
+    },
+    {
+     "ar": "بيت"
+    },
+    {
+     "ar": "بين"
+    }
+   ],
+   "correct": 1,
+   "explanation": "ب ي ت: yaaʔ has two dots below. بنت has ن (one dot above) in the middle.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q066",
+   "prompt": {
+    "en": "These separate letters, read right to left and joined, make which word?",
+    "ar": "ن ه ر"
+   },
+   "options": [
+    {
+     "ar": "رهن"
+    },
+    {
+     "ar": "هنر"
+    },
+    {
+     "ar": "نهر"
+    },
+    {
+     "ar": "نره"
+    }
+   ],
+   "correct": 2,
+   "explanation": "Read the separate letters from the right: ن then ه then ر. Joined, that is نهر (river). The other options use the same letters in a different order. ن and ه join, and the final ر ends the chain.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q067",
+   "prompt": {
+    "en": "These separate letters, read right to left and joined, make which word?",
+    "ar": "ك ل ب"
+   },
+   "options": [
+    {
+     "ar": "بلك"
+    },
+    {
+     "ar": "كلب"
+    },
+    {
+     "ar": "لكب"
+    },
+    {
+     "ar": "كبل"
+    }
+   ],
+   "correct": 1,
+   "explanation": "From the right: ك, then ل, then ب, so كلب (dog). The other options reorder the letters. All three letters join, so this is one chain.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  },
+  {
+   "id": "ch01-q068",
+   "prompt": {
+    "en": "These separate letters, read right to left and joined, make which word?",
+    "ar": "ذ ه ب"
+   },
+   "options": [
+    {
+     "ar": "هبذ"
+    },
+    {
+     "ar": "بهذ"
+    },
+    {
+     "ar": "ذهب"
+    },
+    {
+     "ar": "ذبه"
+    }
+   ],
+   "correct": 2,
+   "explanation": "From the right: ذ, ه, ب. Joined, ذ stands alone because it is a one-way letter, and ه joins ب after it: ذهب (gold). The others change the order.",
+   "source": "lesson:put-it-together",
+   "plain": true
+  }
+ ]
+}
