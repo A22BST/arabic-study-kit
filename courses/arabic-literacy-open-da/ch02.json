@@ -165,6 +165,62 @@
         ]
       },
       {
+        "id": "hear-all-syllables",
+        "only": "da",
+        "heading": "Lyt: alle bogstaver med de tre vokaler",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Tryk på en stavelse for at høre den, og sig den højt bagefter. Tag ét bogstav ad gangen: a, u, i. I første række står der en lille hamzah (ء) på alif. Det er lyden ʔ, et lille stop i stemmen, som du lærer mere om i kapitel 4."
+          },
+          {
+            "type": "table",
+            "tap": true,
+            "columns": [
+              "fatḥah · a",
+              "ḍammah · u",
+              "kasrah · i"
+            ],
+            "rows": [
+                    ["أَ ʔa","أُ ʔu","إِ ʔi"],
+                    ["بَ ba","بُ bu","بِ bi"],
+                    ["تَ ta","تُ tu","تِ ti"],
+                    ["ثَ tha","ثُ thu","ثِ thi"],
+                    ["جَ ja","جُ ju","جِ ji"],
+                    ["حَ ḥa","حُ ḥu","حِ ḥi"],
+                    ["خَ kha","خُ khu","خِ khi"],
+                    ["دَ da","دُ du","دِ di"],
+                    ["ذَ dha","ذُ dhu","ذِ dhi"],
+                    ["رَ ra","رُ ru","رِ ri"],
+                    ["زَ za","زُ zu","زِ zi"],
+                    ["سَ sa","سُ su","سِ si"],
+                    ["شَ sha","شُ shu","شِ shi"],
+                    ["صَ ṣa","صُ ṣu","صِ ṣi"],
+                    ["ضَ ḍa","ضُ ḍu","ضِ ḍi"],
+                    ["طَ ṭa","طُ ṭu","طِ ṭi"],
+                    ["ظَ ẓa","ظُ ẓu","ظِ ẓi"],
+                    ["عَ ʿa","عُ ʿu","عِ ʿi"],
+                    ["غَ gha","غُ ghu","غِ ghi"],
+                    ["فَ fa","فُ fu","فِ fi"],
+                    ["قَ qa","قُ qu","قِ qi"],
+                    ["كَ ka","كُ ku","كِ ki"],
+                    ["لَ la","لُ lu","لِ li"],
+                    ["مَ ma","مُ mu","مِ mi"],
+                    ["نَ na","نُ nu","نِ ni"],
+                    ["وَ wa","وُ wu","وِ wi"],
+                    ["هَ ha","هُ hu","هِ hi"],
+                    ["يَ ya","يُ yu","يِ yi"]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "De dybe bogstaver.",
+            "text": "Efter ص ض ط ظ ق, og ofte efter ر خ غ, lyder a'et dybt og rundt. Hos denne oplæser kan det næsten lyde som å, men det er stadig et a."
+          }
+        ]
+      },
+      {
         "id": "sukuun",
         "heading": "Sukuun: ingen vokal",
         "blocks": [
@@ -211,6 +267,57 @@
             "tone": "warn",
             "title": "Almindelig fejl: at tilføje en vokal til et bogstav med sukuun.",
             "text": "En cirkel betyder stop, ikke \"pres lige et lille a ind\". At læse مَنْ som \"ma na\" eller \"man-e\" er forkert. Hvis arabisk ville have en vokal dér, ville der stå en."
+          },
+          {
+            "type": "text",
+            "text": "Her siger oplæseren en kort vokal og derefter bogstavet med sukuun: ab, ub, ib. Sådan hører du bogstavets egen lyd, uden vokal bagefter. Tryk på en stavelse, og sig den højt.",
+            "only": "da"
+          },
+          {
+            "type": "table",
+            "tap": true,
+            "columns": [
+              "a + sukuun",
+              "u + sukuun",
+              "i + sukuun"
+            ],
+            "rows": [
+                        ["أَبْ ʔab","أُبْ ʔub","إِبْ ʔib"],
+                        ["أَتْ ʔat","أُتْ ʔut","إِتْ ʔit"],
+                        ["أَثْ ʔath","أُثْ ʔuth","إِثْ ʔith"],
+                        ["أَجْ ʔaj","أُجْ ʔuj","إِجْ ʔij"],
+                        ["أَحْ ʔaḥ","أُحْ ʔuḥ","إِحْ ʔiḥ"],
+                        ["أَخْ ʔakh","أُخْ ʔukh","إِخْ ʔikh"],
+                        ["أَدْ ʔad","أُدْ ʔud","إِدْ ʔid"],
+                        ["أَذْ ʔadh","أُذْ ʔudh","إِذْ ʔidh"],
+                        ["أَرْ ʔar","أُرْ ʔur","إِرْ ʔir"],
+                        ["أَزْ ʔaz","أُزْ ʔuz","إِزْ ʔiz"],
+                        ["أَسْ ʔas","أُسْ ʔus","إِسْ ʔis"],
+                        ["أَشْ ʔash","أُشْ ʔush","إِشْ ʔish"],
+                        ["أَصْ ʔaṣ","أُصْ ʔuṣ","إِصْ ʔiṣ"],
+                        ["أَضْ ʔaḍ","أُضْ ʔuḍ","إِضْ ʔiḍ"],
+                        ["أَطْ ʔaṭ","أُطْ ʔuṭ","إِطْ ʔiṭ"],
+                        ["أَظْ ʔaẓ","أُظْ ʔuẓ","إِظْ ʔiẓ"],
+                        ["أَعْ ʔaʿ","أُعْ ʔuʿ","إِعْ ʔiʿ"],
+                        ["أَغْ ʔagh","أُغْ ʔugh","إِغْ ʔigh"],
+                        ["أَفْ ʔaf","أُفْ ʔuf","إِفْ ʔif"],
+                        ["أَقْ ʔaq","أُقْ ʔuq","إِقْ ʔiq"],
+                        ["أَكْ ʔak","أُكْ ʔuk","إِكْ ʔik"],
+                        ["أَلْ ʔal","أُلْ ʔul","إِلْ ʔil"],
+                        ["أَمْ ʔam","أُمْ ʔum","إِمْ ʔim"],
+                        ["أَنْ ʔan","أُنْ ʔun","إِنْ ʔin"],
+                        ["أَوْ ʔaw","–","–"],
+                        ["أَهْ ʔah","أُهْ ʔuh","إِهْ ʔih"],
+                        ["أَيْ ʔay","–","–"]
+            ],
+            "only": "da"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Det lille hop.",
+            "text": "Ved ق ط ب ج د kan du høre et lille hop, når bogstavet slippes (i koranlæsning hedder det qalqalah). Det er ikke en vokal, så træk den ikke ud. و og ي står kun efter a (aw og ay): efter u og i bliver de til lange vokaler, som du lærer i kapitel 3. Alif får aldrig sukuun.",
+            "only": "da"
           }
         ]
       },

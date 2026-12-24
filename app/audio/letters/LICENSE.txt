@@ -2,3 +2,8 @@ Letter clips (one letter with a short vowel), used by the Danish course.
 Source: Adiwijaya, Untari Novia Wisesty, Mohamad Syahrul Mubarok, "Marked Hijaiyah Letters' Pronunciation Dataset",
 Telkom University Dataverse, https://doi.org/10.34820/FK2/XACWLX, CC0 1.0.
 Clips selected (one male speaker), trimmed, levelled and converted to MP3 by scripts/build_letter_audio.py.
+
+Files ending in -sukun.mp3 (vowel, then the letter without a vowel):
+Aaz M Hafidz Azis, "Hijaiyah Letter Pronunciation Audio Dataset for Articulation Characteristic Classification",
+Mendeley Data, V1, doi:10.17632/r5fy2dd98g.1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Clips selected (one speaker), trimmed, levelled and converted to MP3.

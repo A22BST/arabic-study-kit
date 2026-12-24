@@ -33,12 +33,13 @@ export function rich(target, value = '') {
 const player = new Audio();
 // Courses with letterAudio play a recording for a single letter with a short vowel, even without an Arabic voice.
 const recording = text => course?.letterAudio ? clipFor(text) : null;
+function clipButton(clip, label, cls) {
+  const b = button(label, () => { window.speechSynthesis?.cancel(); player.src = clip; player.play().catch(() => {}); }, cls);
+  b.dataset.clip = clip; return b;
+}
 function speaker(text) {
   const clip = recording(text);
-  if (clip) {
-    const b = button(t('listen'), () => { window.speechSynthesis?.cancel(); player.src = clip; player.play().catch(() => {}); }, 'speak');
-    b.dataset.clip = clip; return b;
-  }
+  if (clip) return clipButton(clip, t('listen'), 'speak');
   const runs=String(text).match(/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+/g);
   if (!voice || !runs) return null;
   return button(t('listen'), () => {
@@ -162,7 +163,13 @@ function renderTable(parent, block) {
   table.style.setProperty('--cols', Math.max(cols.length, 1));
   if (cols.length) { const tr = el('tr'); for (const c of cols) { const th = el('th'); th.scope = 'col'; rich(th, c); tr.append(th); } const head = el('thead'); head.append(tr); table.append(head); }
   const body = el('tbody');
-  for (const r of arr(block.rows)) { const tr = el('tr'); for (const c of arr(r)) { const td = el('td'); rich(td, c); if (recording(c)) td.append(speaker(c)); tr.append(td); } body.append(tr); }
+  for (const r of arr(block.rows)) { const tr = el('tr'); for (const c of arr(r)) {
+    const td = el('td'), clip = recording(c);
+    // In a "tap" table the syllable itself is the button.
+    if (clip && block.tap) { const b = clipButton(clip, '', 'tap'); rich(b, c); td.append(b); }
+    else { rich(td, c); if (clip) td.append(speaker(c)); }
+    tr.append(td);
+  } body.append(tr); }
   table.append(body); wrap.append(table); parent.append(wrap);
 }
 function renderCallout(parent, block) {

@@ -1,7 +1,11 @@
-const CACHE = 'ask-v1-20261224-2';
+const CACHE = 'ask-v1-20261224-3';
 const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/i18n.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 // Recorded letter clips (js/audio.js lists the same files).
-const CLIPS = Array.from({length:28},(_,i) => ['a','i','u'].map(v => `audio/letters/${String(i+1).padStart(2,'0')}-${v}.mp3`)).flat();
+// Sukūn clips: none for alif (i 0); wāw (i 25) and yāʾ (i 27) after fatḥah only.
+const CLIPS = Array.from({length:28},(_,i) => ['a','i','u'].flatMap(v => {
+  const name = `audio/letters/${String(i+1).padStart(2,'0')}-${v}`;
+  return [`${name}.mp3`, ...(i && (v === 'a' || (i !== 25 && i !== 27)) ? [`${name}-sukun.mp3`] : [])];
+})).flat();
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];
