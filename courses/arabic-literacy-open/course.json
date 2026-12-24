@@ -4,6 +4,50 @@
   "author": "Arabic Study Kit",
   "edition": "open",
   "credit": "Original lessons, flashcards and quizzes. No textbook needed.",
+  "start": {
+    "about": "Eight short chapters take you from not knowing a single Arabic letter to reading fully marked words, numbers and the extra signs of the Quran. No teacher and no textbook needed.",
+    "plan": [
+      {
+        "days": "1-3",
+        "chapter": 1,
+        "tip": "The biggest chapter. Print the handwriting worksheet (Sheet view) and write each letter."
+      },
+      {
+        "days": "4-5",
+        "chapter": 2,
+        "tip": "Short vowels: from here you read whole words."
+      },
+      {
+        "days": "6",
+        "chapter": 3
+      },
+      {
+        "days": "7-8",
+        "chapter": 4
+      },
+      {
+        "days": "9",
+        "chapter": 5
+      },
+      {
+        "days": "10-11",
+        "chapter": 6
+      },
+      {
+        "days": "12",
+        "chapter": 7
+      },
+      {
+        "days": "13",
+        "chapter": 8
+      },
+      {
+        "days": "14",
+        "tip": "Take the Final test (in Quiz) and repeat every chapter below 80%."
+      }
+    ],
+    "daily": "Every day: 5 to 10 minutes of flashcards on the chapters you have done (choose Chapter range), then clear your Mistakes."
+  },
   "chapters": [
     { "n": 1, "title": "The Arabic Alphabet" },
     { "n": 2, "title": "Short Vowels and Other Marks" },

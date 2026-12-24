@@ -16,7 +16,20 @@ nav button{min-width:0;overflow-wrap:anywhere}
 :root{--info-bg:#e8eef6;--info-bd:#8da4c0;--tip-bg:#e1f4ec;--tip-bd:#5fb596;--warn-bg:#fdf1d6;--warn-bd:#d2a02c}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--info-bg:#1b3350;--info-bd:#5f7fa6;--tip-bg:#1b4538;--tip-bd:#4a9c80;--warn-bg:#4a3b17;--warn-bd:#c79a35}}
 :root[data-theme=dark]{--info-bg:#1b3350;--info-bd:#5f7fa6;--tip-bg:#1b4538;--tip-bd:#4a9c80;--warn-bg:#4a3b17;--warn-bd:#c79a35}
-nav:has([data-mode=learn]) button{font-size:12px;padding:9px 2px}
+nav:has([data-mode=learn]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}nav:has([data-mode=learn]) button{padding:9px 4px}
+#start-here{display:block;width:100%;margin-top:16px;border-color:var(--accent);color:var(--accent);font-weight:600}#start-here+nav{margin-top:10px}
+.feedback-bad{background:var(--badbg);border:1px solid var(--bad)}
+.wide,.next-step{display:block;width:100%;margin:14px 0}h2.sub{font-size:17px;margin-top:26px}
+.how-list{padding-left:22px}.how-list li{margin-bottom:6px}
+.plan-list,.progress-list,.score-list,.read-list{list-style:none;padding:0;margin:0}
+.plan-list li{padding:8px 0;margin:0;border-bottom:1px solid var(--line)}.plan-list p{margin:2px 0}
+.progress-list li,.score-list li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;background:var(--bg)}.progress-list p,.score-list p{margin:4px 0}.progress-title{font-weight:700}
+.score-list li.weak{border-color:var(--bad);background:var(--badbg)}.score-list li.strong{border-color:var(--good);background:var(--goodbg)}
+.read-list{counter-reset:read}.read-list li{margin:0 0 10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.read-word{display:block;width:100%;border:0;border-radius:0;background:transparent;text-align:center;padding:10px}.read-word [lang=ar]{font-size:40px;line-height:1.8}
+.read-answer{border-top:1px dashed var(--line);padding:8px 12px 12px;text-align:center}.read-answer p{margin:4px 0}.read-meaning{font-weight:600}.read-full [lang=ar]{font-size:30px}
+.final-test{margin-top:28px;border-top:1px solid var(--line);padding-top:18px}.final-test h3{margin:0 0 6px}.final-test button{width:100%}
+.worksheet-link{display:block;text-align:center;margin-top:12px;text-decoration:none}
 .lesson{min-width:0}.lesson-title{font-size:22px;line-height:1.3}.lesson-intro{font-size:17px}
 .lesson-section{margin-top:28px;padding-top:4px;min-width:0;border-top:1px solid var(--line)}.lesson-section:focus{outline:none}.lesson-section>h2{margin-top:14px}
 .lesson-text,.lesson p{margin:10px 0}

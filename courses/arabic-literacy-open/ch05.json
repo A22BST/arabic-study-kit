@@ -857,6 +857,26 @@
     ],
     "exerciseFooter": "Unsure? Find the last mark, then use the table. Never change the middle of the word."
   },
+  "readingNote": "From here on, read each item as if you stop at its end: the last word takes its stopping form.",
+  "reading": [
+    {"id":"ch05-r001","ar":"قَلَمٌ","translit":"qa lam","en":"a pen"},
+    {"id":"ch05-r002","ar":"بَابٌ","translit":"baab","en":"a door"},
+    {"id":"ch05-r003","ar":"شَمْسٌ","translit":"shams","en":"sun"},
+    {"id":"ch05-r004","ar":"مَدِينَةٌ","translit":"ma dii nah","en":"a city"},
+    {"id":"ch05-r005","ar":"تُفَّاحَةٌ","translit":"tuf faa ḥah","en":"an apple"},
+    {"id":"ch05-r006","ar":"أَحْمَدُ","translit":"ʔaḥ mad","en":"Ahmad (a name)"},
+    {"id":"ch05-r007","ar":"شُكْرًا","translit":"shuk raa","en":"thank you"},
+    {"id":"ch05-r008","ar":"مَسَاءً","translit":"ma saa ʔaa","en":"in the evening"},
+    {"id":"ch05-r009","ar":"قَلَمٌ صَغِيرٌ","translit":"qa la mun ṣa ghiir","en":"a small pen"},
+    {"id":"ch05-r010","ar":"بَابٌ جَدِيدٌ","translit":"baa bun ja diid","en":"a new door"},
+    {"id":"ch05-r011","ar":"مَدِينَةٌ كَبِيرَةٌ","translit":"ma dii na tun ka bii rah","en":"a big city"},
+    {"id":"ch05-r012","ar":"غُرْفَةٌ وَاسِعَةٌ","translit":"ghur fa tun waa si ʿah","en":"a roomy room"},
+    {"id":"ch05-r013","ar":"فِي حَدِيقَةٍ","translit":"fii ḥa dii qah","en":"in a garden"},
+    {"id":"ch05-r014","ar":"مِنْ بَعِيدٍ","translit":"min ba ʿiid","en":"from far away"},
+    {"id":"ch05-r015","ar":"مَعَ أُمِّي","translit":"ma ʿa ʔum mii","en":"with my mother"},
+    {"id":"ch05-r016","ar":"هَلْ هُوَ هُنَا","translit":"hal hu wa hu naa","en":"is he here?"},
+    {"id":"ch05-r017","ar":"شُكْرًا جَزِيلًا","translit":"shuk ran ja zii laa","en":"thank you very much"}
+  ],
   "cards": [
     {
       "id": "ch05-c001",

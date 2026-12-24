@@ -36,8 +36,41 @@ export function validateProgress(p) {
   const id = s => /^ch\d{2}-[cq]\d{3}$/.test(s);
   return Object.entries(p.boxes).every(([k,v]) => id(k) && object(v) && Number.isInteger(v.box) && v.box >= 1 && v.box <= 5 && Number.isFinite(v.due) && v.due >= 0)
     && Object.entries(p.mistakes).every(([k,v]) => id(k) && (v === 0 || v === 1))
-    && p.history.every(v => object(v) && Number.isInteger(v.score) && Number.isInteger(v.total) && v.total > 0 && v.score >= 0 && v.score <= v.total && Number.isFinite(v.at));
+    && p.history.every(v => object(v) && validScore(v) && Number.isFinite(v.at))
+    && (p.best === undefined || (object(p.best) && Object.entries(p.best).every(([k,v]) => /^\d{1,2}$/.test(k) && object(v) && validScore(v))));
 }
+const validScore = v => Number.isInteger(v.score) && Number.isInteger(v.total) && v.total > 0 && v.score >= 0 && v.score <= v.total;
 export function mergeProgress(a, b) {
-  return { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20) };
+  const merged = { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20) };
+  if (a.best || b.best) merged.best = Object.entries(b.best || {}).reduce((best, [chapter, score]) => keepBest(best, chapter, score), { ...a.best });
+  return merged;
+}
+function keepBest(best, chapter, { score, total }) {
+  const old = best[chapter];
+  if (!old || score / total > old.score / old.total) best[chapter] = { score, total };
+  return best;
+}
+export const chapterOf = item => Number(/^ch(\d{2})-/.exec(item.id)?.[1]);
+// A card counts as learned once it has moved past box 1 (answered Good and not Again since).
+export const cardsLearned = (chapter, progress) => chapter.cards.filter(c => (progress.boxes[c.id]?.box || 1) >= 2).length;
+// Even mix over all chapters; a remainder goes to randomly chosen chapters.
+export function finalTest(chapters, total = 40, random = Math.random) {
+  const pools = shuffle(chapters.filter(c => c.quiz.length), random);
+  const share = Math.floor(total / pools.length), extra = total % pools.length;
+  return shuffle(pools.flatMap((c, i) => shuffle(c.quiz, random).slice(0, share + (i < extra ? 1 : 0))), random);
+}
+export function chapterScores(items, missed) {
+  const wrong = new Set(missed.map(x => x.id)), byChapter = new Map();
+  for (const item of items) {
+    const n = chapterOf(item), row = byChapter.get(n) || { chapter: n, score: 0, total: 0 };
+    row.total++; if (!wrong.has(item.id)) row.score++; byChapter.set(n, row);
+  }
+  return [...byChapter.values()].sort((a, b) => a.chapter - b.chapter);
+}
+// A run only counts towards a chapter's best score if it asked at least 5 of its questions (or all of them).
+export function recordBest(progress, scores, poolSizes) {
+  for (const row of scores) {
+    if (row.total >= Math.min(5, poolSizes[row.chapter] ?? 5)) progress.best = keepBest(progress.best || {}, String(row.chapter), row);
+  }
+  return progress;
 }

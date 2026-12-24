@@ -857,6 +857,26 @@
     ],
     "exerciseFooter": "Usikker? Find det sidste tegn, og brug så tabellen. Ændr aldrig midten af ordet."
   },
+  "readingNote": "Herfra skal du læse hver opgave, som om du stopper til sidst: Det sidste ord får sin stopform.",
+  "reading": [
+    {"id":"ch05-r001","ar":"قَلَمٌ","translit":"qa lam","en":"en kuglepen"},
+    {"id":"ch05-r002","ar":"بَابٌ","translit":"baab","en":"en dør"},
+    {"id":"ch05-r003","ar":"شَمْسٌ","translit":"shams","en":"sol"},
+    {"id":"ch05-r004","ar":"مَدِينَةٌ","translit":"ma dii nah","en":"en by"},
+    {"id":"ch05-r005","ar":"تُفَّاحَةٌ","translit":"tuf faa ḥah","en":"et æble"},
+    {"id":"ch05-r006","ar":"أَحْمَدُ","translit":"ʔaḥ mad","en":"Ahmad (et navn)"},
+    {"id":"ch05-r007","ar":"شُكْرًا","translit":"shuk raa","en":"tak"},
+    {"id":"ch05-r008","ar":"مَسَاءً","translit":"ma saa ʔaa","en":"om aftenen"},
+    {"id":"ch05-r009","ar":"قَلَمٌ صَغِيرٌ","translit":"qa la mun ṣa ghiir","en":"en lille kuglepen"},
+    {"id":"ch05-r010","ar":"بَابٌ جَدِيدٌ","translit":"baa bun ja diid","en":"en ny dør"},
+    {"id":"ch05-r011","ar":"مَدِينَةٌ كَبِيرَةٌ","translit":"ma dii na tun ka bii rah","en":"en stor by"},
+    {"id":"ch05-r012","ar":"غُرْفَةٌ وَاسِعَةٌ","translit":"ghur fa tun waa si ʿah","en":"et rummeligt værelse"},
+    {"id":"ch05-r013","ar":"فِي حَدِيقَةٍ","translit":"fii ḥa dii qah","en":"i en have"},
+    {"id":"ch05-r014","ar":"مِنْ بَعِيدٍ","translit":"min ba ʿiid","en":"på lang afstand"},
+    {"id":"ch05-r015","ar":"مَعَ أُمِّي","translit":"ma ʿa ʔum mii","en":"sammen med min mor"},
+    {"id":"ch05-r016","ar":"هَلْ هُوَ هُنَا","translit":"hal hu wa hu naa","en":"er han her?"},
+    {"id":"ch05-r017","ar":"شُكْرًا جَزِيلًا","translit":"shuk ran ja zii laa","en":"mange tak"}
+  ],
   "cards": [
     {
       "id": "ch05-c001",

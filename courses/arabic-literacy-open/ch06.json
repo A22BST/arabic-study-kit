@@ -1020,6 +1020,26 @@
       "An alif with a hamzah sign (أ, إ) is always pronounced: **wa ʔa sa dun**. Tell three alifs apart: long aa, hamzah seat, connecting alif."
     ]
   },
+  "readingNote": "As in chapter 5, the last word takes its stopping form.",
+  "reading": [
+    {"id":"ch06-r001","ar":"لَا","translit":"laa","en":"no"},
+    {"id":"ch06-r002","ar":"سَلَامٌ","translit":"sa laam","en":"peace"},
+    {"id":"ch06-r003","ar":"اَلْبَابُ","translit":"ʔal baab","en":"the door"},
+    {"id":"ch06-r004","ar":"اَلْقَلَمُ","translit":"ʔal qa lam","en":"the pen"},
+    {"id":"ch06-r005","ar":"اَلشَّمْسُ","translit":"ʔash shams","en":"the sun"},
+    {"id":"ch06-r006","ar":"اَلنُّورُ","translit":"ʔan nuur","en":"the light"},
+    {"id":"ch06-r007","ar":"اَلسُّوقُ","translit":"ʔas suuq","en":"the market"},
+    {"id":"ch06-r008","ar":"اَلْمَدْرَسَةُ","translit":"ʔal mad ra sah","en":"the school"},
+    {"id":"ch06-r009","ar":"اِسْمِي","translit":"ʔis mii","en":"my name"},
+    {"id":"ch06-r010","ar":"وَالْقَمَرُ","translit":"wal qa mar","en":"and the moon"},
+    {"id":"ch06-r011","ar":"فِي السُّوقِ","translit":"fis suuq","en":"in the market"},
+    {"id":"ch06-r012","ar":"اَلْبَابُ الْكَبِيرُ","translit":"ʔal baa bul ka biir","en":"the big door"},
+    {"id":"ch06-r013","ar":"اَلسَّمَاءُ وَالْبَحْرُ","translit":"ʔas sa maa ʔu wal baḥr","en":"the sky and the sea"},
+    {"id":"ch06-r014","ar":"اَلْمَدِينَةُ جَمِيلَةٌ","translit":"ʔal ma dii na tu ja mii lah","en":"the city is beautiful"},
+    {"id":"ch06-r015","ar":"صَبَاحُ الْخَيْرِ","translit":"ṣa baa ḥul khayr","en":"good morning"},
+    {"id":"ch06-r016","ar":"مَسَاءُ النُّورِ","translit":"ma saa ʔun nuur","en":"good evening (as a reply)"},
+    {"id":"ch06-r017","ar":"اَلسَّلَامُ عَلَيْكُمْ","translit":"ʔas sa laa mu ʿa lay kum","en":"hello (peace be upon you)"}
+  ],
   "cards": [
     {
       "id": "ch06-c001",

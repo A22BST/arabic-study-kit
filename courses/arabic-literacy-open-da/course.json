@@ -5,6 +5,50 @@
   "edition": "open",
   "language": "da",
   "credit": "Originale lektioner, flashkort og quizzer på dansk.",
+  "start": {
+    "about": "Otte korte kapitler fører dig fra ikke at kende et eneste arabisk bogstav til at kunne læse ord med alle vokaltegn, tal og Koranens ekstra tegn. Du behøver hverken lærer eller lærebog.",
+    "plan": [
+      {
+        "days": "1-3",
+        "chapter": 1,
+        "tip": "Det største kapitel. Print skrivearket (under Ark), og skriv hvert bogstav."
+      },
+      {
+        "days": "4-5",
+        "chapter": 2,
+        "tip": "Korte vokaler: Herfra læser du hele ord."
+      },
+      {
+        "days": "6",
+        "chapter": 3
+      },
+      {
+        "days": "7-8",
+        "chapter": 4
+      },
+      {
+        "days": "9",
+        "chapter": 5
+      },
+      {
+        "days": "10-11",
+        "chapter": 6
+      },
+      {
+        "days": "12",
+        "chapter": 7
+      },
+      {
+        "days": "13",
+        "chapter": 8
+      },
+      {
+        "days": "14",
+        "tip": "Tag den afsluttende test (under Quiz), og repetér alle kapitler under 80 %."
+      }
+    ],
+    "daily": "Hver dag: 5 til 10 minutter med kort fra de kapitler, du har været igennem (vælg Kapitelinterval), og ryd derefter op i dine Fejl."
+  },
   "chapters": [
     { "n": 1, "title": "Det arabiske alfabet" },
     { "n": 2, "title": "Korte vokaler og andre tegn" },

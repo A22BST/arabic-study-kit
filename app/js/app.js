@@ -1,5 +1,5 @@
 import { t, setLanguage, applyStaticTexts, setStatus } from './i18n.js';
-import { emptyProgress, inScope, shuffle, record, orderCards, validateProgress, mergeProgress } from './logic.js';
+import { emptyProgress, inScope, shuffle, record, orderCards, validateProgress, mergeProgress, cardsLearned, finalTest, chapterScores, recordBest } from './logic.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
 const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { setStatus($('backup-status'), 'storageUnavailable'); } };
@@ -7,7 +7,7 @@ const root = new URL(new URLSearchParams(location.search).get('root') || '../cou
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
 const outRoot = new URL('../out/', root);
-let sheetChapter, pendingSection;
+let sheetChapter, pendingSection, finalRun = false;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], voice;
 let prefs = read('ask:selection') || {}, loadGeneration = 0;
 const key = () => `ask:v1:${course.id}`;
@@ -73,13 +73,15 @@ function start() {
   sheetChapter = Number($('scope').value === 'range' ? $('from').value : $('chapter').value);
   queue = mode === 'quiz' ? [] : orderCards(pool('cards'), progress);
   if (mode === 'mistakes') queue = orderCards([...pool('cards'), ...pool('quiz')].filter(x => x.id in progress.mistakes), progress);
-  pos = 0; flipped = false; answered = false; score = 0; missed = []; render();
+  pos = 0; flipped = false; answered = false; score = 0; missed = []; finalRun = false; render();
 }
 function advance() { pos++; flipped = false; answered = false; render(); }
 function render() {
   const area = $('study'); area.replaceChildren(); stats();
   document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+  if (mode === 'start') { renderStart(area); return; }
   if (mode === 'learn') { renderLearn(area); return; }
+  if (mode === 'read') { renderRead(area); return; }
   if (mode === 'sheet') { renderSheet(area); return; }
   if (mode === 'quiz' && !queue.length) {
     area.append(el('h2', t('testRecall'))); textBlock(area, t('quizCount', { n: pool('quiz').length }), 'subtle');
@@ -88,11 +90,12 @@ function render() {
     label.append(select); area.append(label, button(t('startQuiz'), () => {
       queue = shuffle(pool('quiz')).slice(0, select.value === 'all' ? undefined : Number(select.value)).map(prepareQuiz);
       if (queue.length) render(); else textBlock(area, t('noQuizQuestions'));
-    }, 'primary')); return;
+    }, 'primary')); if (course.edition === 'open') finalTestOffer(area); return;
   }
   if (!queue.length) { area.append(el('h2', t(mode === 'mistakes' ? 'noMistakesTitle' : 'noCardsTitle'))); textBlock(area, t(mode === 'mistakes' ? 'noMistakesText' : 'noCardsText')); return; }
   if (pos >= queue.length) {
     area.append(el('h2', mode === 'quiz' ? t('score', { score, total: queue.length }) : t('sessionComplete')));
+    if (mode === 'quiz' && finalRun) perChapter(area);
     if (missed.length) { textBlock(area, t('missedItems')); const list = el('ul'); for (const item of missed) { const li = el('li'); bilingual(li,item.prompt); textBlock(li, t('correctAnswer')); bilingual(li,item.options[item.correct]); textBlock(li,item.explanation); sourceNote(li,item); list.append(li); } area.append(list); }
     area.append(button(t(mode === 'mistakes' ? 'reviewMistakes' : 'anotherSession'), start, 'primary')); return;
   }
@@ -194,9 +197,90 @@ function renderLearn(area) {
     section.append(ul); article.append(section);
   }
   area.append(article);
+  if (chapters.find(c => c.chapter === sheetChapter)?.reading) area.append(button(t('nextRead'), () => goTo('read'), 'primary next-step'));
   if (pendingSection) { const target = document.getElementById(`lesson-${pendingSection}`); pendingSection = null; if (target) { target.scrollIntoView(); target.focus({ preventScroll: true }); } }
 }
 function openLesson(n, sectionId) { sheetChapter = n; pendingSection = sectionId; mode = 'learn'; render(); }
+// Moves on to another study step of the chapter currently shown.
+function goTo(next, chapter = sheetChapter) {
+  $('scope').value = 'single'; $('chapter').value = String(chapter); updateScope(); remember();
+  mode = next; start(); $('study').scrollIntoView();
+}
+// Overview of an open course: what it covers, how to study it, a plan and progress per chapter.
+function renderStart(area) {
+  const info = course.start || {};
+  area.append(el('h2', t('startTitle')));
+  textBlock(area, info.about, 'lesson-intro');
+  area.append(button(t('beginChapter'), () => goTo('learn', course.chapters[0].n), 'primary wide'));
+  area.append(el('h2', t('howToTitle'), 'sub'));
+  const how = el('ol', undefined, 'how-list');
+  for (const key of ['howLearn', 'howRead', 'howCards', 'howQuiz', 'howSheet']) how.append(el('li', t(key)));
+  area.append(how);
+  if (arr(info.plan).length) {
+    area.append(el('h2', t('planTitle'), 'sub'));
+    const plan = el('ul', undefined, 'plan-list');
+    for (const step of info.plan) {
+      const li = el('li'), chapter = course.chapters.find(c => c.n === step.chapter);
+      const head = el('p'); head.append(el('strong', t('planDay', { days: step.days })));
+      if (chapter) rich(head, ` · ${t('chapterTitle', { n: chapter.n, title: chapter.title })}`);
+      li.append(head); textBlock(li, step.tip, 'subtle'); plan.append(li);
+    }
+    area.append(plan); textBlock(area, info.daily);
+  }
+  area.append(el('h2', t('chapterProgress'), 'sub'));
+  const list = el('ul', undefined, 'progress-list');
+  for (const ch of course.chapters) {
+    const data = chapters.find(c => c.chapter === ch.n); if (!data) continue;
+    const li = el('li'), learned = cardsLearned(data, progress), best = progress.best?.[ch.n];
+    li.append(richEl('p', t('chapterTitle', { n: ch.n, title: ch.title }), 'progress-title'));
+    const meter = el('progress'); meter.max = data.cards.length || 1; meter.value = learned; meter.setAttribute('aria-hidden', 'true'); li.append(meter);
+    li.append(el('p', `${t('cardsLearned', { n: learned, total: data.cards.length })} · ${best ? t('quizBest', { percent: Math.round(100 * best.score / best.total) }) : t('quizNone')}`, 'meta'));
+    li.append(button(t('openChapter', { n: ch.n }), () => goTo('learn', ch.n), 'lesson-link'));
+    list.append(li);
+  }
+  area.append(list);
+}
+// Reading practice: Arabic first, tap to reveal transliteration and meaning.
+function renderRead(area) {
+  chapterChooser(area, t('readChapter'));
+  const data = chapters.find(c => c.chapter === sheetChapter);
+  area.append(el('h2', t('readTitle', { n: sheetChapter })));
+  if (!data?.reading?.length) { textBlock(area, t('noReading'), 'subtle'); return; }
+  textBlock(area, t('readHint'), 'subtle'); textBlock(area, data.readingNote, 'subtle');
+  const list = el('ol', undefined, 'read-list');
+  data.reading.forEach(item => {
+    const li = el('li'), answer = el('div', undefined, 'read-answer'); answer.hidden = true; answer.id = item.id;
+    const word = button('', () => { answer.hidden = !answer.hidden; word.setAttribute('aria-expanded', String(!answer.hidden)); }, 'read-word');
+    rich(word, item.ar); word.setAttribute('aria-expanded', 'false'); word.setAttribute('aria-controls', item.id);
+    answer.append(el('p', item.translit, 'translit'));
+    textBlock(answer, item.en, 'read-meaning');
+    if (item.letters) answer.append(el('p', t('letters', { letters: item.letters }), 'meta'));
+    if (item.full) { const full = el('p', undefined, 'read-full'); full.append(el('span', t('withMarks') + ' ', 'meta')); rich(full, item.full); answer.append(full); }
+    const audio = speaker(item.full || item.ar); if (audio) answer.append(audio);
+    li.append(word, answer); list.append(li);
+  });
+  area.append(list, button(t('nextCards'), () => goTo('cards'), 'primary next-step'));
+}
+function finalTestOffer(area) {
+  const box = el('div', undefined, 'final-test'), size = finalTest(chapters).length;
+  box.append(el('h3', t('finalTitle')));
+  textBlock(box, t('finalText', { n: size, chapters: chapters.length }), 'subtle');
+  box.append(button(t('startFinal'), () => { queue = finalTest(chapters).map(prepareQuiz); finalRun = true; pos = 0; answered = false; score = 0; missed = []; render(); }, 'primary'));
+  area.append(box);
+}
+function perChapter(area) {
+  const rows = chapterScores(queue, missed);
+  area.append(el('h2', t('perChapter'), 'sub'));
+  const list = el('ul', undefined, 'score-list');
+  for (const row of rows) {
+    const weak = row.score / row.total < 0.8, li = el('li', undefined, weak ? 'weak' : 'strong');
+    li.append(el('p', t('chapterScore', { n: row.chapter, score: row.score, total: row.total })));
+    if (weak) li.append(button(t('repeatThis'), () => goTo('learn', row.chapter), 'lesson-link'));
+    list.append(li);
+  }
+  area.append(list);
+  if (rows.every(row => row.score / row.total >= 0.8)) textBlock(area, t('allGood'));
+}
 function openSheet(image) {
   const dialog = el('dialog', undefined, 'sheet-overlay');
   dialog.setAttribute('aria-label', image.alt);
@@ -236,6 +320,10 @@ function renderSheet(area) {
   }
   const pdf = el('a', t('openPdf')); pdf.href = `${prefix}.pdf`; pdf.target = '_blank'; pdf.rel = 'noopener'; pdf.hidden = !navigator.onLine;
   area.append(pages, pdf);
+  if (chapters.find(c => c.chapter === sheetChapter)?.worksheet) {
+    // Precached by the service worker, so the link stays available offline.
+    const extra = el('a', t('worksheetPdf'), 'button worksheet-link'); extra.href = `${prefix}-worksheet.pdf`; extra.target = '_blank'; extra.rel = 'noopener'; area.append(extra);
+  }
 }
 for (const event of ['online', 'offline']) window.addEventListener(event, () => { if (course && mode === 'sheet') render(); });
 function prepareQuiz(item) { return { ...item, optionsShuffled: shuffle(item.options.map((value,index) => ({ value, correct: index === item.correct }))) }; }
@@ -246,10 +334,13 @@ function renderQuiz(area,item) {
   item.optionsShuffled.forEach((option,index) => {
     const b = button('', () => {
       if (answered) return; answered = true; record(progress,item.id,option.correct); if (option.correct) score++; else missed.push(item);
-      if (mode === 'quiz' && pos === queue.length-1) progress.history = [...progress.history,{score,total:queue.length,at:Date.now()}].slice(-20);
+      if (mode === 'quiz' && pos === queue.length-1) {
+        progress.history = [...progress.history,{score,total:queue.length,at:Date.now()}].slice(-20);
+        recordBest(progress, chapterScores(queue, missed), Object.fromEntries(chapters.map(c => [c.chapter, c.quiz.length])));
+      }
       save();
       [...options.querySelectorAll('.option')].forEach((node,i) => { node.disabled = true; if (item.optionsShuffled[i].correct) node.classList.add('correct'); else if (i === index) node.classList.add('incorrect'); });
-      const feedback = el('div',undefined,'feedback'); feedback.setAttribute('role','status'); textBlock(feedback,t(option.correct ? 'correct' : 'incorrect')); textBlock(feedback,item.explanation); sourceNote(feedback,item); area.append(feedback,button(t('next'),advance,'primary'));
+      const feedback = el('div',undefined,option.correct ? 'feedback' : 'feedback feedback-bad'); feedback.setAttribute('role','status'); textBlock(feedback,t(option.correct ? 'correct' : 'incorrect')); textBlock(feedback,item.explanation); sourceNote(feedback,item); area.append(feedback,button(t('next'),advance,'primary'));
     },'option');
     // Options contain text spans only, avoiding nested interactive controls.
     if (option.value.en) rich(b,option.value.en);
@@ -286,12 +377,18 @@ async function loadCourse(id) {
     setEdition(); remember(); start();
   } catch(e) { if (generation === loadGeneration) { error(`${id}/course.json`,e); setStatus($('loading'),'chooseCourse'); } }
 }
-// Open (no-book) courses get a Learn mode, start in it, and show their own credit line.
+// Open (no-book) courses get Learn and Read steps and a Start screen (shown on the first visit),
+// start in Learn afterwards, and show their own credit line.
 function setEdition() {
   const open = course.edition === 'open';
-  document.querySelector('[data-mode=learn]')?.remove();
-  if (open) { const b = el('button', t('learn')); b.type = 'button'; b.dataset.mode = 'learn'; b.dataset.i18n = 'learn'; document.querySelector('nav').prepend(b); mode = 'learn'; }
-  else if (mode === 'learn') mode = 'cards';
+  for (const name of ['learn', 'read']) document.querySelector(`[data-mode=${name}]`)?.remove();
+  $('start-here').hidden = !open;
+  if (open) {
+    const [learn, readStep] = ['learn', 'read'].map(name => { const b = el('button', t(name)); b.type = 'button'; b.dataset.mode = name; b.dataset.i18n = name; return b; });
+    document.querySelector('nav').prepend(learn, readStep);
+    const seen = `ask:started:${course.id}`;
+    mode = read(seen) ? 'learn' : 'start'; write(seen, true);
+  } else if (['learn', 'read', 'start'].includes(mode)) mode = 'cards';
   const credit = $('credit'); credit.textContent = open ? (typeof course.credit === 'string' ? course.credit : '') : t('creditBook');
   credit.hidden = !credit.textContent;
 }
@@ -302,12 +399,14 @@ function validChapter(data,n) {
   const item = (x,kind) => x && new RegExp(`^ch${String(n).padStart(2,'0')}-${kind}\\d{3}$`).test(x.id) && source(x.source);
   const lesson = l => l === undefined || (l && typeof l === 'object' && typeof l.intro === 'string' && Array.isArray(l.sections) && Array.isArray(l.recap)
     && l.recap.every(r => typeof r === 'string') && l.sections.every(s => s && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(s.id) && typeof s.heading === 'string' && Array.isArray(s.blocks) && s.blocks.every(b => b && typeof b === 'object')));
-  return data && data.chapter === n && lesson(data.lesson) && Array.isArray(data.cards) && Array.isArray(data.quiz)
+  const reading = r => r === undefined || (Array.isArray(r) && r.every(x => x && [x.id, x.ar, x.translit, x.en].every(v => typeof v === 'string')));
+  return data && data.chapter === n && lesson(data.lesson) && reading(data.reading) && Array.isArray(data.cards) && Array.isArray(data.quiz)
     && data.cards.every(x => item(x,'c') && bilingual(x.front) && bilingual(x.back))
     && data.quiz.every(x => item(x,'q') && bilingual(x.prompt) && Array.isArray(x.options) && x.options.length >= 3 && x.options.every(bilingual) && Number.isInteger(x.correct) && x.correct >= 0 && x.correct < x.options.length && typeof x.explanation === 'string');
 }
 for (const id of ['scope', 'from', 'chapter']) $(id).onchange = () => { updateScope(id); remember(); start(); };
 $('course').onchange = () => loadCourse($('course').value);
+$('start-here').onclick = () => { if (course) { mode = 'start'; start(); } };
 document.querySelector('nav').onclick = e => { const b = e.target.closest('[data-mode]'); if (b) { mode = b.dataset.mode; start(); } };
 function theme(value) { if (value) document.documentElement.dataset.theme = value; const dark = value ? value === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; $('theme').textContent = t(dark ? 'lightMode' : 'darkMode'); $('theme').setAttribute('aria-pressed',String(dark)); }
 theme(read('ask:theme'));

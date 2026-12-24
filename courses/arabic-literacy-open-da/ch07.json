@@ -964,6 +964,25 @@
     ],
     "exerciseFooter": "Et tal læses fra sin venstre ende. Sig det, stop på hvert ord, og behold hver prik."
   },
+  "readingNote": "Tal siges som tælleord. Når et tal har flere cifre, skal du i nogle opgaver læse det ciffer for ciffer.",
+  "reading": [
+    {"id":"ch07-r001","ar":"٣","translit":"tha laa thah","en":"tre (3)"},
+    {"id":"ch07-r002","ar":"٧","translit":"sab ʿah","en":"syv (7)"},
+    {"id":"ch07-r003","ar":"٩","translit":"tis ʿah","en":"ni (9)"},
+    {"id":"ch07-r004","ar":"وَاحِدٌ","translit":"waa ḥid","en":"en"},
+    {"id":"ch07-r005","ar":"خَمْسَةٌ","translit":"kham sah","en":"fem"},
+    {"id":"ch07-r006","ar":"ثَمَانِيَةٌ","translit":"tha maa ni yah","en":"otte"},
+    {"id":"ch07-r007","ar":"مِائَةٌ","translit":"mi ʔah","en":"hundrede"},
+    {"id":"ch07-r008","ar":"أَلْفٌ","translit":"ʔalf","en":"tusind"},
+    {"id":"ch07-r009","ar":"عِشْرُونَ","translit":"ʿish ruun","en":"tyve"},
+    {"id":"ch07-r010","ar":"أَحَدَ عَشَرَ","translit":"ʔa ḥa da ʿa shar","en":"elleve"},
+    {"id":"ch07-r011","ar":"خَمْسَةَ عَشَرَ","translit":"kham sa ta ʿa shar","en":"femten"},
+    {"id":"ch07-r012","ar":"٢٥","translit":"ʔith naan, kham sah","en":"25, sagt ciffer for ciffer"},
+    {"id":"ch07-r013","ar":"٤٠٧","translit":"ʔar ba ʿah, ṣifr, sab ʿah","en":"407, sagt ciffer for ciffer"},
+    {"id":"ch07-r014","ar":"بَابٌ ٥","translit":"baab, kham sah","en":"dør 5"},
+    {"id":"ch07-r015","ar":"شَجَرَةٌ ٨","translit":"sha ja rah, tha maa ni yah","en":"træ 8"},
+    {"id":"ch07-r016","ar":"٢٠٢٦","translit":"ʔith naan, ṣifr, ʔith naan, sit tah","en":"årstallet 2026, ciffer for ciffer"}
+  ],
   "cards": [
     {
       "id": "ch07-c001",
@@ -2399,16 +2418,16 @@
       },
       "options": [
         {
-          "ar": "When you stop on a word, the final ة is said as h"
+          "en": "Når du stopper på et ord, siges det afsluttende ة som h"
         },
         {
-          "ar": "The letter ة is always an h"
+          "en": "Bogstavet ة er altid et h"
         },
         {
           "en": "Tanween tilføjer et h"
         },
         {
-          "ar": "The ة is said h only when another word follows"
+          "en": "ة siges kun som h, når der følger et andet ord"
         }
       ],
       "correct": 0,

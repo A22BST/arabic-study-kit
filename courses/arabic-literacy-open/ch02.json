@@ -870,6 +870,24 @@
     ],
     "exerciseFooter": "If a word feels hard, stop and cut it into beats. Almost every problem in this chapter is a grouping problem, not a sound problem."
   },
+  "reading": [
+    {"id":"ch02-r001","ar":"مَنْ","translit":"man","en":"who"},
+    {"id":"ch02-r002","ar":"هَلْ","translit":"hal","en":"the word that opens a yes-or-no question"},
+    {"id":"ch02-r003","ar":"مِنْ","translit":"min","en":"from"},
+    {"id":"ch02-r004","ar":"دَمٌ","translit":"da mun","en":"blood"},
+    {"id":"ch02-r005","ar":"لَبَنٌ","translit":"la ba nun","en":"milk"},
+    {"id":"ch02-r006","ar":"جَبَلٌ","translit":"ja ba lun","en":"mountain"},
+    {"id":"ch02-r007","ar":"كَتَبَ","translit":"ka ta ba","en":"he wrote"},
+    {"id":"ch02-r008","ar":"دَرَسَ","translit":"da ra sa","en":"he studied"},
+    {"id":"ch02-r009","ar":"قَلْبٌ","translit":"qal bun","en":"heart"},
+    {"id":"ch02-r010","ar":"بَحْرٌ","translit":"baḥ run","en":"sea"},
+    {"id":"ch02-r011","ar":"مَلِكٌ","translit":"ma li kun","en":"king"},
+    {"id":"ch02-r012","ar":"رُزٌّ","translit":"ruz zun","en":"rice"},
+    {"id":"ch02-r013","ar":"سُكَّرٌ","translit":"suk ka run","en":"sugar"},
+    {"id":"ch02-r014","ar":"قَلَمُ وَلَدٍ","translit":"qa la mu wa la din","en":"a boy's pen"},
+    {"id":"ch02-r015","ar":"عَسَلٌ وَلَبَنٌ","translit":"ʿa sa lun wa la ba nun","en":"honey and milk"},
+    {"id":"ch02-r016","ar":"خُبْزٌ وَمِلْحٌ","translit":"khub zun wa mil ḥun","en":"bread and salt"}
+  ],
   "cards": [
     {
       "id": "ch02-c001",

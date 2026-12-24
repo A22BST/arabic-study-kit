@@ -1,4 +1,4 @@
-const CACHE = 'ask-v1-20261223-2';
+const CACHE = 'ask-v1-20261224-1';
 const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/i18n.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 const base = new URL('./',self.location);
 async function cacheContent(root) {
@@ -17,7 +17,9 @@ async function cacheContent(root) {
     const course = await get(`${id}/course.json`);
     await Promise.all((course?.chapters || []).flatMap(ch => {
       const name = `ch${String(ch.n).padStart(2,'0')}`;
-      return [get(`${id}/${name}.json`), ...[1,2].map(n => get(`../out/${id}/web/${name}-p${n}.webp`, false))];
+      // A chapter with a handwriting worksheet also keeps that PDF for offline use.
+      const chapter = get(`${id}/${name}.json`).then(data => data?.worksheet ? get(`../out/${id}/${name}-worksheet.pdf`, false) : data);
+      return [chapter, ...[1,2].map(n => get(`../out/${id}/web/${name}-p${n}.webp`, false))];
     }));
   }));
   return errors;

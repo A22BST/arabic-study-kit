@@ -819,6 +819,24 @@
       "Stop signs: miim must stop, laam-alif do not stop, jiim either, two signs show a preference, and the three dots mean stop at one place of two. Quran recitation itself is learned with a qualified teacher."
     ]
   },
+  "readingNote": "These are read on without stopping, so that every small mark can be heard.",
+  "reading": [
+    {"id":"ch08-r001","ar":"مِنۡ","translit":"min","en":"from"},
+    {"id":"ch08-r002","ar":"هَٰذَا","translit":"haa dhaa","en":"this"},
+    {"id":"ch08-r003","ar":"ذَٰلِكَ","translit":"dhaa li ka","en":"that"},
+    {"id":"ch08-r004","ar":"جَآءَ","translit":"jaa ʔa","en":"he came"},
+    {"id":"ch08-r005","ar":"قَالُوا۟","translit":"qaa luu","en":"they said"},
+    {"id":"ch08-r006","ar":"ءَامَنُوا۟","translit":"ʔaa ma nuu","en":"they believed"},
+    {"id":"ch08-r007","ar":"إِنَّهُۥ","translit":"in na huu","en":"indeed, he"},
+    {"id":"ch08-r008","ar":"بِهِۦ","translit":"bi hii","en":"with it"},
+    {"id":"ch08-r009","ar":"ٱلسَّمَآءِ","translit":"ʔas sa maa ʔi","en":"the sky"},
+    {"id":"ch08-r010","ar":"بِسْمِ ٱللَّهِ","translit":"bis mil laa hi","en":"in the name of God"},
+    {"id":"ch08-r011","ar":"ٱلْحَمْدُ لِلَّهِ","translit":"ʔal ḥam du lil laa hi","en":"praise be to God"},
+    {"id":"ch08-r012","ar":"رَبِّ ٱلْعَٰلَمِينَ","translit":"rab bil ʿaa la mii na","en":"Lord of the worlds"},
+    {"id":"ch08-r013","ar":"ٱلرَّحْمَٰنِ ٱلرَّحِيمِ","translit":"ʔar raḥ maa nir ra ḥii mi","en":"the All-Merciful, the Merciful"},
+    {"id":"ch08-r014","ar":"إِيَّاكَ نَعْبُدُ","translit":"ʔiy yaa ka naʿ bu du","en":"You alone we worship"},
+    {"id":"ch08-r015","ar":"ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ","translit":"ʔih di naṣ ṣi raa ṭal mus ta qii ma","en":"guide us on the straight path"}
+  ],
   "cards": [
     {
       "id": "ch08-c001",

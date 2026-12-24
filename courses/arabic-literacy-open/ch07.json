@@ -964,6 +964,25 @@
     ],
     "exerciseFooter": "A number is read from its left end. Say it, stop on each word, and keep every dot."
   },
+  "readingNote": "Numbers are said as counting words. When a number has several digits, some items ask you to read it digit by digit.",
+  "reading": [
+    {"id":"ch07-r001","ar":"٣","translit":"tha laa thah","en":"three (3)"},
+    {"id":"ch07-r002","ar":"٧","translit":"sab ʿah","en":"seven (7)"},
+    {"id":"ch07-r003","ar":"٩","translit":"tis ʿah","en":"nine (9)"},
+    {"id":"ch07-r004","ar":"وَاحِدٌ","translit":"waa ḥid","en":"one"},
+    {"id":"ch07-r005","ar":"خَمْسَةٌ","translit":"kham sah","en":"five"},
+    {"id":"ch07-r006","ar":"ثَمَانِيَةٌ","translit":"tha maa ni yah","en":"eight"},
+    {"id":"ch07-r007","ar":"مِائَةٌ","translit":"mi ʔah","en":"a hundred"},
+    {"id":"ch07-r008","ar":"أَلْفٌ","translit":"ʔalf","en":"a thousand"},
+    {"id":"ch07-r009","ar":"عِشْرُونَ","translit":"ʿish ruun","en":"twenty"},
+    {"id":"ch07-r010","ar":"أَحَدَ عَشَرَ","translit":"ʔa ḥa da ʿa shar","en":"eleven"},
+    {"id":"ch07-r011","ar":"خَمْسَةَ عَشَرَ","translit":"kham sa ta ʿa shar","en":"fifteen"},
+    {"id":"ch07-r012","ar":"٢٥","translit":"ʔith naan, kham sah","en":"25, said digit by digit"},
+    {"id":"ch07-r013","ar":"٤٠٧","translit":"ʔar ba ʿah, ṣifr, sab ʿah","en":"407, said digit by digit"},
+    {"id":"ch07-r014","ar":"بَابٌ ٥","translit":"baab, kham sah","en":"door 5"},
+    {"id":"ch07-r015","ar":"شَجَرَةٌ ٨","translit":"sha ja rah, tha maa ni yah","en":"tree 8"},
+    {"id":"ch07-r016","ar":"٢٠٢٦","translit":"ʔith naan, ṣifr, ʔith naan, sit tah","en":"the year 2026, digit by digit"}
+  ],
   "cards": [
     {
       "id": "ch07-c001",
@@ -2399,16 +2418,16 @@
       },
       "options": [
         {
-          "ar": "When you stop on a word, the final ة is said as h"
+          "en": "When you stop on a word, the final ة is said as h"
         },
         {
-          "ar": "The letter ة is always an h"
+          "en": "The letter ة is always an h"
         },
         {
           "en": "Tanween adds an h"
         },
         {
-          "ar": "The ة is said h only when another word follows"
+          "en": "The ة is said h only when another word follows"
         }
       ],
       "correct": 0,

@@ -870,6 +870,24 @@
     ],
     "exerciseFooter": "Hvis et ord føles svært, så stop og del det i slag. Næsten alle problemer i dette kapitel handler om gruppering, ikke om lyd."
   },
+  "reading": [
+    {"id":"ch02-r001","ar":"مَنْ","translit":"man","en":"hvem"},
+    {"id":"ch02-r002","ar":"هَلْ","translit":"hal","en":"ordet der indleder et ja/nej-spørgsmål"},
+    {"id":"ch02-r003","ar":"مِنْ","translit":"min","en":"fra"},
+    {"id":"ch02-r004","ar":"دَمٌ","translit":"da mun","en":"blod"},
+    {"id":"ch02-r005","ar":"لَبَنٌ","translit":"la ba nun","en":"mælk"},
+    {"id":"ch02-r006","ar":"جَبَلٌ","translit":"ja ba lun","en":"bjerg"},
+    {"id":"ch02-r007","ar":"كَتَبَ","translit":"ka ta ba","en":"han skrev"},
+    {"id":"ch02-r008","ar":"دَرَسَ","translit":"da ra sa","en":"han studerede"},
+    {"id":"ch02-r009","ar":"قَلْبٌ","translit":"qal bun","en":"hjerte"},
+    {"id":"ch02-r010","ar":"بَحْرٌ","translit":"baḥ run","en":"hav"},
+    {"id":"ch02-r011","ar":"مَلِكٌ","translit":"ma li kun","en":"konge"},
+    {"id":"ch02-r012","ar":"رُزٌّ","translit":"ruz zun","en":"ris"},
+    {"id":"ch02-r013","ar":"سُكَّرٌ","translit":"suk ka run","en":"sukker"},
+    {"id":"ch02-r014","ar":"قَلَمُ وَلَدٍ","translit":"qa la mu wa la din","en":"en drengs kuglepen"},
+    {"id":"ch02-r015","ar":"عَسَلٌ وَلَبَنٌ","translit":"ʿa sa lun wa la ba nun","en":"honning og mælk"},
+    {"id":"ch02-r016","ar":"خُبْزٌ وَمِلْحٌ","translit":"khub zun wa mil ḥun","en":"brød og salt"}
+  ],
   "cards": [
     {
       "id": "ch02-c001",

@@ -191,15 +191,15 @@
             "type": "steps",
             "items": [
               {
-                "title": "1. Spot",
+                "title": "Spot",
                 "text": "Find an ا, و or ي that comes after another letter."
               },
               {
-                "title": "2. Look back",
+                "title": "Look back",
                 "text": "Does the letter before it carry the matching vowel? Fatḥah before ا, ḍammah before و, kasrah before ي."
               },
               {
-                "title": "3. Look at it",
+                "title": "Look at it",
                 "text": "No mark on the letter itself: **long vowel**. Its own vowel: **consonant**. Sukuun after fatḥah: **diphthong** (see below)."
               }
             ]
@@ -569,15 +569,15 @@
             "type": "steps",
             "items": [
               {
-                "title": "1. Sort",
+                "title": "Sort",
                 "text": "Run the three-step test on every ا, و and ي."
               },
               {
-                "title": "2. Split",
+                "title": "Split",
                 "text": "Cut the word into syllables."
               },
               {
-                "title": "3. Hold",
+                "title": "Hold",
                 "text": "Give long vowels two beats, short vowels one."
               }
             ]
@@ -690,15 +690,15 @@
             "type": "steps",
             "items": [
               {
-                "title": "1. Spot",
+                "title": "Spot",
                 "text": "Find ا, و or ي after another letter."
               },
               {
-                "title": "2. Look back",
+                "title": "Look back",
                 "text": "Is the matching vowel on the letter before it?"
               },
               {
-                "title": "3. Look at it",
+                "title": "Look at it",
                 "text": "No mark = long. Own vowel = consonant. Sukuun = aw / ay."
               }
             ]
@@ -877,6 +877,25 @@
     ],
     "exerciseFooter": "Length is part of the word: if two readings sound the same, you have probably shortened a long vowel."
   },
+  "reading": [
+    {"id":"ch03-r001","ar":"دَارٌ","translit":"daa run","en":"home"},
+    {"id":"ch03-r002","ar":"فِيلٌ","translit":"fii lun","en":"elephant"},
+    {"id":"ch03-r003","ar":"دِيكٌ","translit":"dii kun","en":"rooster"},
+    {"id":"ch03-r004","ar":"فُولٌ","translit":"fuu lun","en":"broad beans"},
+    {"id":"ch03-r005","ar":"مَوْزٌ","translit":"maw zun","en":"bananas"},
+    {"id":"ch03-r006","ar":"ثَوْبٌ","translit":"thaw bun","en":"garment"},
+    {"id":"ch03-r007","ar":"حَلِيبٌ","translit":"ḥa lii bun","en":"milk"},
+    {"id":"ch03-r008","ar":"خِيَارٌ","translit":"khi yaa run","en":"cucumber"},
+    {"id":"ch03-r009","ar":"دَجَاجٌ","translit":"da jaa jun","en":"chickens"},
+    {"id":"ch03-r010","ar":"صَابُونٌ","translit":"ṣaa buu nun","en":"soap"},
+    {"id":"ch03-r011","ar":"مِفْتَاحٌ","translit":"mif taa ḥun","en":"key"},
+    {"id":"ch03-r012","ar":"زَيْتُونٌ","translit":"zay tuu nun","en":"olives"},
+    {"id":"ch03-r013","ar":"طَرِيقٌ","translit":"ṭa rii qun","en":"road"},
+    {"id":"ch03-r014","ar":"بَيْتٌ صَغِيرٌ","translit":"bay tun ṣa ghii run","en":"a small house"},
+    {"id":"ch03-r015","ar":"قَلَمٌ جَدِيدٌ","translit":"qa la mun ja dii dun","en":"a new pen"},
+    {"id":"ch03-r016","ar":"مَوْزٌ وَتِينٌ","translit":"maw zun wa tii nun","en":"bananas and figs"},
+    {"id":"ch03-r017","ar":"طَرِيقٌ طَوِيلٌ","translit":"ṭa rii qun ṭa wii lun","en":"a long road"}
+  ],
   "cards": [
     {
       "id": "ch03-c001",

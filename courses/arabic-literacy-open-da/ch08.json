@@ -819,6 +819,24 @@
       "Stoptegn: miim skal stoppe, laam-alif må ikke stoppe, jiim begge dele, to tegn viser en præference, og de tre prikker betyder stop på ét af to steder. Selve koranrecitationen lærer man hos en kvalificeret lærer."
     ]
   },
+  "readingNote": "Disse læses uden at stoppe, så hvert lille tegn kan høres.",
+  "reading": [
+    {"id":"ch08-r001","ar":"مِنۡ","translit":"min","en":"fra"},
+    {"id":"ch08-r002","ar":"هَٰذَا","translit":"haa dhaa","en":"dette"},
+    {"id":"ch08-r003","ar":"ذَٰلِكَ","translit":"dhaa li ka","en":"hint, det der"},
+    {"id":"ch08-r004","ar":"جَآءَ","translit":"jaa ʔa","en":"han kom"},
+    {"id":"ch08-r005","ar":"قَالُوا۟","translit":"qaa luu","en":"de sagde"},
+    {"id":"ch08-r006","ar":"ءَامَنُوا۟","translit":"ʔaa ma nuu","en":"de troede"},
+    {"id":"ch08-r007","ar":"إِنَّهُۥ","translit":"in na huu","en":"sandelig, han"},
+    {"id":"ch08-r008","ar":"بِهِۦ","translit":"bi hii","en":"med det"},
+    {"id":"ch08-r009","ar":"ٱلسَّمَآءِ","translit":"ʔas sa maa ʔi","en":"himlen"},
+    {"id":"ch08-r010","ar":"بِسْمِ ٱللَّهِ","translit":"bis mil laa hi","en":"i Guds navn"},
+    {"id":"ch08-r011","ar":"ٱلْحَمْدُ لِلَّهِ","translit":"ʔal ḥam du lil laa hi","en":"lovet være Gud"},
+    {"id":"ch08-r012","ar":"رَبِّ ٱلْعَٰلَمِينَ","translit":"rab bil ʿaa la mii na","en":"verdenernes Herre"},
+    {"id":"ch08-r013","ar":"ٱلرَّحْمَٰنِ ٱلرَّحِيمِ","translit":"ʔar raḥ maa nir ra ḥii mi","en":"den Nådige, den Barmhjertige"},
+    {"id":"ch08-r014","ar":"إِيَّاكَ نَعْبُدُ","translit":"ʔiy yaa ka naʿ bu du","en":"Dig alene tilbeder vi"},
+    {"id":"ch08-r015","ar":"ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ","translit":"ʔih di naṣ ṣi raa ṭal mus ta qii ma","en":"led os ad den lige vej"}
+  ],
   "cards": [
     {
       "id": "ch08-c001",

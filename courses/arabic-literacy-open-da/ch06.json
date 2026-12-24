@@ -1020,6 +1020,26 @@
       "En alif med hamzah-tegn (أ, إ) udtales altid: **wa ʔa sa dun**. Kend forskel på tre alif: lang aa, hamzah-sæde, forbindelses-alif."
     ]
   },
+  "readingNote": "Som i kapitel 5 får det sidste ord sin stopform.",
+  "reading": [
+    {"id":"ch06-r001","ar":"لَا","translit":"laa","en":"nej"},
+    {"id":"ch06-r002","ar":"سَلَامٌ","translit":"sa laam","en":"fred"},
+    {"id":"ch06-r003","ar":"اَلْبَابُ","translit":"ʔal baab","en":"døren"},
+    {"id":"ch06-r004","ar":"اَلْقَلَمُ","translit":"ʔal qa lam","en":"kuglepennen"},
+    {"id":"ch06-r005","ar":"اَلشَّمْسُ","translit":"ʔash shams","en":"solen"},
+    {"id":"ch06-r006","ar":"اَلنُّورُ","translit":"ʔan nuur","en":"lyset"},
+    {"id":"ch06-r007","ar":"اَلسُّوقُ","translit":"ʔas suuq","en":"markedet"},
+    {"id":"ch06-r008","ar":"اَلْمَدْرَسَةُ","translit":"ʔal mad ra sah","en":"skolen"},
+    {"id":"ch06-r009","ar":"اِسْمِي","translit":"ʔis mii","en":"mit navn"},
+    {"id":"ch06-r010","ar":"وَالْقَمَرُ","translit":"wal qa mar","en":"og månen"},
+    {"id":"ch06-r011","ar":"فِي السُّوقِ","translit":"fis suuq","en":"på markedet"},
+    {"id":"ch06-r012","ar":"اَلْبَابُ الْكَبِيرُ","translit":"ʔal baa bul ka biir","en":"den store dør"},
+    {"id":"ch06-r013","ar":"اَلسَّمَاءُ وَالْبَحْرُ","translit":"ʔas sa maa ʔu wal baḥr","en":"himlen og havet"},
+    {"id":"ch06-r014","ar":"اَلْمَدِينَةُ جَمِيلَةٌ","translit":"ʔal ma dii na tu ja mii lah","en":"byen er smuk"},
+    {"id":"ch06-r015","ar":"صَبَاحُ الْخَيْرِ","translit":"ṣa baa ḥul khayr","en":"godmorgen"},
+    {"id":"ch06-r016","ar":"مَسَاءُ النُّورِ","translit":"ma saa ʔun nuur","en":"godaften (som svar)"},
+    {"id":"ch06-r017","ar":"اَلسَّلَامُ عَلَيْكُمْ","translit":"ʔas sa laa mu ʿa lay kum","en":"goddag (fred være med jer)"}
+  ],
   "cards": [
     {
       "id": "ch06-c001",

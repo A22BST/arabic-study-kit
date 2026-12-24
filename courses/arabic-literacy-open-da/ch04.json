@@ -957,6 +957,24 @@
       "Tanween fatḥah lyder an; den alif, der skrives med den, er stum, og ة eller en hamzah på linjen efter et langt aa tager tegnet uden alif."
     ]
   },
+  "reading": [
+    {"id":"ch04-r001","ar":"أَبٌ","translit":"ʔa bun","en":"far"},
+    {"id":"ch04-r002","ar":"أُمٌّ","translit":"ʔum mun","en":"mor"},
+    {"id":"ch04-r003","ar":"رَأْسٌ","translit":"raʔ sun","en":"hoved"},
+    {"id":"ch04-r004","ar":"بِئْرٌ","translit":"biʔ run","en":"brønd"},
+    {"id":"ch04-r005","ar":"سَأَلَ","translit":"sa ʔa la","en":"han spurgte"},
+    {"id":"ch04-r006","ar":"سَمَاءٌ","translit":"sa maa ʔun","en":"himmel"},
+    {"id":"ch04-r007","ar":"آسِفٌ","translit":"ʔaa si fun","en":"ked af det, undskyld"},
+    {"id":"ch04-r008","ar":"تُفَّاحَةٌ","translit":"tuf faa ḥa tun","en":"et æble"},
+    {"id":"ch04-r009","ar":"مَدِينَةٌ","translit":"ma dii na tun","en":"by"},
+    {"id":"ch04-r010","ar":"مُسْتَشْفَى","translit":"mus tash faa","en":"hospital"},
+    {"id":"ch04-r011","ar":"جِدًّا","translit":"jid dan","en":"meget"},
+    {"id":"ch04-r012","ar":"عَفْوًا","translit":"ʿaf wan","en":"selv tak, undskyld"},
+    {"id":"ch04-r013","ar":"مَسَاءً","translit":"ma saa ʔan","en":"om aftenen"},
+    {"id":"ch04-r014","ar":"أُمِّي وَأَبِي","translit":"ʔum mii wa ʔa bii","en":"min mor og min far"},
+    {"id":"ch04-r015","ar":"حَدِيقَةٌ جَمِيلَةٌ","translit":"ḥa dii qa tun ja mii la tun","en":"en smuk have"},
+    {"id":"ch04-r016","ar":"شُكْرًا جَزِيلًا","translit":"shuk ran ja zii lan","en":"mange tak"}
+  ],
   "cards": [
     {
       "id": "ch04-c001",
