@@ -1,0 +1,4 @@
+Letter clips (one letter with a short vowel), used by the Danish course.
+Source: Adiwijaya, Untari Novia Wisesty, Mohamad Syahrul Mubarok, "Marked Hijaiyah Letters' Pronunciation Dataset",
+Telkom University Dataverse, https://doi.org/10.34820/FK2/XACWLX, CC0 1.0.
+Clips selected (one male speaker), trimmed, levelled and converted to MP3 by scripts/build_letter_audio.py.

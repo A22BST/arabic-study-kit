@@ -1,5 +1,6 @@
 import { t, setLanguage, applyStaticTexts, setStatus } from './i18n.js';
 import { emptyProgress, inScope, shuffle, record, orderCards, validateProgress, mergeProgress, cardsLearned, finalTest, chapterScores, recordBest } from './logic.js';
+import { clipFor } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
 const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { setStatus($('backup-status'), 'storageUnavailable'); } };
@@ -28,11 +29,20 @@ export function rich(target, value = '') {
     });
   });
 }
+// One shared player, so a new clip stops the one before it.
+const player = new Audio();
+// Courses with letterAudio play a recording for a single letter with a short vowel, even without an Arabic voice.
+const recording = text => course?.letterAudio ? clipFor(text) : null;
 function speaker(text) {
+  const clip = recording(text);
+  if (clip) {
+    const b = button(t('listen'), () => { window.speechSynthesis?.cancel(); player.src = clip; player.play().catch(() => {}); }, 'speak');
+    b.dataset.clip = clip; return b;
+  }
   const runs=String(text).match(/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+/g);
   if (!voice || !runs) return null;
   return button(t('listen'), () => {
-    speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(runs.join(' ')); u.voice = voice; u.lang = voice.lang; speechSynthesis.speak(u);
+    player.pause(); speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(runs.join(' ')); u.voice = voice; u.lang = voice.lang; speechSynthesis.speak(u);
   },'speak');
 }
 function textBlock(parent, text, cls) { if (!text) return; const p = el('p', undefined, cls); rich(p, text); const audio = speaker(text); if (audio) p.append(audio); parent.append(p); }
@@ -152,7 +162,7 @@ function renderTable(parent, block) {
   table.style.setProperty('--cols', Math.max(cols.length, 1));
   if (cols.length) { const tr = el('tr'); for (const c of cols) { const th = el('th'); th.scope = 'col'; rich(th, c); tr.append(th); } const head = el('thead'); head.append(tr); table.append(head); }
   const body = el('tbody');
-  for (const r of arr(block.rows)) { const tr = el('tr'); for (const c of arr(r)) { const td = el('td'); rich(td, c); tr.append(td); } body.append(tr); }
+  for (const r of arr(block.rows)) { const tr = el('tr'); for (const c of arr(r)) { const td = el('td'); rich(td, c); if (recording(c)) td.append(speaker(c)); tr.append(td); } body.append(tr); }
   table.append(body); wrap.append(table); parent.append(wrap);
 }
 function renderCallout(parent, block) {

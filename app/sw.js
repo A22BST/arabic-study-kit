@@ -1,5 +1,7 @@
-const CACHE = 'ask-v1-20261224-1';
-const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/i18n.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+const CACHE = 'ask-v1-20261224-2';
+const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/i18n.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+// Recorded letter clips (js/audio.js lists the same files).
+const CLIPS = Array.from({length:28},(_,i) => ['a','i','u'].map(v => `audio/letters/${String(i+1).padStart(2,'0')}-${v}.mp3`)).flat();
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];
@@ -24,9 +26,25 @@ async function cacheContent(root) {
   }));
   return errors;
 }
+// Safari asks for byte ranges when it plays audio, so slice the cached file into a 206 response.
+async function audio(cache,request) {
+  let full = await cache.match(request.url);
+  if (!full) {
+    try { full = await fetch(request.url); } catch { return new Response('Audio unavailable offline',{status:503}); }
+    if (full.status !== 200) return full;
+    await cache.put(request.url,full.clone());
+  }
+  const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('Range') || '');
+  if (!range || (range[1] === '' && range[2] === '')) return full;
+  const bytes = await full.arrayBuffer(), size = bytes.byteLength;
+  const start = range[1] === '' ? Math.max(size - Number(range[2]),0) : Number(range[1]);
+  const end = range[1] === '' || range[2] === '' ? size - 1 : Math.min(Number(range[2]),size - 1);
+  if (start > end) return new Response(null,{status:416,headers:{'Content-Range':`bytes */${size}`}});
+  return new Response(bytes.slice(start,end + 1),{status:206,headers:{'Content-Type':'audio/mpeg','Accept-Ranges':'bytes','Content-Range':`bytes ${start}-${end}/${size}`,'Content-Length':String(end - start + 1)}});
+}
 self.addEventListener('install',event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
-  await cache.addAll(SHELL.map(p => new Request(new URL(p,base).href,{cache:'reload'})));
+  await cache.addAll([...SHELL,...CLIPS].map(p => new Request(new URL(p,base).href,{cache:'reload'})));
   // Missing chapters are reported by the app, but do not prevent shell installation.
   await cacheContent(new URL('../courses/',base)); await self.skipWaiting();
 })()));
@@ -54,6 +72,7 @@ self.addEventListener('fetch',event => {
       try { const response = await fetch(request); if (!response.ok) throw new Error(response.status); await cache.put(event.request,response.clone()); return response; }
       catch { return await cache.match(event.request) || new Response('Content unavailable offline',{status:503}); }
     }
+    if (url.pathname.endsWith('.mp3')) return audio(cache,event.request);
     const cached = await cache.match(event.request); if (cached) return cached;
     if (url.pathname.endsWith('.webp')) {
       try { const response = await fetch(event.request); if (response.ok) await cache.put(event.request,response.clone()); return response; }
