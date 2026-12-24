@@ -267,57 +267,6 @@
             "tone": "warn",
             "title": "Almindelig fejl: at tilføje en vokal til et bogstav med sukuun.",
             "text": "En cirkel betyder stop, ikke \"pres lige et lille a ind\". At læse مَنْ som \"ma na\" eller \"man-e\" er forkert. Hvis arabisk ville have en vokal dér, ville der stå en."
-          },
-          {
-            "type": "text",
-            "text": "Her siger oplæseren en kort vokal og derefter bogstavet med sukuun: ab, ub, ib. Sådan hører du bogstavets egen lyd, uden vokal bagefter. Tryk på en stavelse, og sig den højt.",
-            "only": "da"
-          },
-          {
-            "type": "table",
-            "tap": true,
-            "columns": [
-              "a + sukuun",
-              "u + sukuun",
-              "i + sukuun"
-            ],
-            "rows": [
-                        ["أَبْ ʔab","أُبْ ʔub","إِبْ ʔib"],
-                        ["أَتْ ʔat","أُتْ ʔut","إِتْ ʔit"],
-                        ["أَثْ ʔath","أُثْ ʔuth","إِثْ ʔith"],
-                        ["أَجْ ʔaj","أُجْ ʔuj","إِجْ ʔij"],
-                        ["أَحْ ʔaḥ","أُحْ ʔuḥ","إِحْ ʔiḥ"],
-                        ["أَخْ ʔakh","أُخْ ʔukh","إِخْ ʔikh"],
-                        ["أَدْ ʔad","أُدْ ʔud","إِدْ ʔid"],
-                        ["أَذْ ʔadh","أُذْ ʔudh","إِذْ ʔidh"],
-                        ["أَرْ ʔar","أُرْ ʔur","إِرْ ʔir"],
-                        ["أَزْ ʔaz","أُزْ ʔuz","إِزْ ʔiz"],
-                        ["أَسْ ʔas","أُسْ ʔus","إِسْ ʔis"],
-                        ["أَشْ ʔash","أُشْ ʔush","إِشْ ʔish"],
-                        ["أَصْ ʔaṣ","أُصْ ʔuṣ","إِصْ ʔiṣ"],
-                        ["أَضْ ʔaḍ","أُضْ ʔuḍ","إِضْ ʔiḍ"],
-                        ["أَطْ ʔaṭ","أُطْ ʔuṭ","إِطْ ʔiṭ"],
-                        ["أَظْ ʔaẓ","أُظْ ʔuẓ","إِظْ ʔiẓ"],
-                        ["أَعْ ʔaʿ","أُعْ ʔuʿ","إِعْ ʔiʿ"],
-                        ["أَغْ ʔagh","أُغْ ʔugh","إِغْ ʔigh"],
-                        ["أَفْ ʔaf","أُفْ ʔuf","إِفْ ʔif"],
-                        ["أَقْ ʔaq","أُقْ ʔuq","إِقْ ʔiq"],
-                        ["أَكْ ʔak","أُكْ ʔuk","إِكْ ʔik"],
-                        ["أَلْ ʔal","أُلْ ʔul","إِلْ ʔil"],
-                        ["أَمْ ʔam","أُمْ ʔum","إِمْ ʔim"],
-                        ["أَنْ ʔan","أُنْ ʔun","إِنْ ʔin"],
-                        ["أَوْ ʔaw","–","–"],
-                        ["أَهْ ʔah","أُهْ ʔuh","إِهْ ʔih"],
-                        ["أَيْ ʔay","–","–"]
-            ],
-            "only": "da"
-          },
-          {
-            "type": "callout",
-            "tone": "tip",
-            "title": "Det lille hop.",
-            "text": "Ved ق ط ب ج د kan du høre et lille hop, når bogstavet slippes (i koranlæsning hedder det qalqalah). Det er ikke en vokal, så træk den ikke ud. و og ي står kun efter a (aw og ay): efter u og i bliver de til lange vokaler, som du lærer i kapitel 3. Alif får aldrig sukuun.",
-            "only": "da"
           }
         ]
       },
