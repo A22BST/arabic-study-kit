@@ -1,7 +1,8 @@
-const CACHE = 'ask-v1-20261224-4';
+const CACHE = 'ask-v1-20261224-5';
 const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/i18n.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 // Recorded letter clips (js/audio.js lists the same files).
-const CLIPS = Array.from({length:28},(_,i) => ['a','i','u'].map(v => `audio/letters/${String(i+1).padStart(2,'0')}-${v}.mp3`)).flat();
+const clip = (i,v) => `audio/letters/${String(i+1).padStart(2,'0')}-${v}.mp3`;
+const CLIPS = [...Array.from({length:28},(_,i) => ['a','i','u'].map(v => clip(i,v))).flat(), ...Array.from({length:29},(_,i) => clip(i,'name'))];
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];

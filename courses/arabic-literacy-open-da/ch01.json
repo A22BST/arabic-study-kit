@@ -74,6 +74,31 @@
             "text": "Det arabiske alfabet har **28 bogstaver**. Hvert bogstav har et **navn** (som \"be\" for B på dansk), en **lyd** og en **form**. Lær de tre ting sammen. Den latinske skrivemåde, der viser et navn eller en lyd, kaldes **translitteration**. Den bruger nogle få ekstra tegn: **ʔ** er et lille hak i vejrtrækningen (det står til sidst i mange navne, f.eks. baaʔ, og kapitel 4 forklarer det helt), **ʿ** er den klemte halslyd i ع, og en prik under et bogstav (**ḥ ṣ ḍ ṭ ẓ**) viser en dybere, tungere slægtning til h, s, d, t og dh. En lang lyd skrives ved at fordoble vokalen: **aa**, **ii**, **uu**."
           },
           {
+            "type": "text",
+            "only": "da",
+            "text": "**Hør bogstaverne.** Tryk på et bogstav, og du hører dets navn, uden harakat. Læs rækkerne fra højre mod venstre, som på arabisk."
+          },
+          {
+            "type": "table",
+            "only": "da",
+            "tap": true,
+            "columns": [
+              "4.",
+              "3.",
+              "2.",
+              "1."
+            ],
+            "rows": [
+              ["ث thaaʔ","ت taaʔ","ب baaʔ","ا alif"],
+              ["د daal","خ khaaʔ","ح ḥaaʔ","ج jiim"],
+              ["س siin","ز zaay","ر raaʔ","ذ dhaal"],
+              ["ط ṭaaʔ","ض ḍaad","ص ṣaad","ش shiin"],
+              ["ف faaʔ","غ ghayn","ع ʿayn","ظ ẓaaʔ"],
+              ["م miim","ل laam","ك kaaf","ق qaaf"],
+              ["ي yaaʔ","و waaw","ه haaʔ","ن nuun"]
+            ]
+          },
+          {
             "type": "table",
             "columns": [
               "Bogstav",

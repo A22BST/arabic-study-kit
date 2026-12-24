@@ -2,3 +2,8 @@ Letter clips (one letter with a short vowel), used by the Danish course.
 Source: Adiwijaya, Untari Novia Wisesty, Mohamad Syahrul Mubarok, "Marked Hijaiyah Letters' Pronunciation Dataset",
 Telkom University Dataverse, https://doi.org/10.34820/FK2/XACWLX, CC0 1.0.
 Clips selected (one male speaker), trimmed, levelled and converted to MP3 by scripts/build_letter_audio.py.
+
+Files ending in -name.mp3 (the names of the letters; 29 is hamzah):
+recordings from IslamCan, "Learn Arabic Alphabets with MP3 Audio",
+https://www.islamcan.com/learn-arabic/arabic-alphabets.shtml (http://islamcan.com).
+Not covered by the CC0 licence above. Used non-commercially, with a link back; trimmed, levelled and converted.

@@ -167,7 +167,8 @@ function renderTable(parent, block) {
     const td = el('td'), clip = recording(c);
     // In a "tap" table the syllable itself is the button.
     if (clip && block.tap) { const b = clipButton(clip, '', 'tap'); rich(b, c); td.append(b); }
-    else { rich(td, c); if (clip) td.append(speaker(c)); }
+    // Letter names get no extra button in ordinary tables: the form tables would have one on nearly every cell.
+    else { rich(td, c); if (clip && !clip.endsWith('-name.mp3')) td.append(speaker(c)); }
     tr.append(td);
   } body.append(tr); }
   table.append(body); wrap.append(table); parent.append(wrap);
